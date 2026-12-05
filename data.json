@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "data_status": "fresh",
-  "generated_at": "2026-12-04T22:04:43.080173+00:00",
-  "last_successful_update": "2026-12-04T22:04:43.080173+00:00",
-  "last_attempt_at": "2026-12-04T22:04:43.080173+00:00",
+  "generated_at": "2026-12-05T03:40:58.189174+00:00",
+  "last_successful_update": "2026-12-05T03:40:58.189174+00:00",
+  "last_attempt_at": "2026-12-05T03:40:58.189174+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
-    "total_developments_today": 74,
-    "last_updated": "2026-12-04T22:04:43.080173+00:00",
-    "briefing_text": "Today's AI developments center on Frontier Models alongside notable updates in AI Agents. Teams are prioritizing benchmark accuracy, automated workflows, and system guardrails.",
+    "total_developments_today": 68,
+    "last_updated": "2026-12-05T03:40:58.189174+00:00",
+    "briefing_text": "Today's AI developments span Frontier Models, AI Agents, and AI Safety. Research and engineering teams are focusing on verifiable model evaluations, practical agentic workflows, and production reliability.",
     "top_developments": [
       {
         "title": "Expanding AI access for California\u2019s public servants",
@@ -281,19 +281,59 @@
       ]
     }
   ],
-  "takeaway": "Leading AI laboratories are aggressively expanding into enterprise workflows, public sector infrastructure, and scientific discovery while formalizing institutional governance and corporate capital structures. Concurrently, increasing demand for complex reasoning models is driving initiatives in post-quantum cryptography, biological modeling, and public benefit accountability.",
+  "takeaway": "Leading AI laboratories are accelerating enterprise, government, and scientific deployments while reinforcing governance structures and security standards. Concurrently, major frontier developers are expanding capital access and advancing targeted foundation models for biomedical research.",
   "trends": [
     {
-      "title": "Surging Enterprise Demand for Large Reasoning Models",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "trend_type": "single_development",
+      "title": "OpenAI Expands Enterprise and Government Deployments Across Public and Private Sectors",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "trend_type": "emerging_theme",
       "article_type": "case_study_pr",
       "signal_badge": "Case Study",
-      "theme_relationship": null,
+      "theme_relationship": "Connecting multiple parallel initiatives by OpenAI to integrate reasoning models into enterprise workflows and public sector operations.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Business users now send three times as many requests to large reasoning models as they did seven months ago.",
+          "text": "A new agreement makes OpenAI technology available to California state and local government personnel.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_70453a865418",
+              "canonical_url": "https://openai.com/index/expanding-ai-access-california-government",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "A new statewide agreement makes OpenAI\u2019s technology available to state and local government employees to support their work on behalf of Californians.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "OpenAI and Salesforce expanded their partnership to embed sales, marketing, and revenue workflows into ChatGPT.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_2e134d9c4e6e",
+              "canonical_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "We\u2019re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_3",
+          "text": "Enterprise demand for large reasoning models has tripled over a seven-month span.",
           "evidence": [
             {
               "article_id": "art_openai_news_320617910fd8",
@@ -314,6 +354,30 @@
       ],
       "evidence_objects": [
         {
+          "article_id": "art_openai_news_70453a865418",
+          "canonical_url": "https://openai.com/index/expanding-ai-access-california-government",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "A new statewide agreement makes OpenAI\u2019s technology available to state and local government employees to support their work on behalf of Californians.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_openai_news_2e134d9c4e6e",
+          "canonical_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "We\u2019re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products",
+          "text_verified": false
+        },
+        {
           "article_id": "art_openai_news_320617910fd8",
           "canonical_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
           "publisher_id": "openai",
@@ -326,10 +390,10 @@
           "text_verified": false
         }
       ],
-      "what_happened": "OpenAI reported that business users now submit three times as many requests to large reasoning models compared to seven months prior.",
-      "what_changed": "OpenAI reported that business users now submit three times as many requests to large reasoning models compared to seven months prior.",
-      "why_it_matters": "The rapid adoption of reasoning-focused models indicates a fundamental shift in enterprise workloads toward addressing complex, long-horizon operational problems.",
-      "who_affected": "Enterprises",
+      "what_happened": "OpenAI entered a statewide agreement to provide AI tools to California public servants while expanding its partnership with Salesforce to integrate workflows into ChatGPT.",
+      "what_changed": "OpenAI entered a statewide agreement to provide AI tools to California public servants while expanding its partnership with Salesforce to integrate workflows into ChatGPT.",
+      "why_it_matters": "Broad integration into enterprise platforms and government administration drives practical adoption of advanced reasoning systems across high-compliance domains.",
+      "who_affected": "Enterprises, Developers, and Public Sector Employees",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
@@ -340,18 +404,24 @@
       "category_rationale": "General frontier AI development or ecosystem milestone",
       "source": "OpenAI News",
       "tier": "Official Lab",
-      "status": "official_announcement",
+      "status": "emerging_theme",
       "evidence_article_ids": [
+        "art_openai_news_70453a865418",
+        "art_openai_news_2e134d9c4e6e",
         "art_openai_news_320617910fd8"
       ],
       "evidence_urls": [
+        "https://openai.com/index/expanding-ai-access-california-government",
+        "https://openai.com/index/expanding-our-salesforce-partnership",
         "https://openai.com/index/the-demand-for-frontier-intelligence"
       ],
       "topic": "Frontier Models",
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Enterprises"
+        "Enterprises",
+        "Developers",
+        "Public Sector Employees"
       ],
       "audience_impact": {
         "target": "For enterprise operators",
@@ -360,33 +430,33 @@
       "target_audience": "For enterprise operators",
       "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using Openai.",
       "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
+      "trend_signal_diversity": 3,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI reported that business users now submit three times as many requests to large reasoning models compared to seven months prior.",
-        "The rapid adoption of reasoning-focused models indicates a fundamental shift in enterprise workloads toward addressing complex, long-horizon operational problems."
+        "OpenAI entered a statewide agreement to provide AI tools to California public servants while expanding its partnership with Salesforce to integrate workflows into ChatGPT.",
+        "Broad integration into enterprise platforms and government administration drives practical adoption of advanced reasoning systems across high-compliance domains."
       ],
-      "detailed_analysis": "OpenAI reported that business users now submit three times as many requests to large reasoning models compared to seven months prior.",
+      "detailed_analysis": "OpenAI entered a statewide agreement to provide AI tools to California public servants while expanding its partnership with Salesforce to integrate workflows into ChatGPT.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Surging Enterprise Demand for Large Reasoning Models",
+      "image_alt": "Visual representation for OpenAI Expands Enterprise and Government Deployments Across Public and Private Sectors",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Expansion of AI Applications Across Scientific Research and Oncology",
+      "title": "Google DeepMind Launches CellGemma for Virtual Drug and Target Screening",
       "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "trend_type": "emerging_theme",
+      "trend_type": "single_development",
       "article_type": "open_source_release",
       "signal_badge": "Open Weights",
-      "theme_relationship": "Multiple frontier AI labs are simultaneously directing resources and specialized models toward scientific acceleration, drug discovery, and biological research.",
+      "theme_relationship": null,
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Google DeepMind launched CellGemma, an open foundation model to predict cellular responses to candidate treatments for cancer research.",
+          "text": "CellGemma is an open foundation model engineered to forecast cellular reactions to candidate treatments.",
           "evidence": [
             {
               "article_id": "art_deepmind_blog_b6609a726378",
@@ -398,46 +468,6 @@
               "is_official": true,
               "source_type": "official",
               "supporting_excerpt": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "Anthropic highlighted partnerships with 20 scientific foundations and institutions under its AI for Science program providing free Claude credits.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_b7b14fbfed23",
-              "canonical_url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "We\u2019re highlighting 20 scientific foundations, institutions, and research groups from around the world that we\u2019ve partnered with in an expansion of our AI for Science program, which gives free Claude credits to researchers working on high-impact scientific projects.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_3",
-          "text": "Anthropic invited life sciences researchers to submit proposals using Claude for computational molecular biology and drug discovery.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_69a2fdf9e648",
-              "canonical_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Today, we\u2019re inviting members of the life sciences community to apply to work with us on special projects. We\u2019re looking for proposals from principal investigators and their research groups at academic institutions, nonprofits, or government labs who want to use Claude to investigate key questions in causal human biology, structural and computational molecular biology, medicinal chemistry, drug di",
               "text_verified": false
             }
           ],
@@ -457,244 +487,70 @@
           "source_type": "official",
           "supporting_excerpt": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments.",
           "text_verified": false
-        },
-        {
-          "article_id": "art_anthropic_news_b7b14fbfed23",
-          "canonical_url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "We\u2019re highlighting 20 scientific foundations, institutions, and research groups from around the world that we\u2019ve partnered with in an expansion of our AI for Science program, which gives free Claude credits to researchers working on high-impact scientific projects.",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_anthropic_news_69a2fdf9e648",
-          "canonical_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Today, we\u2019re inviting members of the life sciences community to apply to work with us on special projects. We\u2019re looking for proposals from principal investigators and their research groups at academic institutions, nonprofits, or government labs who want to use Claude to investigate key questions in causal human biology, structural and computational molecular biology, medicinal chemistry, drug di",
-          "text_verified": false
         }
       ],
-      "what_happened": "Google DeepMind introduced CellGemma to simulate cellular drug responses, while Anthropic expanded its AI for Science partnerships and issued open calls for life sciences research groups.",
-      "what_changed": "Google DeepMind introduced CellGemma to simulate cellular drug responses, while Anthropic expanded its AI for Science partnerships and issued open calls for life sciences research groups.",
-      "why_it_matters": "Open foundation models and research grant programs allow biomedical researchers to virtually screen candidates at scale, reducing preclinical experimental timelines.",
-      "who_affected": "AI Practitioners",
+      "what_happened": "Google DeepMind introduced CellGemma, an open foundation model designed to predict cellular responses to therapeutic treatments.",
+      "what_changed": "Google DeepMind introduced CellGemma, an open foundation model designed to predict cellular responses to therapeutic treatments.",
+      "why_it_matters": "Enabling virtual screening of thousands of candidate molecules and gene targets allows researchers to prioritize promising cancer therapies faster.",
+      "who_affected": "AI Practitioners and Life Sciences Researchers",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
       "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "Google DeepMind and Anthropic Official News",
-      "tier": "Official Lab",
-      "status": "emerging_theme",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "source": "Google DeepMind",
+      "tier": "Independent Journalism",
+      "status": "official_announcement",
       "evidence_article_ids": [
-        "art_deepmind_blog_b6609a726378",
-        "art_anthropic_news_b7b14fbfed23",
-        "art_anthropic_news_69a2fdf9e648"
+        "art_deepmind_blog_b6609a726378"
       ],
       "evidence_urls": [
-        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-        "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-        "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
       ],
       "topic": "Frontier Models",
-      "company": "anthropic",
+      "company": "google",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Ai Practitioners"
+        "Ai Practitioners",
+        "Life Sciences Researchers"
       ],
       "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing Anthropic deployments."
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Google workflows."
       },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing Anthropic deployments.",
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Google workflows.",
       "claim_corroboration": 1,
-      "trend_signal_diversity": 3,
-      "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Google DeepMind introduced CellGemma to simulate cellular drug responses, while Anthropic expanded its AI for Science partnerships and issued open calls for life sciences research groups.",
-        "Open foundation models and research grant programs allow biomedical researchers to virtually screen candidates at scale, reducing preclinical experimental timelines."
+        "Google DeepMind introduced CellGemma, an open foundation model designed to predict cellular responses to therapeutic treatments.",
+        "Enabling virtual screening of thousands of candidate molecules and gene targets allows researchers to prioritize promising cancer therapies faster."
       ],
-      "detailed_analysis": "Google DeepMind introduced CellGemma to simulate cellular drug responses, while Anthropic expanded its AI for Science partnerships and issued open calls for life sciences research groups.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Expansion of AI Applications Across Scientific Research and Oncology",
+      "detailed_analysis": "Google DeepMind introduced CellGemma, an open foundation model designed to predict cellular responses to therapeutic treatments.",
+      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Google DeepMind Launches CellGemma for Virtual Drug and Target Screening",
       "image_type": "official_asset",
-      "image_credit": "Anthropic announcement visual",
+      "image_credit": "Google announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "OpenAI Scales Public Sector and Enterprise Integrations",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Anthropic Advances Public Benefit Governance and Scientific Partnerships Alongside Capital Moves",
+      "link": "https://www.anthropic.com/news/public-benefit-fund",
       "trend_type": "emerging_theme",
-      "article_type": "case_study_pr",
-      "signal_badge": "Case Study",
-      "theme_relationship": "OpenAI is broadening access via statewide government agreements while concurrently embedding deep native integrations into core enterprise platforms.",
+      "article_type": "policy_regulation",
+      "signal_badge": "Security & Policy",
+      "theme_relationship": "Anthropic is concurrently scaling corporate equity commitments to public benefit mechanisms and expanding computational support for scientific research.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "OpenAI for Government announced a statewide agreement with the State of California to provide AI tools to state and local employees.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_70453a865418",
-              "canonical_url": "https://openai.com/index/expanding-ai-access-california-government",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California\u2019s state and local government workforce.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "OpenAI and Salesforce expanded their collaboration to embed sales and marketing workflows into ChatGPT and utilize OpenAI models across Salesforce products.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_2e134d9c4e6e",
-              "canonical_url": "https://openai.com/index/expanding-our-salesforce-partnership",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "We\u2019re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_openai_news_70453a865418",
-          "canonical_url": "https://openai.com/index/expanding-ai-access-california-government",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California\u2019s state and local government workforce.",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_openai_news_2e134d9c4e6e",
-          "canonical_url": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "We\u2019re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "OpenAI established a statewide public sector agreement with the State of California and expanded its direct workflow integrations with Salesforce.",
-      "what_changed": "OpenAI established a statewide public sector agreement with the State of California and expanded its direct workflow integrations with Salesforce.",
-      "why_it_matters": "Direct integration into government workflows and established enterprise CRM suites bridges the gap between frontier models and daily operational software.",
-      "who_affected": "Enterprises",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "status": "emerging_theme",
-      "evidence_article_ids": [
-        "art_openai_news_70453a865418",
-        "art_openai_news_2e134d9c4e6e"
-      ],
-      "evidence_urls": [
-        "https://openai.com/index/expanding-ai-access-california-government",
-        "https://openai.com/index/expanding-our-salesforce-partnership"
-      ],
-      "topic": "Frontier Models",
-      "company": "openai",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Enterprises"
-      ],
-      "audience_impact": {
-        "target": "For enterprise operators",
-        "impact": "Demonstrates practical operational automation and procurement pathways using Openai."
-      },
-      "target_audience": "For enterprise operators",
-      "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using Openai.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 2,
-      "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
-      "independent_source_count": 1,
-      "key_points": [
-        "OpenAI established a statewide public sector agreement with the State of California and expanded its direct workflow integrations with Salesforce.",
-        "Direct integration into government workflows and established enterprise CRM suites bridges the gap between frontier models and daily operational software."
-      ],
-      "detailed_analysis": "OpenAI established a statewide public sector agreement with the State of California and expanded its direct workflow integrations with Salesforce.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI Scales Public Sector and Enterprise Integrations",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Anthropic Executes Initial Public Offering and Establishes Public Benefit Equity Structure",
-      "link": "https://www.anthropic.com/news/ipo-close",
-      "trend_type": "emerging_theme",
-      "article_type": "case_study_pr",
-      "signal_badge": "Case Study",
-      "theme_relationship": "Anthropic paired its public capital market debut with long-term trust and equity governance allocations to maintain social impact commitments.",
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Anthropic announced the closing of its initial public offering of 1,127,000,000 shares of Class A common stock at $83.00 per share.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_4b11daad4414",
-              "canonical_url": "https://www.anthropic.com/news/ipo-close",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "Anthropic committed 5% of its shares to the Anthropic Public Benefit Fund, with provisions to increase the stake alongside company valuation growth.",
+          "text": "Anthropic committed an initial 5% of company shares to the Anthropic Public Benefit Fund, subject to stockholder approval.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_a4f7bd1fdab9",
@@ -713,8 +569,8 @@
           "verification_status": "official_announcement"
         },
         {
-          "claim_id": "claim_3",
-          "text": "Physicist Christopher Stubbs joined Anthropic's Long-Term Benefit Trust.",
+          "claim_id": "claim_2",
+          "text": "Experimental physicist Dr. Christopher Stubbs joined Anthropic's Long-Term Benefit Trust.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_1bfb19c38bdd",
@@ -731,21 +587,29 @@
           ],
           "claim_corroboration": 1,
           "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_3",
+          "text": "Anthropic partnered with 20 scientific foundations and research groups to provide free Claude credits for high-impact research.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_b7b14fbfed23",
+              "canonical_url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "We\u2019re highlighting 20 scientific foundations, institutions, and research groups from around the world that we\u2019ve partnered with in an expansion of our AI for Science program, which gives free Claude credits to researchers working on high-impact scientific projects.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
         }
       ],
       "evidence_objects": [
-        {
-          "article_id": "art_anthropic_news_4b11daad4414",
-          "canonical_url": "https://www.anthropic.com/news/ipo-close",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share",
-          "text_verified": false
-        },
         {
           "article_id": "art_anthropic_news_a4f7bd1fdab9",
           "canonical_url": "https://www.anthropic.com/news/public-benefit-fund",
@@ -769,73 +633,87 @@
           "source_type": "official",
           "supporting_excerpt": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic\u2019s Long-Term Benefit Trust.",
           "text_verified": false
+        },
+        {
+          "article_id": "art_anthropic_news_b7b14fbfed23",
+          "canonical_url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "We\u2019re highlighting 20 scientific foundations, institutions, and research groups from around the world that we\u2019ve partnered with in an expansion of our AI for Science program, which gives free Claude credits to researchers working on high-impact scientific projects.",
+          "text_verified": false
         }
       ],
-      "what_happened": "Anthropic completed an initial public offering priced at $83.00 per share while allocating initial equity to a dedicated Public Benefit Fund and appointing Christopher Stubbs to its Long-Term Benefit Trust.",
-      "what_changed": "Anthropic completed an initial public offering priced at $83.00 per share while allocating initial equity to a dedicated Public Benefit Fund and appointing Christopher Stubbs to its Long-Term Benefit Trust.",
-      "why_it_matters": "The transition to public equity markets creates a precedent for balancing large-scale market liquidity with binding corporate public benefit mandates.",
-      "who_affected": "Enterprises",
+      "what_happened": "Anthropic committed equity to its Public Benefit Fund, appointed Dr. Christopher Stubbs to its Long-Term Benefit Trust, and expanded Claude credits across 20 scientific institutions.",
+      "what_changed": "Anthropic committed equity to its Public Benefit Fund, appointed Dr. Christopher Stubbs to its Long-Term Benefit Trust, and expanded Claude credits across 20 scientific institutions.",
+      "why_it_matters": "Formal governance structures and non-profit computational grants aim to align corporate expansion with long-term scientific and societal interests.",
+      "who_affected": "Enterprises, AI Practitioners, and Scientific Researchers",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
       "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
       "source": "Anthropic Official News",
       "tier": "Official Lab",
       "status": "emerging_theme",
       "evidence_article_ids": [
-        "art_anthropic_news_4b11daad4414",
         "art_anthropic_news_a4f7bd1fdab9",
-        "art_anthropic_news_1bfb19c38bdd"
+        "art_anthropic_news_1bfb19c38bdd",
+        "art_anthropic_news_b7b14fbfed23"
       ],
       "evidence_urls": [
-        "https://www.anthropic.com/news/ipo-close",
         "https://www.anthropic.com/news/public-benefit-fund",
-        "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"
+        "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+        "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
       ],
       "topic": "Frontier Models",
       "company": "anthropic",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Enterprises"
+        "Enterprises",
+        "Ai Practitioners",
+        "Scientific Researchers"
       ],
       "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Anthropic."
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Anthropic."
       },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Anthropic.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 3,
       "evidence_status": "emerging_theme",
       "evidence_label": "Emerging Theme (3 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "Anthropic completed an initial public offering priced at $83.00 per share while allocating initial equity to a dedicated Public Benefit Fund and appointing Christopher Stubbs to its Long-Term Benefit Trust.",
-        "The transition to public equity markets creates a precedent for balancing large-scale market liquidity with binding corporate public benefit mandates."
+        "Anthropic committed equity to its Public Benefit Fund, appointed Dr. Christopher Stubbs to its Long-Term Benefit Trust, and expanded Claude credits across 20 scientific institutions.",
+        "Formal governance structures and non-profit computational grants aim to align corporate expansion with long-term scientific and societal interests."
       ],
-      "detailed_analysis": "Anthropic completed an initial public offering priced at $83.00 per share while allocating initial equity to a dedicated Public Benefit Fund and appointing Christopher Stubbs to its Long-Term Benefit Trust.",
+      "detailed_analysis": "Anthropic committed equity to its Public Benefit Fund, appointed Dr. Christopher Stubbs to its Long-Term Benefit Trust, and expanded Claude credits across 20 scientific institutions.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic Executes Initial Public Offering and Establishes Public Benefit Equity Structure",
+      "image_alt": "Visual representation for Anthropic Advances Public Benefit Governance and Scientific Partnerships Alongside Capital Moves",
       "image_type": "official_asset",
       "image_credit": "Anthropic announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "OpenAI Supports Transition to Post-Quantum Cryptography Standards",
+      "title": "OpenAI Backs Federal Standards for Migration to Post-Quantum Cryptography",
       "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "trend_type": "single_development",
-      "article_type": "policy_regulation",
+      "article_type": "security_vulnerability",
       "signal_badge": "Security & Policy",
       "theme_relationship": null,
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "OpenAI announced support for U.S. guidance mandating migration to NIST Post-Quantum Cryptography algorithms.",
+          "text": "OpenAI expressed support for federal guidance urging migration to NIST Post-Quantum Cryptography standards.",
           "evidence": [
             {
               "article_id": "art_openai_news_2c0557ab1212",
@@ -868,10 +746,10 @@
           "text_verified": false
         }
       ],
-      "what_happened": "OpenAI endorsed U.S. government guidance urging organizations to transition to NIST Post-Quantum Cryptography standards.",
-      "what_changed": "OpenAI endorsed U.S. government guidance urging organizations to transition to NIST Post-Quantum Cryptography standards.",
-      "why_it_matters": "Adopting post-quantum cryptography mitigates prospective computational threats to critical data and digital communication infrastructure.",
-      "who_affected": "Developers",
+      "what_happened": "OpenAI issued a statement endorsing U.S. government guidance to transition to NIST Post-Quantum Cryptography standards.",
+      "what_changed": "OpenAI issued a statement endorsing U.S. government guidance to transition to NIST Post-Quantum Cryptography standards.",
+      "why_it_matters": "Adopting post-quantum cryptographic standards is critical to safeguarding digital infrastructure against future quantum-enabled decryption risks.",
+      "who_affected": "Developers, Enterprises, and Security Engineers",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
@@ -893,27 +771,29 @@
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Developers"
+        "Developers",
+        "Enterprises",
+        "Security Engineers"
       ],
       "audience_impact": {
-        "target": "For enterprise operators",
-        "impact": "Demonstrates practical operational automation and procurement pathways using Openai."
+        "target": "For businesses & compliance teams",
+        "impact": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing Openai deployments."
       },
-      "target_audience": "For enterprise operators",
-      "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using Openai.",
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing Openai deployments.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
       "evidence_status": "official_announcement",
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI endorsed U.S. government guidance urging organizations to transition to NIST Post-Quantum Cryptography standards.",
-        "Adopting post-quantum cryptography mitigates prospective computational threats to critical data and digital communication infrastructure."
+        "OpenAI issued a statement endorsing U.S. government guidance to transition to NIST Post-Quantum Cryptography standards.",
+        "Adopting post-quantum cryptographic standards is critical to safeguarding digital infrastructure against future quantum-enabled decryption risks."
       ],
-      "detailed_analysis": "OpenAI endorsed U.S. government guidance urging organizations to transition to NIST Post-Quantum Cryptography standards.",
+      "detailed_analysis": "OpenAI issued a statement endorsing U.S. government guidance to transition to NIST Post-Quantum Cryptography standards.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI Supports Transition to Post-Quantum Cryptography Standards",
+      "image_alt": "Visual representation for OpenAI Backs Federal Standards for Migration to Post-Quantum Cryptography",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
@@ -959,13 +839,13 @@
       "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
       "original_source_url": "https://openai.com/index/expanding-ai-access-california-government",
       "word_count": 436,
-      "extraction_status": "extracted",
+      "extraction_status": "cached",
       "content_hash": "1c4a8fe67713c0aa",
       "extracted_content": {
         "headline": "Expanding AI access for California\u2019s public servants",
         "word_count": 436,
         "reading_time": "2 min read",
-        "extraction_status": "extracted",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
@@ -992,7 +872,7 @@
       "is_official": true,
       "published": "Dec 04, 16:00 UTC",
       "published_at": "2026-12-04T16:00:00+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://openai.com/index/expanding-ai-access-california-government",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
@@ -1040,9 +920,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_5",
-      "article_id": "cluster_5",
-      "article_url": "articles/cluster_5.json",
+      "id": "cluster_6",
+      "article_id": "cluster_6",
+      "article_url": "articles/cluster_6.json",
       "publisher_id": "openai",
       "publisher_group_id": "openai",
       "article_type": "frontier_launch",
@@ -1111,7 +991,7 @@
       "is_official": true,
       "published": "Dec 02, 20:00 UTC",
       "published_at": "2026-12-02T20:00:00+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
@@ -1197,13 +1077,13 @@
       "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
       "original_source_url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
       "word_count": 1196,
-      "extraction_status": "extracted",
+      "extraction_status": "cached",
       "content_hash": "6d8a8df40bd52000",
       "extracted_content": {
         "headline": "Monitor AWS Quick and Kiro usage and adoption across your organization",
         "word_count": 1196,
         "reading_time": "5 min read",
-        "extraction_status": "extracted",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
@@ -1230,7 +1110,7 @@
       "is_official": true,
       "published": "Dec 04, 15:47 UTC",
       "published_at": "2026-12-04T15:47:36+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-featured-image.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-featured-image.png",
@@ -1278,56 +1158,54 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_7",
-      "article_id": "cluster_7",
-      "article_url": "articles/cluster_7.json",
+      "id": "cluster_9",
+      "article_id": "cluster_9",
+      "article_url": "articles/cluster_9.json",
       "publisher_id": "openai",
       "publisher_group_id": "openai",
       "article_type": "frontier_launch",
       "signal_badge": "Frontier Launch",
       "impact_level": "Breakthrough",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "one_liner": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "one_liner": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST\u2019s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST\u2019s post-quantum cryptography standards.",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex. We\u2019re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models.",
-      "ai_what_happened": "Additionally, Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers.",
+      "ai_overview": "Joint statement on transition to post-quantum cryptography We strongly support the guidance issued(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+      "ai_what_happened": "We are working to support organizations and governments in implementing this change across the internet.",
       "ai_key_details": [
-        "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI\u2019s proactive agents.",
-        "The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills."
+        "Primary documentation verified from OpenAI News."
       ],
-      "ai_why_it_matters": "GPT\u2011Live already powers voice for Qualified\u2019s Piper sales agent, and Qualified is developing a version that can join live sales calls.",
-      "ai_technical_breakdown": "Dots are personal AI agents that can take on ongoing work and keep making progress between conversations.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Joint statement on transition to post-quantum cryptography from OpenAI News.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by OpenAI News for Joint statement on transition to post-quantum cryptography; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots capabilities from OpenAI News directly into technical workflows.",
+        "Developers": "Enables engineers to integrate Joint statement on transition to post-quantum cryptography capabilities from OpenAI News directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
         "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
       },
-      "ai_whats_new": "Teams can also use the separate Tableau plugin(opens in a new window) in ChatGPT to explore trusted Tableau data, create and refine visualizations, and publish them back to Tableau for secure, shareable analytics.",
+      "ai_whats_new": "Delivers Joint statement on transition to post-quantum cryptography as documented in verified primary release notes from OpenAI News.",
       "ai_key_takeaways": [
-        "Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use.",
-        "Teams can assign them work in ChatGPT or Slack, including in shared channels.",
-        "Dots can use Salesforce customer information to prepare materials, carry out tasks and follow up as work progresses."
+        "Verified development tracked in Frontier Models.",
+        "Primary documentation available from OpenAI News."
       ],
-      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
-      "original_source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "word_count": 840,
+      "ai_limitations": "First-party disclosures: Capability metrics reflect vendor-conducted benchmarks; independent third-party reproduction and long-term production validation remain ongoing.",
+      "original_source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "word_count": 67,
       "extraction_status": "cached",
-      "content_hash": "09620be9f02a78c5",
+      "content_hash": "582d804029278d14",
       "extracted_content": {
-        "headline": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "word_count": 840,
-        "reading_time": "4 min read",
+        "headline": "Joint statement on transition to post-quantum cryptography",
+        "word_count": 67,
+        "reading_time": "1 min read",
         "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
-        "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-        "Official development released and documented by OpenAI News."
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S.",
+        "call for faster adoption of NIST\u2019s post-quantum cryptography standards."
       ],
-      "what_changed": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "what_changed": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S.",
       "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
       "affected_stakeholders": [
         "Developers",
@@ -1335,7 +1213,7 @@
       ],
       "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
       "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "claim_corroboration": 1,
+      "claim_corroboration": 2,
       "trend_signal_diversity": 1,
       "category": "Frontier Models",
       "category_confidence": 0.7,
@@ -1345,59 +1223,61 @@
       "tier": "Official Lab",
       "trust_tier": 1,
       "is_official": true,
-      "published": "Dec 02, 01:05 UTC",
-      "published_at": "2026-12-02T01:05:00+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-      "image_alt": "Visual representation for OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "published": "Dec 02, 08:00 UTC",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+      "image_alt": "Visual representation for Joint statement on transition to post-quantum cryptography",
       "image_type": "source_media",
       "image_credit": "Source publication",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "company": "openai",
-      "reading_time": "4 min read",
+      "reading_time": "1 min read",
       "key_points": [
-        "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S.",
+        "call for faster adoption of NIST\u2019s post-quantum cryptography standards."
       ],
-      "detailed_analysis": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "detailed_analysis": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S.\n\ncall for faster adoption of NIST\u2019s post-quantum cryptography standards.",
       "audience_impact": {
-        "target": "For enterprise operators",
-        "impact": "Demonstrates practical operational automation and procurement pathways using Openai."
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
       },
-      "target_audience": "For enterprise operators",
-      "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using Openai.",
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
       "importance_score": 90,
       "relevance_score": 95,
       "freshness_score": 50,
-      "coverage_score": 50,
-      "popularity_score": 50,
+      "coverage_score": 75,
+      "popularity_score": 75,
       "source_quality_score": 100,
       "confidence_score": 100,
       "pulse_score": 86.8,
       "overall_score": 86.8,
       "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
+      "evidence_status": "independently_corroborated",
+      "evidence_label": "Official announcement + 1 independent reports",
+      "independent_source_count": 2,
+      "independent_publisher_count": 2,
       "score_reasons": [
         "+ Frontier foundation model milestone (+40 impact)",
         "+ Official primary lab source (100 authority)",
+        "+ Corroborated by 2 independent publishers (+10 evidence)",
         "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
       ],
-      "first_published_at": "2026-12-02T01:05:00+00:00",
-      "latest_updated_at": "2026-12-02T00:00:00+00:00",
+      "first_published_at": "2026-12-02T08:00:00+00:00",
+      "latest_updated_at": "Recent",
       "eligible_for_top_developments": true,
       "eligible_for_briefing": true,
       "related_sources": [
         {
-          "source_name": "OpenAI News",
-          "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "title": "Bringing dots to more people in ChatGPT",
-          "article_id": "art_openai_news_5fdcf4e537eb",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
+          "source_name": "Anthropic Official News",
+          "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "title": "Joint Statement Post Quantum Cryptography",
+          "article_id": "art_anthropic_news_74c09d8b7109",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
           "source_type": "official",
           "trust_tier": 1,
           "is_primary_source": true,
@@ -1476,7 +1356,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1594,7 +1474,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.anthropic.com/news/public-benefit-fund",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/85648c93880ac27347f8e6a4008650a65c12ede8-1200x630.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/85648c93880ac27347f8e6a4008650a65c12ede8-1200x630.jpg",
@@ -1710,7 +1590,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.anthropic.com/news/features",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1757,9 +1637,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_52",
-      "article_id": "cluster_52",
-      "article_url": "articles/cluster_52.json",
+      "id": "cluster_47",
+      "article_id": "cluster_47",
+      "article_url": "articles/cluster_47.json",
       "publisher_id": "the_verge",
       "publisher_group_id": "vox_media",
       "article_type": "sdk_api_update",
@@ -1824,7 +1704,7 @@
       "is_official": false,
       "published": "Dec 03, 20:22 UTC",
       "published_at": "2026-12-03T20:22:46+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -1871,9 +1751,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_71",
-      "article_id": "cluster_71",
-      "article_url": "articles/cluster_71.json",
+      "id": "cluster_65",
+      "article_id": "cluster_65",
+      "article_url": "articles/cluster_65.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "policy_regulation",
@@ -1938,7 +1818,7 @@
       "is_official": false,
       "published": "Dec 04, 15:18 UTC",
       "published_at": "2026-12-04T15:18:53+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them",
       "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
@@ -2055,7 +1935,7 @@
       "is_official": true,
       "published": "Dec 01, 17:01 UTC",
       "published_at": "2026-12-01T17:01:46+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
@@ -2173,7 +2053,7 @@
       "is_official": true,
       "published": "Dec 01, 16:58 UTC",
       "published_at": "2026-12-01T16:58:29+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -2220,9 +2100,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_47",
-      "article_id": "cluster_47",
-      "article_url": "articles/cluster_47.json",
+      "id": "cluster_42",
+      "article_id": "cluster_42",
+      "article_url": "articles/cluster_42.json",
       "publisher_id": "mit_tech_review",
       "publisher_group_id": "mit",
       "article_type": "policy_regulation",
@@ -2287,7 +2167,7 @@
       "is_official": false,
       "published": "Dec 03, 14:00 UTC",
       "published_at": "2026-12-03T14:00:00+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -2310,7 +2190,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Mit workflows.",
       "importance_score": 80,
       "relevance_score": 70,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -2334,9 +2214,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_55",
-      "article_id": "cluster_55",
-      "article_url": "articles/cluster_55.json",
+      "id": "cluster_50",
+      "article_id": "cluster_50",
+      "article_url": "articles/cluster_50.json",
       "publisher_id": "the_verge",
       "publisher_group_id": "vox_media",
       "article_type": "policy_regulation",
@@ -2401,7 +2281,7 @@
       "is_official": false,
       "published": "Dec 03, 16:24 UTC",
       "published_at": "2026-12-03T16:24:27+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2447,9 +2327,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_60",
-      "article_id": "cluster_60",
-      "article_url": "articles/cluster_60.json",
+      "id": "cluster_56",
+      "article_id": "cluster_56",
+      "article_url": "articles/cluster_56.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "policy_regulation",
@@ -2515,7 +2395,7 @@
       "is_official": false,
       "published": "Dec 03, 16:40 UTC",
       "published_at": "2026-12-03T16:40:08+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
       "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
@@ -2561,9 +2441,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_64",
-      "article_id": "cluster_64",
-      "article_url": "articles/cluster_64.json",
+      "id": "cluster_60",
+      "article_id": "cluster_60",
+      "article_url": "articles/cluster_60.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "policy_regulation",
@@ -2628,7 +2508,7 @@
       "is_official": false,
       "published": "Dec 02, 20:46 UTC",
       "published_at": "2026-12-02T20:46:53+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -2741,7 +2621,7 @@
       "is_official": true,
       "published": "Nov 30, 18:55 UTC",
       "published_at": "2026-11-30T18:55:54+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2859,7 +2739,7 @@
       "is_official": true,
       "published": "Nov 24, 13:07 UTC",
       "published_at": "2026-11-24T13:07:53+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -2975,7 +2855,7 @@
       "is_official": true,
       "published": "Nov 22, 01:59 UTC",
       "published_at": "2026-11-22T01:59:13+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/18/ML-22411-featured-image.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/18/ML-22411-featured-image.png",
@@ -3024,9 +2904,9 @@
   ],
   "ai_tools": [
     {
-      "id": "cluster_48",
-      "article_id": "cluster_48",
-      "article_url": "articles/cluster_48.json",
+      "id": "cluster_43",
+      "article_id": "cluster_43",
+      "article_url": "articles/cluster_43.json",
       "publisher_id": "the_verge",
       "publisher_group_id": "vox_media",
       "article_type": "opinion_commentary",
@@ -3091,7 +2971,7 @@
       "is_official": false,
       "published": "Dec 04, 13:57 UTC",
       "published_at": "2026-12-04T13:57:34+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -3136,9 +3016,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_72",
-      "article_id": "cluster_72",
-      "article_url": "articles/cluster_72.json",
+      "id": "cluster_66",
+      "article_id": "cluster_66",
+      "article_url": "articles/cluster_66.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
@@ -3203,7 +3083,7 @@
       "is_official": false,
       "published": "Dec 04, 11:38 UTC",
       "published_at": "2026-12-04T11:38:39+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform",
       "image": "https://images.unsplash.com/photo-1618172193763-c511deb635ca?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618172193763-c511deb635ca?auto=format&fit=crop&w=1200&q=80",
@@ -3321,7 +3201,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3368,113 +3248,113 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_58",
-      "article_id": "cluster_58",
-      "article_url": "articles/cluster_58.json",
+      "id": "cluster_51",
+      "article_id": "cluster_51",
+      "article_url": "articles/cluster_51.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "opinion_commentary",
       "signal_badge": "Analysis & Opinion",
       "impact_level": "Notable",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "one_liner": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "one_liner": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "ai_what_happened": "TechCrunch AI published verified documentation on Vibe-coding startups look to advertising for growth, but spam risks loom.",
+      "ai_overview": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "ai_what_happened": "TechCrunch AI published verified documentation on OpenAI\u2019s annualized revenue reportedly hovers at $50B.",
       "ai_key_details": [
         "Primary documentation verified from TechCrunch AI."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Vibe-coding startups look to advertising for growth, but spam risks loom from TechCrunch AI.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by TechCrunch AI for Vibe-coding startups look to advertising for growth, but spam risks loom; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for OpenAI\u2019s annualized revenue reportedly hovers at $50B from TechCrunch AI.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by TechCrunch AI for OpenAI\u2019s annualized revenue reportedly hovers at $50B; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Vibe-coding startups look to advertising for growth, but spam risks loom capabilities from TechCrunch AI directly into technical workflows.",
+        "Developers": "Enables engineers to integrate OpenAI\u2019s annualized revenue reportedly hovers at $50B capabilities from TechCrunch AI directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
         "Researchers": "Provides reproducible methodology and reference capability disclosures documented by TechCrunch AI."
       },
-      "ai_whats_new": "Delivers Vibe-coding startups look to advertising for growth, but spam risks loom as documented in verified primary release notes from TechCrunch AI.",
+      "ai_whats_new": "Delivers OpenAI\u2019s annualized revenue reportedly hovers at $50B as documented in verified primary release notes from TechCrunch AI.",
       "ai_key_takeaways": [
         "Verified development tracked in Frontier Models.",
         "Primary documentation available from TechCrunch AI."
       ],
-      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
-      "original_source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
-      "word_count": 21,
+      "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by TechCrunch AI; awaiting further vendor confirmation or technical documentation.",
+      "original_source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "word_count": 29,
       "extraction_status": "fallback_summary",
       "content_hash": "",
       "extracted_content": {
-        "headline": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "word_count": 21,
+        "headline": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+        "word_count": 29,
         "reading_time": "1 min read",
         "extraction_status": "fallback_summary",
         "sections_count": 1
       },
       "reported_facts": [
-        "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
         "Official development released and documented by TechCrunch AI."
       ],
-      "what_changed": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "why_it_matters": "Expands compute capacity or improves inference efficiency, lowering latency and hardware hosting costs.",
+      "what_changed": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
       "affected_stakeholders": [
-        "Infrastructure Architects",
-        "DevOps Engineers",
-        "Hardware Procurement"
+        "Developers",
+        "Enterprise Decision Makers"
       ],
-      "potential_impact": "Analytical Projection: Compute scaling from Techcrunch may influence production latency profiles and hardware utilization benchmarks.",
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
       "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
-      "category": "AI Infrastructure",
-      "category_confidence": 0.92,
-      "category_rationale": "Matched hardware architecture, silicon accelerators, data center systems, or compute energy grid",
-      "topic": "AI Infrastructure",
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
       "source": "TechCrunch AI",
       "tier": "Independent Journalism",
       "trust_tier": 2,
       "is_official": false,
-      "published": "Dec 03, 22:22 UTC",
-      "published_at": "2026-12-03T22:22:38+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
-      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
-      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "image_type": "category_fallback",
-      "image_credit": "AI Infrastructure curation",
-      "image_fallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
-      "company": "techcrunch",
+      "published": "Dec 05, 00:14 UTC",
+      "published_at": "2026-12-05T00:14:47+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "openai",
       "reading_time": "1 min read",
       "key_points": [
-        "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
       ],
-      "detailed_analysis": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "detailed_analysis": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "audience_impact": {
-        "target": "For developers",
-        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with Techcrunch."
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
       },
-      "target_audience": "For developers",
-      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Techcrunch.",
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 70,
+      "freshness_score": 100,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
       "confidence_score": 85,
-      "pulse_score": 49.0,
-      "overall_score": 49.0,
+      "pulse_score": 53.8,
+      "overall_score": 53.8,
       "confidence_label": "medium",
       "evidence_status": "single_source",
       "evidence_label": "Single-Source Report",
       "independent_source_count": 1,
       "independent_publisher_count": 1,
       "score_reasons": [
+        "+ Novel capability / major architectural milestone (+30 novelty)",
         "+ Independent technology journalism desk (85 authority)"
       ],
-      "first_published_at": "2026-12-03T22:22:38+00:00",
-      "latest_updated_at": "2026-12-03T22:22:38+00:00",
+      "first_published_at": "2026-12-05T00:14:47+00:00",
+      "latest_updated_at": "2026-12-05T00:14:47+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -3483,9 +3363,9 @@
   ],
   "research_safety": [
     {
-      "id": "cluster_2",
-      "article_id": "cluster_2",
-      "article_url": "articles/cluster_2.json",
+      "id": "cluster_3",
+      "article_id": "cluster_3",
+      "article_url": "articles/cluster_3.json",
       "publisher_id": "openai",
       "publisher_group_id": "openai",
       "article_type": "sdk_api_update",
@@ -3553,7 +3433,7 @@
       "is_official": true,
       "published": "Dec 03, 12:00 UTC",
       "published_at": "2026-12-03T12:00:00+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://openai.com/index/how-we-measure-alignment",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
@@ -3576,7 +3456,7 @@
       "audience_impact_statement": "Exposes conversational vulnerability, alignment limits, and unintended persona behaviors in Openai models.",
       "importance_score": 75,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -3668,7 +3548,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3784,7 +3664,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3831,9 +3711,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_40",
-      "article_id": "cluster_40",
-      "article_url": "articles/cluster_40.json",
+      "id": "cluster_36",
+      "article_id": "cluster_36",
+      "article_url": "articles/cluster_36.json",
       "publisher_id": "huggingface",
       "publisher_group_id": "huggingface",
       "article_type": "research_paper",
@@ -3897,7 +3777,7 @@
       "is_official": true,
       "published": "Dec 04, 15:30 UTC",
       "published_at": "2026-12-04T15:30:06+00:00",
-      "last_fetched_at": "2026-12-04T22:04:43.080173+00:00",
+      "last_fetched_at": "2026-12-05T03:40:58.189174+00:00",
       "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
@@ -3948,38 +3828,37 @@
   "trending": [],
   "pulse_items": [
     {
-      "title": "Expanding AI access for California\u2019s public servants",
+      "title": "The demand for frontier intelligence",
       "topic": "Frontier Models",
       "category": "Frontier Models",
       "article_type": "frontier_launch",
       "signal_badge": "Frontier Launch",
       "company": "openai",
-      "published": "Dec 04, 16:00 UTC",
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "first_published_at": "2026-12-04T16:00:00+00:00",
-      "latest_updated_at": "2026-12-04T16:00:00+00:00",
-      "what_happened": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
-      "what_changed": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
-      "one_liner": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "published": "Dec 02, 20:00 UTC",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "first_published_at": "2026-12-02T20:00:00+00:00",
+      "latest_updated_at": "2026-12-02T20:00:00+00:00",
+      "what_happened": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "what_changed": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "one_liner": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
       "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.\n\nLearn how to request a quote.",
+      "detailed_analysis": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "key_points": [
-        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
-        "Learn how to request a quote."
+        "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
       ],
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "OpenAI News",
       "tier": "Official Lab",
       "audience_impact": {
-        "target": "For enterprise operators",
-        "impact": "Demonstrates practical operational automation and procurement pathways using Openai."
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
       },
-      "target_audience": "For enterprise operators",
-      "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using Openai.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
@@ -4016,37 +3895,38 @@
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-featured-image.png"
     },
     {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "title": "Joint statement on transition to post-quantum cryptography",
       "topic": "Frontier Models",
       "category": "Frontier Models",
       "article_type": "frontier_launch",
       "signal_badge": "Frontier Launch",
       "company": "openai",
-      "published": "Dec 02, 01:05 UTC",
-      "published_at": "2026-12-02T01:05:00+00:00",
-      "first_published_at": "2026-12-02T01:05:00+00:00",
-      "latest_updated_at": "2026-12-02T00:00:00+00:00",
-      "what_happened": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "what_changed": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "one_liner": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "published": "Dec 02, 08:00 UTC",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "first_published_at": "2026-12-02T08:00:00+00:00",
+      "latest_updated_at": "Recent",
+      "what_happened": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S.",
+      "what_changed": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S.",
+      "one_liner": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST\u2019s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST\u2019s post-quantum cryptography standards.",
       "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
       "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "detailed_analysis": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S.\n\ncall for faster adoption of NIST\u2019s post-quantum cryptography standards.",
       "key_points": [
-        "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S.",
+        "call for faster adoption of NIST\u2019s post-quantum cryptography standards."
       ],
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI News",
       "tier": "Official Lab",
       "audience_impact": {
-        "target": "For enterprise operators",
-        "impact": "Demonstrates practical operational automation and procurement pathways using Openai."
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
       },
-      "target_audience": "For enterprise operators",
-      "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using Openai.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Announcements",
@@ -4089,8 +3969,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 268352,
-      "forks": 61147,
+      "stars": 268391,
+      "forks": 61159,
       "language": "Python",
       "topics": [
         "ai",
@@ -4101,13 +3981,13 @@
         "claude"
       ],
       "license": "MIT",
-      "stars_gained_24h": null,
-      "stars_gained_7d": 1753,
-      "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+1753 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 249,
+      "stars_gained_7d": 1791,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+249); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-04T22:03:57Z",
-      "collected_at": "2026-12-04T22:04:39.739793+00:00"
+      "updated_at": "2026-12-05T03:40:37Z",
+      "collected_at": "2026-12-05T03:40:55.493305+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -4115,8 +3995,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-      "stars": 86507,
-      "forks": 15802,
+      "stars": 86520,
+      "forks": 15810,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -4127,124 +4007,48 @@
         "career-ops"
       ],
       "license": "MIT",
-      "stars_gained_24h": null,
-      "stars_gained_7d": 1305,
-      "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+1305 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 121,
+      "stars_gained_7d": 1285,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+121); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
       "updated_at": "2026-12-04T19:52:27Z",
-      "collected_at": "2026-12-04T22:04:39.739793+00:00"
+      "collected_at": "2026-12-05T03:40:55.493305+00:00"
     },
     {
-      "repository": "open-webui/open-webui",
-      "name": "open-webui",
-      "owner": "open-webui",
-      "url": "https://github.com/open-webui/open-webui",
-      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 160244,
-      "forks": 23248,
-      "language": "Svelte",
-      "topics": [
-        "ai",
-        "llm",
-        "llm-ui",
-        "llm-webui",
-        "llms",
-        "mcp"
-      ],
-      "license": "NOASSERTION",
-      "stars_gained_24h": null,
-      "stars_gained_7d": 556,
-      "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+556 stars); Active commit activity in the last 24h.",
-      "created_at": "2023-10-06T22:08:27Z",
-      "updated_at": "2026-12-04T04:26:54Z",
-      "collected_at": "2026-12-04T22:04:39.739793+00:00"
-    },
-    {
-      "repository": "langchain-ai/langchain",
-      "name": "langchain",
-      "owner": "langchain-ai",
-      "url": "https://github.com/langchain-ai/langchain",
-      "description": "The agent engineering platform.",
-      "stars": 150392,
-      "forks": 25237,
+      "repository": "ZhuLinsen/daily_stock_analysis",
+      "name": "daily_stock_analysis",
+      "owner": "ZhuLinsen",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": 75998,
+      "forks": 59476,
       "language": "Python",
       "topics": [
-        "agents",
-        "ai",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "deepagents"
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant",
+        "quantitative-finance"
       ],
       "license": "MIT",
-      "stars_gained_24h": null,
-      "stars_gained_7d": 314,
-      "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+314 stars); Active commit activity in the last 24h.",
-      "created_at": "2022-10-17T02:58:36Z",
-      "updated_at": "2026-12-04T21:43:09Z",
-      "collected_at": "2026-12-04T22:04:39.739793+00:00"
-    },
-    {
-      "repository": "Shubhamsaboo/awesome-llm-apps",
-      "name": "awesome-llm-apps",
-      "owner": "Shubhamsaboo",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 146882,
-      "forks": 21678,
-      "language": "Python",
-      "topics": [
-        "agents",
-        "llms",
-        "python",
-        "rag"
-      ],
-      "license": "Apache-2.0",
-      "stars_gained_24h": null,
-      "stars_gained_7d": 940,
-      "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+940 stars); Active commit activity in the last 24h.",
-      "created_at": "2024-04-29T05:30:25Z",
-      "updated_at": "2026-12-04T07:23:31Z",
-      "collected_at": "2026-12-04T22:04:39.739793+00:00"
-    },
-    {
-      "repository": "infiniflow/ragflow",
-      "name": "ragflow",
-      "owner": "infiniflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 95173,
-      "forks": 11505,
-      "language": "Go",
-      "topics": [
-        "agent-harness",
-        "agent-native-database",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search",
-        "ai"
-      ],
-      "license": "Apache-2.0",
-      "stars_gained_24h": null,
-      "stars_gained_7d": 339,
-      "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+339 stars); Active commit activity in the last 24h.",
-      "created_at": "2023-12-12T06:13:13Z",
-      "updated_at": "2026-12-04T15:32:39Z",
-      "collected_at": "2026-12-04T22:04:39.739793+00:00"
+      "stars_gained_24h": 107,
+      "stars_gained_7d": 981,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+107); Active commit activity in the last 24h.",
+      "created_at": "2026-01-10T06:43:20Z",
+      "updated_at": "2026-12-05T03:12:14Z",
+      "collected_at": "2026-12-05T03:40:55.493305+00:00"
     },
     {
       "repository": "morluto/rea",
       "name": "rea",
       "owner": "morluto",
       "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 489521,
-      "forks": 118292,
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 489697,
+      "forks": 118338,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -4255,39 +4059,115 @@
         "cpp"
       ],
       "license": "MIT",
-      "stars_gained_24h": null,
-      "stars_gained_7d": 8615,
-      "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+8615 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 929,
+      "stars_gained_7d": 8513,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+929); Active commit activity in the last 24h.",
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-04T21:58:11Z",
-      "collected_at": "2026-12-04T22:04:39.739793+00:00"
+      "updated_at": "2026-12-05T03:40:47Z",
+      "collected_at": "2026-12-05T03:40:55.493305+00:00"
     },
     {
-      "repository": "n8n-io/n8n",
-      "name": "n8n",
-      "owner": "n8n-io",
-      "url": "https://github.com/n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 213126,
-      "forks": 61747,
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "name": "awesome-llm-apps",
+      "owner": "Shubhamsaboo",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "stars": 146900,
+      "forks": 21686,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ],
+      "license": "Apache-2.0",
+      "stars_gained_24h": 99,
+      "stars_gained_7d": 930,
+      "developer_trend_score": 99.9,
+      "score_explanation": "Rapid 24h adoption (+99 stars); Active commit activity in the last 24h.",
+      "created_at": "2024-04-29T05:30:25Z",
+      "updated_at": "2026-12-04T07:23:31Z",
+      "collected_at": "2026-12-05T03:40:55.493305+00:00"
+    },
+    {
+      "repository": "open-webui/open-webui",
+      "name": "open-webui",
+      "owner": "open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "stars": 160253,
+      "forks": 23249,
+      "language": "Svelte",
+      "topics": [
+        "ai",
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp"
+      ],
+      "license": "NOASSERTION",
+      "stars_gained_24h": 68,
+      "stars_gained_7d": 554,
+      "developer_trend_score": 96.2,
+      "score_explanation": "Rapid 24h adoption (+68 stars); Active commit activity in the last 24h.",
+      "created_at": "2023-10-06T22:08:27Z",
+      "updated_at": "2026-12-05T03:40:46Z",
+      "collected_at": "2026-12-05T03:40:55.493305+00:00"
+    },
+    {
+      "repository": "Panniantong/Agent-Reach",
+      "name": "Agent-Reach",
+      "owner": "Panniantong",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+      "stars": 117224,
+      "forks": 10583,
+      "language": "Python",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code"
+      ],
+      "license": "MIT",
+      "stars_gained_24h": 209,
+      "stars_gained_7d": 1847,
+      "developer_trend_score": 96.0,
+      "score_explanation": "Breakout 24h star growth (+209); Active commit activity in the last 24h.",
+      "created_at": "2026-02-24T02:10:24Z",
+      "updated_at": "2026-12-04T13:06:06Z",
+      "collected_at": "2026-12-05T03:40:55.493305+00:00"
+    },
+    {
+      "repository": "thedotmack/claude-mem",
+      "name": "claude-mem",
+      "owner": "thedotmack",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "stars": 121773,
+      "forks": 10615,
       "language": "TypeScript",
       "topics": [
         "ai",
-        "apis",
-        "automation",
-        "cli",
-        "data-flow",
-        "development"
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb"
       ],
-      "license": "NOASSERTION",
-      "stars_gained_24h": null,
-      "stars_gained_7d": 737,
-      "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+737 stars); Active commit activity in the last 24h.",
-      "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-04T21:52:28Z",
-      "collected_at": "2026-12-04T22:04:39.739793+00:00"
+      "license": "Apache-2.0",
+      "stars_gained_24h": 119,
+      "stars_gained_7d": 1548,
+      "developer_trend_score": 96.0,
+      "score_explanation": "Breakout 24h star growth (+119); Active commit activity in the last 24h.",
+      "created_at": "2025-08-31T20:50:03Z",
+      "updated_at": "2026-12-05T02:00:14Z",
+      "collected_at": "2026-12-05T03:40:55.493305+00:00"
     }
   ],
   "source_health_summary": {
@@ -4297,21 +4177,21 @@
     "successful_fetches_count": 10,
     "failed_fetches_count": 0,
     "valid_empty_sources_count": 0,
-    "total_articles_received": 2572,
-    "rejected_by_relevance_count": 15,
-    "rejected_by_freshness_count": 1039,
-    "fresh_articles_accepted_count": 77,
-    "unique_article_count": 77
+    "total_articles_received": 2573,
+    "rejected_by_relevance_count": 16,
+    "rejected_by_freshness_count": 1044,
+    "fresh_articles_accepted_count": 71,
+    "unique_article_count": 71
   },
   "source_health_details": [
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-04T22:02:07.929135+00:00",
-      "last_success_at": "2026-12-04T22:02:07.929135+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.424681+00:00",
+      "last_success_at": "2026-12-05T03:40:12.424681+00:00",
       "fetch_status": "success",
       "http_status": 200,
-      "articles_received": 1445,
+      "articles_received": 1446,
       "articles_accepted": 15,
       "error_type": null,
       "error_message": null
@@ -4319,8 +4199,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-04T22:02:07.929748+00:00",
-      "last_success_at": "2026-12-04T22:02:07.929748+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.425497+00:00",
+      "last_success_at": "2026-12-05T03:40:12.425497+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 28,
@@ -4331,8 +4211,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-04T22:02:07.930204+00:00",
-      "last_success_at": "2026-12-04T22:02:07.930204+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.426021+00:00",
+      "last_success_at": "2026-12-05T03:40:12.426021+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -4343,10 +4223,10 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-04T22:02:07.930621+00:00",
-      "last_success_at": "2026-12-04T22:02:07.930621+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.426481+00:00",
+      "last_success_at": "2026-12-05T03:40:12.426481+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 1,
       "articles_accepted": 0,
       "error_type": null,
@@ -4355,34 +4235,34 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-04T22:02:07.931062+00:00",
-      "last_success_at": "2026-12-04T22:02:07.931062+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.426947+00:00",
+      "last_success_at": "2026-12-05T03:40:12.426947+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
-      "articles_accepted": 8,
+      "articles_accepted": 4,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-04T22:02:07.931768+00:00",
-      "last_success_at": "2026-12-04T22:02:07.931768+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.428075+00:00",
+      "last_success_at": "2026-12-05T03:40:12.428075+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 928,
-      "articles_accepted": 6,
+      "articles_accepted": 5,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-04T22:02:07.937281+00:00",
-      "last_success_at": "2026-12-04T22:02:07.937281+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.432734+00:00",
+      "last_success_at": "2026-12-05T03:40:12.432734+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 2,
       "error_type": null,
@@ -4391,8 +4271,8 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-04T22:02:07.937755+00:00",
-      "last_success_at": "2026-12-04T22:02:07.937755+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.433747+00:00",
+      "last_success_at": "2026-12-05T03:40:12.433747+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -4403,22 +4283,22 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-04T22:02:07.939290+00:00",
-      "last_success_at": "2026-12-04T22:02:07.939290+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.436811+00:00",
+      "last_success_at": "2026-12-05T03:40:12.436811+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
-      "articles_accepted": 12,
+      "articles_accepted": 11,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-04T22:02:07.940759+00:00",
-      "last_success_at": "2026-12-04T22:02:07.940759+00:00",
+      "last_attempt_at": "2026-12-05T03:40:12.439185+00:00",
+      "last_success_at": "2026-12-05T03:40:12.439185+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 7,
       "error_type": null,
@@ -4428,11 +4308,11 @@
   "extraction_telemetry": {
     "extraction_attempts": 18,
     "successful_full_body_extractions": 11,
-    "cached_content": 9,
+    "cached_content": 11,
     "rss_only_fallbacks": 7,
     "blocked_pages": 0,
     "missing_content": 0,
-    "average_extracted_word_count": 883.2,
+    "average_extracted_word_count": 812.9,
     "ai_enhancement_success": 0,
     "ai_fallback_usage": 18
   }
