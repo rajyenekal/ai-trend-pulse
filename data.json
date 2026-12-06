@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "data_status": "fresh",
-  "generated_at": "2026-12-05T20:57:57.355949+00:00",
-  "last_successful_update": "2026-12-05T20:57:57.355949+00:00",
-  "last_attempt_at": "2026-12-05T20:57:57.355949+00:00",
+  "data_status": "source_linked",
+  "generated_at": "2026-12-06T02:24:27.221465+00:00",
+  "last_successful_update": "2026-12-06T02:24:27.221465+00:00",
+  "last_attempt_at": "2026-12-06T02:24:27.221465+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
-    "total_developments_today": 68,
-    "last_updated": "2026-12-05T20:57:57.355949+00:00",
+    "total_developments_today": 67,
+    "last_updated": "2026-12-06T02:24:27.221465+00:00",
     "briefing_text": "Today's AI developments span AI Safety, Frontier Models, and AI Agents. Research and engineering teams are focusing on verifiable model evaluations, practical agentic workflows, and production reliability.",
     "top_developments": [
       {
@@ -283,160 +283,40 @@
       ]
     }
   ],
-  "takeaway": "Leading AI labs are increasingly coordinating on national security and cryptographic standards while continuing aggressive public and private sector deployments. Meanwhile, ongoing competitive tensions are shifting model distillation targets toward less restrictive providers as major developers lock down frontier weights.",
+  "takeaway": "Frontier research labs and independent publications report accelerating momentum across reasoning architectures, developer agents, and regulatory compliance standards.",
   "trends": [
     {
-      "title": "Anthropic and OpenAI Coordinate on Mathematical Weaknesses in Internet Cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "trend_type": "emerging_theme",
-      "article_type": "security_vulnerability",
-      "signal_badge": "Security & Policy",
-      "theme_relationship": "Both Anthropic and OpenAI issued coordinated warnings regarding foundational mathematical weaknesses in current internet cryptography while backing NIST's post-quantum standards.",
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Researchers at Anthropic and OpenAI found weaknesses in internet-protecting cryptography during evaluations of unreleased models.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_f33736d5d378",
-              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "OpenAI and Anthropic strongly endorse NIST Post-Quantum Cryptography standards as urged by U.S. government guidance.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_2c0557ab1212",
-              "canonical_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "We strongly support the guidance issued(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_anthropic_news_f33736d5d378",
-          "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_openai_news_2c0557ab1212",
-          "canonical_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "We strongly support the guidance issued(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "Researchers at Anthropic and OpenAI independently identified legacy mathematical weaknesses in internet encryption while evaluating unreleased models, urging rapid transition to NIST post-quantum standards.",
-      "what_changed": "Researchers at Anthropic and OpenAI independently identified legacy mathematical weaknesses in internet encryption while evaluating unreleased models, urging rapid transition to NIST post-quantum standards.",
-      "why_it_matters": "While not posing an immediate threat to NIST post-quantum standards, these revelations emphasize the urgency for enterprises and governments to migrate away from vulnerable legacy cryptographic algorithms.",
-      "who_affected": "Enterprises, Governments, and AI Practitioners",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "Anthropic Official News and OpenAI News",
-      "tier": "Official Lab",
-      "status": "emerging_theme",
-      "evidence_article_ids": [
-        "art_anthropic_news_f33736d5d378",
-        "art_openai_news_2c0557ab1212"
-      ],
-      "evidence_urls": [
-        "https://www.anthropic.com/news/joint-statement-cryptography",
-        "https://openai.com/index/joint-statement-post-quantum-cryptography"
-      ],
-      "topic": "Frontier Models",
-      "company": "openai",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Enterprises",
-        "Governments",
-        "Ai Practitioners"
-      ],
-      "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
-      },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 2,
-      "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
-      "independent_source_count": 1,
-      "key_points": [
-        "Researchers at Anthropic and OpenAI independently identified legacy mathematical weaknesses in internet encryption while evaluating unreleased models, urging rapid transition to NIST post-quantum standards.",
-        "While not posing an immediate threat to NIST post-quantum standards, these revelations emphasize the urgency for enterprises and governments to migrate away from vulnerable legacy cryptographic algorithms."
-      ],
-      "detailed_analysis": "Researchers at Anthropic and OpenAI independently identified legacy mathematical weaknesses in internet encryption while evaluating unreleased models, urging rapid transition to NIST post-quantum standards.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic and OpenAI Coordinate on Mathematical Weaknesses in Internet Cryptography",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Chinese Developers Shift Distillation Targets to Google Gemini Following Stricter Defenses",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
       "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
       "trend_type": "single_development",
-      "article_type": "case_study_pr",
-      "signal_badge": "Case Study",
-      "theme_relationship": null,
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "trend_signal_diversity": 1,
+      "claim_corroboration": 1,
+      "independent_publisher_count": 1,
+      "published_at": "2026-12-05T16:07:52+00:00",
+      "first_published_at": "2026-12-05T16:07:52+00:00",
+      "latest_updated_at": "2026-12-05T16:07:52+00:00",
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Demonstrable technical significance: distillation (+8 tech)",
+        "+ Independent technology journalism desk (85 authority)"
+      ],
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Chinese developers are attempting to reproduce Gemini 4 capabilities via distillation following restrictions enacted by OpenAI and Anthropic.",
+          "text": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
           "evidence": [
             {
-              "article_id": "art_the_decoder_a21edafd3fb8",
+              "article_id": "cluster_60",
               "canonical_url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
               "publisher_id": "the_decoder",
               "publisher_group_id": "the_decoder",
               "source_name": "The Decoder",
               "trust_tier": 2,
               "is_official": false,
-              "source_type": "publication",
-              "supporting_excerpt": "Chinese AI developers are increasingly trying to copy the capabilities of Google's Gemini 4 Carbon and Gemini 4 Neon models through distillation, according to The Information.",
-              "text_verified": false
+              "supporting_excerpt": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+              "text_verified": true
             }
           ],
           "claim_corroboration": 1,
@@ -445,112 +325,102 @@
       ],
       "evidence_objects": [
         {
-          "article_id": "art_the_decoder_a21edafd3fb8",
+          "article_id": "cluster_60",
           "canonical_url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
           "publisher_id": "the_decoder",
           "publisher_group_id": "the_decoder",
           "source_name": "The Decoder",
           "trust_tier": 2,
           "is_official": false,
-          "source_type": "publication",
-          "supporting_excerpt": "Chinese AI developers are increasingly trying to copy the capabilities of Google's Gemini 4 Carbon and Gemini 4 Neon models through distillation, according to The Information.",
-          "text_verified": false
+          "supporting_excerpt": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+          "text_verified": true
         }
       ],
-      "what_happened": "Chinese AI developers have turned to distilling Google's Gemini 4 models after OpenAI and Anthropic increased countermeasures against unauthorized model copying.",
-      "what_changed": "Chinese AI developers have turned to distilling Google's Gemini 4 models after OpenAI and Anthropic increased countermeasures against unauthorized model copying.",
-      "why_it_matters": "Distillation evasions reveal an ongoing geopolitical cat-and-mouse game where restrictions by leading frontier providers push distillation pressure onto alternative commercial APIs.",
-      "who_affected": "AI Practitioners and Developers",
+      "what_happened": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+      "what_changed": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Openai.",
+      "reported_facts": [
+        "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+        "Official development released and documented by The Decoder."
+      ],
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.9,
-      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "category": "AI Safety",
+      "category_confidence": 0.95,
+      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
+      "who_affected": "Developers, Enterprise Decision Makers",
       "source": "The Decoder",
       "tier": "Independent Journalism",
-      "status": "single_source",
+      "status": "source_linked",
       "evidence_article_ids": [
-        "art_the_decoder_a21edafd3fb8"
+        "cluster_60"
       ],
       "evidence_urls": [
         "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models"
       ],
-      "topic": "Frontier Models",
-      "company": "google",
-      "reading_time": "1 min read",
+      "topic": "AI Safety",
+      "company": "openai",
+      "reading_time": "2 min read",
       "audience_pills": [
-        "Ai Practitioners",
-        "Developers"
+        "Developers",
+        "Enterprise Decision Makers"
       ],
       "audience_impact": {
-        "target": "For developers",
-        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with Google."
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai."
       },
-      "target_audience": "For developers",
-      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Google.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
       "evidence_status": "single_source",
       "evidence_label": "Single-Source Report",
       "independent_source_count": 1,
       "key_points": [
-        "Chinese AI developers have turned to distilling Google's Gemini 4 models after OpenAI and Anthropic increased countermeasures against unauthorized model copying.",
-        "Distillation evasions reveal an ongoing geopolitical cat-and-mouse game where restrictions by leading frontier providers push distillation pressure onto alternative commercial APIs."
+        "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports."
       ],
-      "detailed_analysis": "Chinese AI developers have turned to distilling Google's Gemini 4 models after OpenAI and Anthropic increased countermeasures against unauthorized model copying.",
-      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Chinese Developers Shift Distillation Targets to Google Gemini Following Stricter Defenses",
-      "image_type": "official_asset",
-      "image_credit": "Google announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+      "detailed_analysis": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall-1200x670.png",
+      "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall-1200x670.png",
+      "image_alt": "Visual representation for Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "OpenAI Expands Enterprise and Public Sector Footprint via Salesforce and California State Partnerships",
+      "title": "Expanding AI access for California\u2019s public servants",
       "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "trend_type": "emerging_theme",
-      "article_type": "case_study_pr",
-      "signal_badge": "Case Study",
-      "theme_relationship": "OpenAI is simultaneously deploying its models into enterprise business workflows and broad-scale state government public sector infrastructure.",
+      "trend_type": "single_development",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "trend_signal_diversity": 1,
+      "claim_corroboration": 1,
+      "independent_publisher_count": 1,
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "first_published_at": "2026-12-04T16:00:00+00:00",
+      "latest_updated_at": "2026-12-04T16:00:00+00:00",
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "OpenAI partnered with the State of California to grant state and local government employees access to AI tools.",
+          "text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
           "evidence": [
             {
-              "article_id": "art_openai_news_70453a865418",
+              "article_id": "cluster_2",
               "canonical_url": "https://openai.com/index/expanding-ai-access-california-government",
               "publisher_id": "openai",
               "publisher_group_id": "openai",
               "source_name": "OpenAI News",
               "trust_tier": 1,
               "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California\u2019s state and local government workforce.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "Salesforce and OpenAI expanded their integration to bring sales and revenue workflows into ChatGPT while embedding OpenAI models across Salesforce products.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_2e134d9c4e6e",
-              "canonical_url": "https://openai.com/index/expanding-our-salesforce-partnership",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "We\u2019re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products",
-              "text_verified": false
+              "supporting_excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+              "text_verified": true
             }
           ],
           "claim_corroboration": 1,
@@ -559,59 +429,49 @@
       ],
       "evidence_objects": [
         {
-          "article_id": "art_openai_news_70453a865418",
+          "article_id": "cluster_2",
           "canonical_url": "https://openai.com/index/expanding-ai-access-california-government",
           "publisher_id": "openai",
           "publisher_group_id": "openai",
           "source_name": "OpenAI News",
           "trust_tier": 1,
           "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California\u2019s state and local government workforce.",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_openai_news_2e134d9c4e6e",
-          "canonical_url": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "We\u2019re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products",
-          "text_verified": false
+          "supporting_excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "text_verified": true
         }
       ],
-      "what_happened": "OpenAI entered a statewide agreement to provide California government workers with AI tools while expanding its enterprise integration across Salesforce workflows.",
-      "what_changed": "OpenAI entered a statewide agreement to provide California government workers with AI tools while expanding its enterprise integration across Salesforce workflows.",
-      "why_it_matters": "Direct institutional partnerships accelerate the standardisation of commercial AI workflows across both enterprise revenue pipelines and civil administration.",
-      "who_affected": "Enterprises and Developers",
+      "what_happened": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+      "what_changed": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
+      "reported_facts": [
+        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+        "Learn how to request a quote."
+      ],
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
       "category_confidence": 0.7,
       "category_rationale": "General frontier AI development or ecosystem milestone",
+      "who_affected": "Developers, Enterprise Decision Makers",
       "source": "OpenAI News",
       "tier": "Official Lab",
-      "status": "emerging_theme",
+      "status": "official_claim",
       "evidence_article_ids": [
-        "art_openai_news_70453a865418",
-        "art_openai_news_2e134d9c4e6e"
+        "cluster_2"
       ],
       "evidence_urls": [
-        "https://openai.com/index/expanding-ai-access-california-government",
-        "https://openai.com/index/expanding-our-salesforce-partnership"
+        "https://openai.com/index/expanding-ai-access-california-government"
       ],
       "topic": "Frontier Models",
       "company": "openai",
-      "reading_time": "1 min read",
+      "reading_time": "2 min read",
       "audience_pills": [
-        "Enterprises",
-        "Developers"
+        "Developers",
+        "Enterprise Decision Makers"
       ],
       "audience_impact": {
         "target": "For enterprise operators",
@@ -619,247 +479,105 @@
       },
       "target_audience": "For enterprise operators",
       "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using Openai.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 2,
-      "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
-      "independent_source_count": 1,
-      "key_points": [
-        "OpenAI entered a statewide agreement to provide California government workers with AI tools while expanding its enterprise integration across Salesforce workflows.",
-        "Direct institutional partnerships accelerate the standardisation of commercial AI workflows across both enterprise revenue pipelines and civil administration."
-      ],
-      "detailed_analysis": "OpenAI entered a statewide agreement to provide California government workers with AI tools while expanding its enterprise integration across Salesforce workflows.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI Expands Enterprise and Public Sector Footprint via Salesforce and California State Partnerships",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Rapid Surge in Business Demand for Reasoning-Focused Frontier Models",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "theme_relationship": null,
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Commercial requests for reasoning models have grown threefold over seven months.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_320617910fd8",
-              "canonical_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Business users now send three times as many requests to large reasoning models as they did seven months ago.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_openai_news_320617910fd8",
-          "canonical_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Business users now send three times as many requests to large reasoning models as they did seven months ago.",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "OpenAI reported that business user requests for large reasoning models have tripled over the past seven months.",
-      "what_changed": "OpenAI reported that business user requests for large reasoning models have tripled over the past seven months.",
-      "why_it_matters": "Rapid adoption of reasoning models reflects an enterprise transition toward compute-heavy workloads tackling complex problem-solving over extended time horizons.",
-      "who_affected": "Enterprises and AI Practitioners",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "status": "official_announcement",
-      "evidence_article_ids": [
-        "art_openai_news_320617910fd8"
-      ],
-      "evidence_urls": [
-        "https://openai.com/index/the-demand-for-frontier-intelligence"
-      ],
-      "topic": "Frontier Models",
-      "company": "openai",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Enterprises",
-        "Ai Practitioners"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
       "evidence_status": "official_announcement",
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI reported that business user requests for large reasoning models have tripled over the past seven months.",
-        "Rapid adoption of reasoning models reflects an enterprise transition toward compute-heavy workloads tackling complex problem-solving over extended time horizons."
+        "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+        "Learn how to request a quote."
       ],
-      "detailed_analysis": "OpenAI reported that business user requests for large reasoning models have tripled over the past seven months.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Rapid Surge in Business Demand for Reasoning-Focused Frontier Models",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
+      "detailed_analysis": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.\n\nLearn how to request a quote.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+      "image_alt": "Visual representation for Expanding AI access for California\u2019s public servants",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Anthropic Closes Initial Public Offering and Establishes Public Benefit Fund",
-      "link": "https://www.anthropic.com/news/ipo-close",
-      "trend_type": "emerging_theme",
-      "article_type": "policy_regulation",
-      "signal_badge": "Security & Policy",
-      "theme_relationship": "Anthropic paired the pricing and closing of its major public offering with governance commitments directed to its Long-Term Benefit Trust and Public Benefit Fund.",
+      "title": "Joint Statement Cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "trend_type": "single_development",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "trend_signal_diversity": 1,
+      "claim_corroboration": 2,
+      "independent_publisher_count": 2,
+      "published_at": null,
+      "first_published_at": "Recent",
+      "latest_updated_at": "2026-12-05T09:00:00+00:00",
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ Corroborated by 2 independent publishers (+10 evidence)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Anthropic closed its initial public offering of 1,127,000,000 shares of Class A common stock at $83.00 per share.",
+          "text": "Official news announcement from Anthropic: Joint Statement Cryptography.",
           "evidence": [
             {
-              "article_id": "art_anthropic_news_4b11daad4414",
-              "canonical_url": "https://www.anthropic.com/news/ipo-close",
+              "article_id": "cluster_1",
+              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
               "publisher_id": "anthropic",
               "publisher_group_id": "anthropic",
               "source_name": "Anthropic Official News",
               "trust_tier": 1,
               "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share",
-              "text_verified": false
-            },
-            {
-              "article_id": "art_anthropic_news_58048a0245ef",
-              "canonical_url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share.",
-              "text_verified": false
+              "supporting_excerpt": "Official news announcement from Anthropic: Joint Statement Cryptography.",
+              "text_verified": true
             }
           ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "Anthropic established a Public Benefit Fund committing 5% of company shares with dynamic increases tied to company valuation gains.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_a4f7bd1fdab9",
-              "canonical_url": "https://www.anthropic.com/news/public-benefit-fund",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Subject to stockholder approval, 5% of Anthropic\u2019s shares will be committed today, with an additional 2% added at the board\u2019s discretion for every 50% increase in the company\u2019s value above a set baseline.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
+          "claim_corroboration": 2,
+          "verification_status": "independently_corroborated"
         }
       ],
       "evidence_objects": [
         {
-          "article_id": "art_anthropic_news_4b11daad4414",
-          "canonical_url": "https://www.anthropic.com/news/ipo-close",
+          "article_id": "cluster_1",
+          "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "publisher_id": "anthropic",
           "publisher_group_id": "anthropic",
           "source_name": "Anthropic Official News",
           "trust_tier": 1,
           "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_anthropic_news_58048a0245ef",
-          "canonical_url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share.",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_anthropic_news_a4f7bd1fdab9",
-          "canonical_url": "https://www.anthropic.com/news/public-benefit-fund",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Subject to stockholder approval, 5% of Anthropic\u2019s shares will be committed today, with an additional 2% added at the board\u2019s discretion for every 50% increase in the company\u2019s value above a set baseline.",
-          "text_verified": false
+          "supporting_excerpt": "Official news announcement from Anthropic: Joint Statement Cryptography.",
+          "text_verified": true
         }
       ],
-      "what_happened": "Anthropic priced and closed its initial public offering at $83.00 per share while formally allocating an equity commitment toward the Anthropic Public Benefit Fund.",
-      "what_changed": "Anthropic priced and closed its initial public offering at $83.00 per share while formally allocating an equity commitment toward the Anthropic Public Benefit Fund.",
-      "why_it_matters": "The capital transition underscores how public benefit corporations in frontier AI seek to balance market liquidity with long-term trust and governance commitments.",
-      "who_affected": "Enterprises and Consumers",
+      "what_happened": "Official news announcement from Anthropic: Joint Statement Cryptography.",
+      "what_changed": "Official news announcement from Anthropic: Joint Statement Cryptography.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
+      "reported_facts": [
+        "Official news announcement from Anthropic: Joint Statement Cryptography.",
+        "Official development released and documented by Anthropic Official News."
+      ],
+      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
       "category_confidence": 0.7,
       "category_rationale": "General frontier AI development or ecosystem milestone",
+      "who_affected": "Developers, Enterprise Decision Makers",
       "source": "Anthropic Official News",
       "tier": "Official Lab",
-      "status": "emerging_theme",
+      "status": "official_claim",
       "evidence_article_ids": [
-        "art_anthropic_news_4b11daad4414",
-        "art_anthropic_news_58048a0245ef",
-        "art_anthropic_news_a4f7bd1fdab9"
+        "cluster_1"
       ],
       "evidence_urls": [
-        "https://www.anthropic.com/news/ipo-close",
-        "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-        "https://www.anthropic.com/news/public-benefit-fund"
+        "https://www.anthropic.com/news/joint-statement-cryptography"
       ],
       "topic": "Frontier Models",
       "company": "anthropic",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Enterprises",
-        "Consumers"
+        "Developers",
+        "Enterprise Decision Makers"
       ],
       "audience_impact": {
         "target": "For practitioners & teams",
@@ -867,29 +585,129 @@
       },
       "target_audience": "For practitioners & teams",
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
+      "evidence_status": "independently_corroborated",
+      "evidence_label": "Official announcement + 1 independent reports",
+      "independent_source_count": 2,
+      "key_points": [
+        "Official news announcement from Anthropic: Joint Statement Cryptography."
+      ],
+      "detailed_analysis": "Official news announcement from Anthropic: Joint Statement Cryptography.",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "image_alt": "Visual representation for Joint Statement Cryptography",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "trend_type": "single_development",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "trend_signal_diversity": 1,
       "claim_corroboration": 1,
-      "trend_signal_diversity": 3,
-      "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
+      "independent_publisher_count": 1,
+      "published_at": "2026-12-01T17:01:46+00:00",
+      "first_published_at": "2026-12-01T17:01:46+00:00",
+      "latest_updated_at": "2026-12-01T17:01:46+00:00",
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "CellGemma: Predicting cell responses to help accelerate cancer research.",
+          "evidence": [
+            {
+              "article_id": "cluster_27",
+              "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+              "publisher_id": "google_deepmind",
+              "publisher_group_id": "google",
+              "source_name": "Google DeepMind",
+              "trust_tier": 1,
+              "is_official": true,
+              "supporting_excerpt": "CellGemma: Predicting cell responses to help accelerate cancer research.",
+              "text_verified": true
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "cluster_27",
+          "canonical_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+          "publisher_id": "google_deepmind",
+          "publisher_group_id": "google",
+          "source_name": "Google DeepMind",
+          "trust_tier": 1,
+          "is_official": true,
+          "supporting_excerpt": "CellGemma: Predicting cell responses to help accelerate cancer research.",
+          "text_verified": true
+        }
+      ],
+      "what_happened": "CellGemma: Predicting cell responses to help accelerate cancer research.",
+      "what_changed": "CellGemma: Predicting cell responses to help accelerate cancer research.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Google.",
+      "reported_facts": [
+        "Official development released and documented by Google DeepMind."
+      ],
+      "potential_impact": "Analytical Projection: Developments from Google may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "who_affected": "Developers, Enterprise Decision Makers",
+      "source": "Google DeepMind",
+      "tier": "Official Lab",
+      "status": "official_claim",
+      "evidence_article_ids": [
+        "cluster_27"
+      ],
+      "evidence_urls": [
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+      ],
+      "topic": "Frontier Models",
+      "company": "google",
+      "reading_time": "5 min read",
+      "audience_pills": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "audience_impact": {
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Google."
+      },
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Google.",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Anthropic priced and closed its initial public offering at $83.00 per share while formally allocating an equity commitment toward the Anthropic Public Benefit Fund.",
-        "The capital transition underscores how public benefit corporations in frontier AI seek to balance market liquidity with long-term trust and governance commitments."
+        "Strategic development announced in Frontier Models."
       ],
-      "detailed_analysis": "Anthropic priced and closed its initial public offering at $83.00 per share while formally allocating an equity commitment toward the Anthropic Public Benefit Fund.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic Closes Initial Public Offering and Establishes Public Benefit Fund",
-      "image_type": "official_asset",
-      "image_credit": "Anthropic announcement visual",
+      "detailed_analysis": "CellGemma: Predicting cell responses to help accelerate cancer research.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "image_alt": "Visual representation for CellGemma: Predicting cell responses to help accelerate cancer research",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     }
   ],
   "top_stories": [
     {
-      "id": "cluster_61",
-      "article_id": "cluster_61",
-      "article_url": "articles/cluster_61.json",
+      "id": "cluster_60",
+      "article_id": "cluster_60",
+      "article_url": "articles/cluster_60.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "frontier_launch",
@@ -925,13 +743,13 @@
       "ai_limitations": "Hardware & infrastructure bounds: Realized cluster throughput depends on datacenter thermal limits, memory bandwidth, and interconnect topology.",
       "original_source_url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
       "word_count": 497,
-      "extraction_status": "extracted",
+      "extraction_status": "cached",
       "content_hash": "22afe82d6b80d651",
       "extracted_content": {
         "headline": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
         "word_count": 497,
         "reading_time": "2 min read",
-        "extraction_status": "extracted",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
@@ -958,7 +776,7 @@
       "is_official": false,
       "published": "Dec 05, 16:07 UTC",
       "published_at": "2026-12-05T16:07:52+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall-1200x670.png",
       "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall-1200x670.png",
@@ -980,7 +798,7 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
       "importance_score": 100,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1076,7 +894,7 @@
       "is_official": true,
       "published": "Dec 04, 16:00 UTC",
       "published_at": "2026-12-04T16:00:00+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://openai.com/index/expanding-ai-access-california-government",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
@@ -1124,9 +942,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_49",
-      "article_id": "cluster_49",
-      "article_url": "articles/cluster_49.json",
+      "id": "cluster_48",
+      "article_id": "cluster_48",
+      "article_url": "articles/cluster_48.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "security_vulnerability",
@@ -1191,7 +1009,7 @@
       "is_official": false,
       "published": "Dec 05, 20:22 UTC",
       "published_at": "2026-12-05T20:22:40+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -1213,7 +1031,7 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
       "importance_score": 80,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1237,9 +1055,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_59",
-      "article_id": "cluster_59",
-      "article_url": "articles/cluster_59.json",
+      "id": "cluster_58",
+      "article_id": "cluster_58",
+      "article_url": "articles/cluster_58.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "security_vulnerability",
@@ -1304,7 +1122,7 @@
       "is_official": false,
       "published": "Dec 05, 20:04 UTC",
       "published_at": "2026-12-05T20:04:56+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -1327,7 +1145,7 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
       "importance_score": 80,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1422,7 +1240,7 @@
       "is_official": true,
       "published": "Dec 04, 15:47 UTC",
       "published_at": "2026-12-04T15:47:36+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-featured-image.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-featured-image.png",
@@ -1541,7 +1359,7 @@
       "is_official": true,
       "published": "Dec 02, 20:00 UTC",
       "published_at": "2026-12-02T20:00:00+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
@@ -1625,13 +1443,13 @@
       "ai_limitations": "First-party disclosures: Capability metrics reflect vendor-conducted benchmarks; independent third-party reproduction and long-term production validation remain ongoing.",
       "original_source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "word_count": 310,
-      "extraction_status": "extracted",
+      "extraction_status": "cached",
       "content_hash": "3671dccf68f578f9",
       "extracted_content": {
         "headline": "Joint Statement Cryptography",
         "word_count": 310,
         "reading_time": "1 min read",
-        "extraction_status": "extracted",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
@@ -1658,7 +1476,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -1788,7 +1606,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1906,7 +1724,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://www.anthropic.com/news/public-benefit-fund",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/85648c93880ac27347f8e6a4008650a65c12ede8-1200x630.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/85648c93880ac27347f8e6a4008650a65c12ede8-1200x630.jpg",
@@ -2022,7 +1840,7 @@
       "is_official": true,
       "published": "Dec 02, 01:05 UTC",
       "published_at": "2026-12-02T01:05:00+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://openai.com/index/expanding-our-salesforce-partnership",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
@@ -2152,7 +1970,7 @@
       "is_official": true,
       "published": "Dec 01, 17:01 UTC",
       "published_at": "2026-12-01T17:01:46+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
@@ -2270,7 +2088,7 @@
       "is_official": true,
       "published": "Dec 01, 16:58 UTC",
       "published_at": "2026-12-01T16:58:29+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -2317,9 +2135,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_47",
-      "article_id": "cluster_47",
-      "article_url": "articles/cluster_47.json",
+      "id": "cluster_46",
+      "article_id": "cluster_46",
+      "article_url": "articles/cluster_46.json",
       "publisher_id": "the_verge",
       "publisher_group_id": "vox_media",
       "article_type": "sdk_api_update",
@@ -2331,33 +2149,35 @@
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-      "ai_what_happened": "The Verge AI published verified documentation on OpenAI slapped with a human rights complaint over its climate pollution.",
+      "ai_overview": "OpenAI is failing to prevent \u201chuman rights harms\u201d brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. OpenAI slapped with a human rights complaint over its climate pollution The complaint isn\u2019t legally binding, but advocates hope it could fuel future legal challenges against AI companies.",
+      "ai_what_happened": "The complaint makes the case that OpenAI is \u201cfailing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\u201d The company\u2019s plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege.",
       "ai_key_details": [
-        "Primary documentation verified from The Verge AI."
+        "The complaint, filed by international organization ClientEarth and European think tank Leitmotiv, won\u2019t require OpenAI to appear in court.",
+        "But it could trigger a human rights investigation into OpenAI\u2019s business dealings, potentially becoming fodder for lawsuits in the future against the company and others developing energy-intensive AI models."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for OpenAI slapped with a human rights complaint over its climate pollution from The Verge AI.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Verge AI for OpenAI slapped with a human rights complaint over its climate pollution; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "\u201cAs we build the infrastructure that powers AI, we have a responsibility to reduce our impact on the climate and protect the resources local communities depend on,\u201d OpenAI spokesperson Aaron McLear says in an email to The Verge in response to the complaint.",
+      "ai_technical_breakdown": "Citing an OpenAI investor memo that sets a goal of reaching 30GW of compute capacity by 2030, Leitmotiv modeled out the associated greenhouse gas emissions estimating the equivalent of 115,78 megatonnes of carbon dioxide released into the atmosphere.",
       "ai_industry_impact": {
         "Developers": "Enables engineers to integrate OpenAI slapped with a human rights complaint over its climate pollution capabilities from The Verge AI directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
         "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Verge AI."
       },
-      "ai_whats_new": "Delivers OpenAI slapped with a human rights complaint over its climate pollution as documented in verified primary release notes from The Verge AI.",
+      "ai_whats_new": "OpenAI did share data on emissions from its direct operations and electricity use with California under the state\u2019s new disclosure rules.",
       "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from The Verge AI."
+        "It could trigger a human rights investigation into OpenAI\u2019s business dealings \u201cA clarification from this [UN] body could enable others to litigate against the large AI companies, tech companies on the basis of their climate change-related human rights impacts,\u201d Natascha Hospedales, law and policy advisor at ClientEarth, tells The Verge.",
+        "\u201cThat could potentially be larger than even just related to one single company.\u201d They sent the complaint on December 1st to the \u201cspecial procedures\u201d body of the UN Human Rights Council, which includes experts or \u201cspecial rapporteurs\u201d that focus on specific issues like climate change or business.",
+        "Rapporteurs conduct investigations into alleged abuses and publish reports on their findings."
       ],
-      "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by The Verge AI; awaiting further vendor confirmation or technical documentation.",
+      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
       "original_source_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "word_count": 33,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
+      "word_count": 820,
+      "extraction_status": "extracted",
+      "content_hash": "f80b67764ad4ddaf",
       "extracted_content": {
         "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
-        "word_count": 33,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
+        "word_count": 820,
+        "reading_time": "4 min read",
+        "extraction_status": "extracted",
         "sections_count": 1
       },
       "reported_facts": [
@@ -2384,16 +2204,16 @@
       "is_official": false,
       "published": "Dec 03, 20:22 UTC",
       "published_at": "2026-12-03T20:22:46+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
       "image_alt": "Visual representation for OpenAI slapped with a human rights complaint over its climate pollution",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "company": "openai",
-      "reading_time": "1 min read",
+      "reading_time": "4 min read",
       "key_points": [
         "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges."
       ],
@@ -2431,9 +2251,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_40",
-      "article_id": "cluster_40",
-      "article_url": "articles/cluster_40.json",
+      "id": "cluster_39",
+      "article_id": "cluster_39",
+      "article_url": "articles/cluster_39.json",
       "publisher_id": "mit_tech_review",
       "publisher_group_id": "mit",
       "article_type": "policy_regulation",
@@ -2498,7 +2318,7 @@
       "is_official": false,
       "published": "Dec 03, 14:00 UTC",
       "published_at": "2026-12-03T14:00:00+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -2545,9 +2365,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_56",
-      "article_id": "cluster_56",
-      "article_url": "articles/cluster_56.json",
+      "id": "cluster_55",
+      "article_id": "cluster_55",
+      "article_url": "articles/cluster_55.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "policy_regulation",
@@ -2613,7 +2433,7 @@
       "is_official": false,
       "published": "Dec 03, 16:40 UTC",
       "published_at": "2026-12-03T16:40:08+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
       "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
@@ -2726,7 +2546,7 @@
       "is_official": true,
       "published": "Nov 30, 18:55 UTC",
       "published_at": "2026-11-30T18:55:54+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2844,7 +2664,7 @@
       "is_official": true,
       "published": "Nov 24, 13:07 UTC",
       "published_at": "2026-11-24T13:07:53+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -2889,242 +2709,13 @@
       "eligible_for_briefing": true,
       "related_sources": [],
       "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_34",
-      "article_id": "cluster_34",
-      "article_url": "articles/cluster_34.json",
-      "publisher_id": "aws",
-      "publisher_group_id": "amazon",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "impact_level": "Breakthrough",
-      "title": "Meta ads is now available in AWS Quick",
-      "one_liner": "AWS Quick now has a Meta ads AI connector.",
-      "summary": "AWS Quick now has a Meta ads AI connector.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Artificial Intelligence Meta ads is now available in AWS Quick Marketers have never had more data to act on. Take an apparel brand that advertises on Meta technologies: campaign results live in Meta Ads Manager, briefs and creative assets in shared storage, and inventory, customer lifetime value, and in-store purchases in a data lake.",
-      "ai_what_happened": "Analysts export reports, merge spreadsheets, and rebuild the same deck each week, and the data ages before anyone acts on it.",
-      "ai_key_details": [
-        "When the team does decide what to change, someone returns to Ads Manager to update campaigns, ad sets, budgets, and audiences by hand.",
-        "As a result, teams judge campaigns on metrics alone, and the path from insight to action stays slow and manual."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Meta ads is now available in AWS Quick from AWS Machine Learning.",
-      "ai_technical_breakdown": "The connector gives Quick access to ads Model Context Protocol (MCP) server operations.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Meta ads is now available in AWS Quick capabilities from AWS Machine Learning directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
-      },
-      "ai_whats_new": "Marketers can complete tasks with support from AI, such as pulling insights to understand ads performance, creating product catalogs, and editing existing or creating new campaigns.",
-      "ai_key_takeaways": [
-        "Today, AWS Quick added a Meta ads AI connector.",
-        "Meta ads customers can use natural language to create, manage, and analyze campaigns within Quick, while staying connected to the Meta ad management network.",
-        "Quick can also combine Meta ad management data with first- and third-party data sources to create dashboards, documents, slide decks, and automated workflows."
-      ],
-      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
-      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick",
-      "word_count": 1138,
-      "extraction_status": "cached",
-      "content_hash": "43a54900c7ae2c60",
-      "extracted_content": {
-        "headline": "Meta ads is now available in AWS Quick",
-        "word_count": 1138,
-        "reading_time": "5 min read",
-        "extraction_status": "cached",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "AWS Quick now has a Meta ads AI connector.",
-        "Official development released and documented by AWS Machine Learning."
-      ],
-      "what_changed": "AWS Quick now has a Meta ads AI connector.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Meta.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Meta may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "topic": "Frontier Models",
-      "source": "AWS Machine Learning",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Nov 22, 01:59 UTC",
-      "published_at": "2026-11-22T01:59:13+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
-      "link": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/18/ML-22411-featured-image.png",
-      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/18/ML-22411-featured-image.png",
-      "image_alt": "Visual representation for Meta ads is now available in AWS Quick",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "meta",
-      "reading_time": "5 min read",
-      "key_points": [
-        "AWS Quick now has a Meta ads AI connector."
-      ],
-      "detailed_analysis": "AWS Quick now has a Meta ads AI connector.",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Meta workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Meta workflows.",
-      "importance_score": 90,
-      "relevance_score": 95,
-      "freshness_score": 25,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 86.8,
-      "overall_score": 86.8,
-      "confidence_label": "medium",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "first_published_at": "2026-11-22T01:59:13+00:00",
-      "latest_updated_at": "2026-11-22T01:59:13+00:00",
-      "eligible_for_top_developments": true,
-      "eligible_for_briefing": true,
-      "related_sources": [],
-      "covered_by_sources_count": 1
     }
   ],
   "ai_tools": [
     {
-      "id": "cluster_60",
-      "article_id": "cluster_60",
-      "article_url": "articles/cluster_60.json",
-      "publisher_id": "the_decoder",
-      "publisher_group_id": "the_decoder",
-      "article_type": "opinion_commentary",
-      "signal_badge": "Analysis & Opinion",
-      "impact_level": "Notable",
-      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-      "one_liner": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task.",
-      "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task.",
-      "ai_what_happened": "Smaller models scored higher with fixed instructions.",
-      "ai_key_details": [
-        "Primary documentation verified from The Decoder."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for The \"Bitter Lesson\" lesson now applies to the software that runs AI agents from The Decoder.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for The \"Bitter Lesson\" lesson now applies to the software that runs AI agents; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate The \"Bitter Lesson\" lesson now applies to the software that runs AI agents capabilities from The Decoder directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
-      },
-      "ai_whats_new": "Delivers The \"Bitter Lesson\" lesson now applies to the software that runs AI agents as documented in verified primary release notes from The Decoder.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from The Decoder."
-      ],
-      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
-      "original_source_url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
-      "word_count": 42,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-        "word_count": 42,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "Freehand gives language models a Bash shell and lets them manage their own memory.",
-        "In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task."
-      ],
-      "what_changed": "Freehand gives language models a Bash shell and lets them manage their own memory.",
-      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from frontier labs.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "topic": "AI Agents",
-      "source": "The Decoder",
-      "tier": "Independent Journalism",
-      "trust_tier": 2,
-      "is_official": false,
-      "published": "Dec 05, 20:00 UTC",
-      "published_at": "2026-12-05T20:00:14+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
-      "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
-      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-      "image_type": "category_fallback",
-      "image_credit": "AI Agents curation",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
-      "company": "default",
-      "reading_time": "1 min read",
-      "key_points": [
-        "Freehand gives language models a Bash shell and lets them manage their own memory.",
-        "In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task."
-      ],
-      "detailed_analysis": "Freehand gives language models a Bash shell and lets them manage their own memory.\n\nIn tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task.",
-      "audience_impact": {
-        "target": "For developers",
-        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI."
-      },
-      "target_audience": "For developers",
-      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI.",
-      "importance_score": 50,
-      "relevance_score": 70,
-      "freshness_score": 100,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 85,
-      "confidence_score": 85,
-      "pulse_score": 49.0,
-      "overall_score": 49.0,
-      "confidence_label": "medium",
-      "evidence_status": "single_source",
-      "evidence_label": "Single-Source Report",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Independent technology journalism desk (85 authority)"
-      ],
-      "first_published_at": "2026-12-05T20:00:14+00:00",
-      "latest_updated_at": "2026-12-05T20:00:14+00:00",
-      "eligible_for_top_developments": false,
-      "eligible_for_briefing": false,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_62",
-      "article_id": "cluster_62",
-      "article_url": "articles/cluster_62.json",
+      "id": "cluster_61",
+      "article_id": "cluster_61",
+      "article_url": "articles/cluster_61.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
@@ -3189,7 +2780,7 @@
       "is_official": false,
       "published": "Dec 05, 15:36 UTC",
       "published_at": "2026-12-05T15:36:48+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -3212,7 +2803,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for frontier AI workflows.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -3229,6 +2820,119 @@
       ],
       "first_published_at": "2026-12-05T15:36:48+00:00",
       "latest_updated_at": "2026-12-05T15:36:48+00:00",
+      "eligible_for_top_developments": false,
+      "eligible_for_briefing": false,
+      "related_sources": [],
+      "covered_by_sources_count": 1
+    },
+    {
+      "id": "cluster_62",
+      "article_id": "cluster_62",
+      "article_url": "articles/cluster_62.json",
+      "publisher_id": "the_decoder",
+      "publisher_group_id": "the_decoder",
+      "article_type": "opinion_commentary",
+      "signal_badge": "Analysis & Opinion",
+      "impact_level": "Notable",
+      "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "one_liner": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices.",
+      "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices.",
+      "ai_what_happened": "The Decoder published verified documentation on YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists.",
+      "ai_key_details": [
+        "Primary documentation verified from The Decoder."
+      ],
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists from The Decoder.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists capabilities from The Decoder directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
+      },
+      "ai_whats_new": "Delivers YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists as documented in verified primary release notes from The Decoder.",
+      "ai_key_takeaways": [
+        "Verified development tracked in Frontier Models.",
+        "Primary documentation available from The Decoder."
+      ],
+      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
+      "original_source_url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists",
+      "word_count": 31,
+      "extraction_status": "fallback_summary",
+      "content_hash": "",
+      "extracted_content": {
+        "headline": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+        "word_count": 31,
+        "reading_time": "1 min read",
+        "extraction_status": "fallback_summary",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists.",
+        "A new tool also detects AI copies of participating artists' singing voices."
+      ],
+      "what_changed": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from frontier labs.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
+      "source": "The Decoder",
+      "tier": "Independent Journalism",
+      "trust_tier": 2,
+      "is_official": false,
+      "published": "Dec 05, 14:01 UTC",
+      "published_at": "2026-12-05T14:01:59+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
+      "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "image_type": "category_fallback",
+      "image_credit": "Frontier Models curation",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "default",
+      "reading_time": "1 min read",
+      "key_points": [
+        "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists.",
+        "A new tool also detects AI copies of participating artists' singing voices."
+      ],
+      "detailed_analysis": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists.\n\nA new tool also detects AI copies of participating artists' singing voices.",
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for frontier AI workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for frontier AI workflows.",
+      "importance_score": 50,
+      "relevance_score": 70,
+      "freshness_score": 85,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 85,
+      "confidence_score": 85,
+      "pulse_score": 49.0,
+      "overall_score": 49.0,
+      "confidence_label": "medium",
+      "evidence_status": "single_source",
+      "evidence_label": "Single-Source Report",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Independent technology journalism desk (85 authority)"
+      ],
+      "first_published_at": "2026-12-05T14:01:59+00:00",
+      "latest_updated_at": "2026-12-05T14:01:59+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -3307,7 +3011,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3354,113 +3058,113 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_51",
-      "article_id": "cluster_51",
-      "article_url": "articles/cluster_51.json",
-      "publisher_id": "techcrunch",
-      "publisher_group_id": "techcrunch",
+      "id": "cluster_59",
+      "article_id": "cluster_59",
+      "article_url": "articles/cluster_59.json",
+      "publisher_id": "the_decoder",
+      "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
       "signal_badge": "Analysis & Opinion",
       "impact_level": "Notable",
-      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
-      "one_liner": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "one_liner": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task.",
+      "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task.",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "ai_what_happened": "TechCrunch AI published verified documentation on OpenAI\u2019s annualized revenue reportedly hovers at $50B.",
+      "ai_overview": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task.",
+      "ai_what_happened": "Smaller models scored higher with fixed instructions.",
       "ai_key_details": [
-        "Primary documentation verified from TechCrunch AI."
+        "Primary documentation verified from The Decoder."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for OpenAI\u2019s annualized revenue reportedly hovers at $50B from TechCrunch AI.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by TechCrunch AI for OpenAI\u2019s annualized revenue reportedly hovers at $50B; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for The \"Bitter Lesson\" lesson now applies to the software that runs AI agents from The Decoder.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for The \"Bitter Lesson\" lesson now applies to the software that runs AI agents; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate OpenAI\u2019s annualized revenue reportedly hovers at $50B capabilities from TechCrunch AI directly into technical workflows.",
+        "Developers": "Enables engineers to integrate The \"Bitter Lesson\" lesson now applies to the software that runs AI agents capabilities from The Decoder directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by TechCrunch AI."
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
       },
-      "ai_whats_new": "Delivers OpenAI\u2019s annualized revenue reportedly hovers at $50B as documented in verified primary release notes from TechCrunch AI.",
+      "ai_whats_new": "Delivers The \"Bitter Lesson\" lesson now applies to the software that runs AI agents as documented in verified primary release notes from The Decoder.",
       "ai_key_takeaways": [
         "Verified development tracked in Frontier Models.",
-        "Primary documentation available from TechCrunch AI."
+        "Primary documentation available from The Decoder."
       ],
-      "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by TechCrunch AI; awaiting further vendor confirmation or technical documentation.",
-      "original_source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-      "word_count": 29,
+      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
+      "original_source_url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
+      "word_count": 42,
       "extraction_status": "fallback_summary",
       "content_hash": "",
       "extracted_content": {
-        "headline": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
-        "word_count": 29,
+        "headline": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+        "word_count": 42,
         "reading_time": "1 min read",
         "extraction_status": "fallback_summary",
         "sections_count": 1
       },
       "reported_facts": [
-        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-        "Official development released and documented by TechCrunch AI."
+        "Freehand gives language models a Bash shell and lets them manage their own memory.",
+        "In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task."
       ],
-      "what_changed": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
+      "what_changed": "Freehand gives language models a Bash shell and lets them manage their own memory.",
+      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from frontier labs.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
+      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
       "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "topic": "Frontier Models",
-      "source": "TechCrunch AI",
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "topic": "AI Agents",
+      "source": "The Decoder",
       "tier": "Independent Journalism",
       "trust_tier": 2,
       "is_official": false,
-      "published": "Dec 05, 00:14 UTC",
-      "published_at": "2026-12-05T00:14:47+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI\u2019s annualized revenue reportedly hovers at $50B",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "openai",
+      "published": "Dec 05, 20:00 UTC",
+      "published_at": "2026-12-05T20:00:14+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
+      "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
+      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "image_type": "category_fallback",
+      "image_credit": "AI Agents curation",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "company": "default",
       "reading_time": "1 min read",
       "key_points": [
-        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+        "Freehand gives language models a Bash shell and lets them manage their own memory.",
+        "In tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task."
       ],
-      "detailed_analysis": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "detailed_analysis": "Freehand gives language models a Bash shell and lets them manage their own memory.\n\nIn tests with top models from OpenAI, Anthropic, and Google, it beat the developers\u2019 own harnesses in all 11 comparisons at about half the average cost per task.",
       "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+        "target": "For developers",
+        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI."
       },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
+      "target_audience": "For developers",
+      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 70,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
       "confidence_score": 85,
-      "pulse_score": 53.8,
-      "overall_score": 53.8,
+      "pulse_score": 49.0,
+      "overall_score": 49.0,
       "confidence_label": "medium",
       "evidence_status": "single_source",
       "evidence_label": "Single-Source Report",
       "independent_source_count": 1,
       "independent_publisher_count": 1,
       "score_reasons": [
-        "+ Novel capability / major architectural milestone (+30 novelty)",
         "+ Independent technology journalism desk (85 authority)"
       ],
-      "first_published_at": "2026-12-05T00:14:47+00:00",
-      "latest_updated_at": "2026-12-05T00:14:47+00:00",
+      "first_published_at": "2026-12-05T20:00:14+00:00",
+      "latest_updated_at": "2026-12-05T20:00:14+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -3536,7 +3240,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3652,7 +3356,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -3769,7 +3473,7 @@
       "is_official": true,
       "published": "Dec 03, 12:00 UTC",
       "published_at": "2026-12-03T12:00:00+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://openai.com/index/how-we-measure-alignment",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
@@ -3817,9 +3521,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_35",
-      "article_id": "cluster_35",
-      "article_url": "articles/cluster_35.json",
+      "id": "cluster_34",
+      "article_id": "cluster_34",
+      "article_url": "articles/cluster_34.json",
       "publisher_id": "huggingface",
       "publisher_group_id": "huggingface",
       "article_type": "research_paper",
@@ -3883,7 +3587,7 @@
       "is_official": true,
       "published": "Dec 04, 15:30 UTC",
       "published_at": "2026-12-04T15:30:06+00:00",
-      "last_fetched_at": "2026-12-05T20:57:57.355949+00:00",
+      "last_fetched_at": "2026-12-06T02:24:27.221465+00:00",
       "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
@@ -3933,39 +3637,6 @@
   ],
   "trending": [],
   "pulse_items": [
-    {
-      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-      "topic": "AI Safety",
-      "category": "AI Safety",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "company": "openai",
-      "published": "Dec 05, 16:07 UTC",
-      "published_at": "2026-12-05T16:07:52+00:00",
-      "first_published_at": "2026-12-05T16:07:52+00:00",
-      "latest_updated_at": "2026-12-05T16:07:52+00:00",
-      "what_happened": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
-      "what_changed": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
-      "one_liner": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
-      "summary": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
-      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Openai.",
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
-      "key_points": [
-        "Chinese AI developers are increasingly targeting Google\u2019s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports."
-      ],
-      "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
-      "source": "The Decoder",
-      "tier": "Independent Journalism",
-      "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai."
-      },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall-1200x670.png",
-      "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall-1200x670.png"
-    },
     {
       "title": "Expanding AI access for California\u2019s public servants",
       "topic": "Frontier Models",
@@ -4066,6 +3737,40 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "topic": "AI Agents",
+      "category": "AI Agents",
+      "article_type": "sdk_api_update",
+      "signal_badge": "Developer SDK",
+      "company": "amazon",
+      "published": "Dec 04, 15:47 UTC",
+      "published_at": "2026-12-04T15:47:36+00:00",
+      "first_published_at": "2026-12-04T15:47:36+00:00",
+      "latest_updated_at": "2026-12-04T15:47:36+00:00",
+      "what_happened": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go.",
+      "what_changed": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go.",
+      "one_liner": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "why_it_matters": "This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
+      "detailed_analysis": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go.\n\nThis post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "key_points": [
+        "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go.",
+        "This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data."
+      ],
+      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "source": "AWS Machine Learning",
+      "tier": "Official Lab",
+      "audience_impact": {
+        "target": "For AI researchers",
+        "impact": "Advances research methodologies and empirical evaluations for Amazon architectures."
+      },
+      "target_audience": "For AI researchers",
+      "audience_impact_statement": "Advances research methodologies and empirical evaluations for Amazon architectures.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-featured-image.png",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-featured-image.png"
     }
   ],
   "developer_trends": [
@@ -4075,8 +3780,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 268543,
-      "forks": 61214,
+      "stars": 268569,
+      "forks": 61226,
       "language": "Python",
       "topics": [
         "ai",
@@ -4087,65 +3792,13 @@
         "claude"
       ],
       "license": "MIT",
-      "stars_gained_24h": 191,
-      "stars_gained_7d": 1943,
+      "stars_gained_24h": 178,
+      "stars_gained_7d": 1561,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+191); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+178); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-05T20:56:13Z",
-      "collected_at": "2026-12-05T20:57:53.826733+00:00"
-    },
-    {
-      "repository": "ZhuLinsen/daily_stock_analysis",
-      "name": "daily_stock_analysis",
-      "owner": "ZhuLinsen",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 76149,
-      "forks": 59524,
-      "language": "Python",
-      "topics": [
-        "a-stock",
-        "ai-agent",
-        "aigc",
-        "llm",
-        "quant",
-        "quantitative-finance"
-      ],
-      "license": "MIT",
-      "stars_gained_24h": 181,
-      "stars_gained_7d": 1132,
-      "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+181); Active commit activity in the last 24h.",
-      "created_at": "2026-01-10T06:43:20Z",
-      "updated_at": "2026-12-05T15:46:34Z",
-      "collected_at": "2026-12-05T20:57:53.826733+00:00"
-    },
-    {
-      "repository": "morluto/rea",
-      "name": "rea",
-      "owner": "morluto",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 490407,
-      "forks": 118460,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "claude-code",
-        "cli",
-        "cpp"
-      ],
-      "license": "MIT",
-      "stars_gained_24h": 886,
-      "stars_gained_7d": 9223,
-      "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+886); Active commit activity in the last 24h.",
-      "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-05T20:55:17Z",
-      "collected_at": "2026-12-05T20:57:53.826733+00:00"
+      "updated_at": "2026-12-06T02:24:08Z",
+      "collected_at": "2026-12-06T02:24:24.494832+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -4153,8 +3806,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-      "stars": 86606,
-      "forks": 15824,
+      "stars": 86623,
+      "forks": 15826,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -4165,13 +3818,65 @@
         "career-ops"
       ],
       "license": "MIT",
-      "stars_gained_24h": 99,
-      "stars_gained_7d": 1371,
-      "developer_trend_score": 99.9,
-      "score_explanation": "Rapid 24h adoption (+99 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 103,
+      "stars_gained_7d": 1091,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+103); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
-      "updated_at": "2026-12-05T18:09:44Z",
-      "collected_at": "2026-12-05T20:57:53.826733+00:00"
+      "updated_at": "2026-12-06T02:22:50Z",
+      "collected_at": "2026-12-06T02:24:24.494832+00:00"
+    },
+    {
+      "repository": "ZhuLinsen/daily_stock_analysis",
+      "name": "daily_stock_analysis",
+      "owner": "ZhuLinsen",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": 76180,
+      "forks": 59533,
+      "language": "Python",
+      "topics": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant",
+        "quantitative-finance"
+      ],
+      "license": "MIT",
+      "stars_gained_24h": 182,
+      "stars_gained_7d": 836,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+182); Active commit activity in the last 24h.",
+      "created_at": "2026-01-10T06:43:20Z",
+      "updated_at": "2026-12-06T02:20:56Z",
+      "collected_at": "2026-12-06T02:24:24.494832+00:00"
+    },
+    {
+      "repository": "morluto/rea",
+      "name": "rea",
+      "owner": "morluto",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 490570,
+      "forks": 118494,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp"
+      ],
+      "license": "MIT",
+      "stars_gained_24h": 873,
+      "stars_gained_7d": 7282,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+873); Active commit activity in the last 24h.",
+      "created_at": "2026-04-14T00:51:32Z",
+      "updated_at": "2026-12-06T02:20:45Z",
+      "collected_at": "2026-12-06T02:24:24.494832+00:00"
     },
     {
       "repository": "Shubhamsaboo/awesome-llm-apps",
@@ -4179,8 +3884,8 @@
       "owner": "Shubhamsaboo",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 146977,
-      "forks": 21700,
+      "stars": 146998,
+      "forks": 21704,
       "language": "Python",
       "topics": [
         "agents",
@@ -4189,13 +3894,13 @@
         "rag"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 95,
-      "stars_gained_7d": 1007,
-      "developer_trend_score": 99.4,
-      "score_explanation": "Rapid 24h adoption (+95 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 98,
+      "stars_gained_7d": 829,
+      "developer_trend_score": 99.8,
+      "score_explanation": "Rapid 24h adoption (+98 stars); Active commit activity in the last 24h.",
       "created_at": "2024-04-29T05:30:25Z",
       "updated_at": "2026-12-05T06:13:02Z",
-      "collected_at": "2026-12-05T20:57:53.826733+00:00"
+      "collected_at": "2026-12-06T02:24:24.494832+00:00"
     },
     {
       "repository": "n8n-io/n8n",
@@ -4203,8 +3908,8 @@
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 213195,
-      "forks": 61757,
+      "stars": 213209,
+      "forks": 61756,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -4215,13 +3920,39 @@
         "development"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 69,
-      "stars_gained_7d": 859,
-      "developer_trend_score": 96.3,
-      "score_explanation": "Rapid 24h adoption (+69 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 88,
+      "stars_gained_7d": 726,
+      "developer_trend_score": 98.6,
+      "score_explanation": "Rapid 24h adoption (+88 stars); Active commit activity in the last 24h.",
       "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-05T19:13:37Z",
-      "collected_at": "2026-12-05T20:57:53.826733+00:00"
+      "updated_at": "2026-12-06T00:04:10Z",
+      "collected_at": "2026-12-06T02:24:24.494832+00:00"
+    },
+    {
+      "repository": "open-webui/open-webui",
+      "name": "open-webui",
+      "owner": "open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "stars": 160326,
+      "forks": 23266,
+      "language": "Svelte",
+      "topics": [
+        "ai",
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp"
+      ],
+      "license": "NOASSERTION",
+      "stars_gained_24h": 73,
+      "stars_gained_7d": 508,
+      "developer_trend_score": 96.8,
+      "score_explanation": "Rapid 24h adoption (+73 stars); Active commit activity in the last 24h.",
+      "created_at": "2023-10-06T22:08:27Z",
+      "updated_at": "2026-12-06T01:38:24Z",
+      "collected_at": "2026-12-06T02:24:24.494832+00:00"
     },
     {
       "repository": "Graphify-Labs/graphify",
@@ -4229,8 +3960,8 @@
       "owner": "Graphify-Labs",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 157396,
-      "forks": 15138,
+      "stars": 157444,
+      "forks": 15148,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -4241,39 +3972,13 @@
         "code-search"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 312,
-      "stars_gained_7d": 3105,
+      "stars_gained_24h": 305,
+      "stars_gained_7d": 2471,
       "developer_trend_score": 96.0,
-      "score_explanation": "Breakout 24h star growth (+312); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+305); Active commit activity in the last 24h.",
       "created_at": "2026-04-03T15:49:07Z",
       "updated_at": "2026-12-05T17:45:45Z",
-      "collected_at": "2026-12-05T20:57:53.826733+00:00"
-    },
-    {
-      "repository": "thedotmack/claude-mem",
-      "name": "claude-mem",
-      "owner": "thedotmack",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "stars": 121864,
-      "forks": 10625,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "ai-memory",
-        "anthropic",
-        "artificial-intelligence",
-        "chromadb"
-      ],
-      "license": "Apache-2.0",
-      "stars_gained_24h": 110,
-      "stars_gained_7d": 1639,
-      "developer_trend_score": 96.0,
-      "score_explanation": "Breakout 24h star growth (+110); Active commit activity in the last 24h.",
-      "created_at": "2025-08-31T20:50:03Z",
-      "updated_at": "2026-12-05T02:00:14Z",
-      "collected_at": "2026-12-05T20:57:53.826733+00:00"
+      "collected_at": "2026-12-06T02:24:24.494832+00:00"
     }
   ],
   "source_health_summary": {
@@ -4285,16 +3990,16 @@
     "valid_empty_sources_count": 0,
     "total_articles_received": 2575,
     "rejected_by_relevance_count": 14,
-    "rejected_by_freshness_count": 1045,
-    "fresh_articles_accepted_count": 72,
-    "unique_article_count": 72
+    "rejected_by_freshness_count": 1046,
+    "fresh_articles_accepted_count": 71,
+    "unique_article_count": 71
   },
   "source_health_details": [
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-05T20:57:37.281412+00:00",
-      "last_success_at": "2026-12-05T20:57:37.281412+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.806402+00:00",
+      "last_success_at": "2026-12-06T02:24:18.806402+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1447,
@@ -4305,8 +4010,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-05T20:57:37.282284+00:00",
-      "last_success_at": "2026-12-05T20:57:37.282284+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.807304+00:00",
+      "last_success_at": "2026-12-06T02:24:18.807304+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 29,
@@ -4317,8 +4022,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-05T20:57:37.282823+00:00",
-      "last_success_at": "2026-12-05T20:57:37.282823+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.807839+00:00",
+      "last_success_at": "2026-12-06T02:24:18.807839+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -4329,10 +4034,10 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-05T20:57:37.283708+00:00",
-      "last_success_at": "2026-12-05T20:57:37.283708+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.808354+00:00",
+      "last_success_at": "2026-12-06T02:24:18.808354+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 1,
       "articles_accepted": 0,
       "error_type": null,
@@ -4341,20 +4046,20 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-05T20:57:37.287180+00:00",
-      "last_success_at": "2026-12-05T20:57:37.287180+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.808864+00:00",
+      "last_success_at": "2026-12-06T02:24:18.808864+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 20,
-      "articles_accepted": 4,
+      "articles_accepted": 3,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-05T20:57:37.289162+00:00",
-      "last_success_at": "2026-12-05T20:57:37.289162+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.814772+00:00",
+      "last_success_at": "2026-12-06T02:24:18.814772+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 928,
@@ -4365,10 +4070,10 @@
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-05T20:57:37.290183+00:00",
-      "last_success_at": "2026-12-05T20:57:37.290183+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.818030+00:00",
+      "last_success_at": "2026-12-06T02:24:18.818030+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 2,
       "error_type": null,
@@ -4377,8 +4082,8 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-05T20:57:37.291166+00:00",
-      "last_success_at": "2026-12-05T20:57:37.291166+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.819697+00:00",
+      "last_success_at": "2026-12-06T02:24:18.819697+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -4389,8 +4094,8 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-05T20:57:37.294202+00:00",
-      "last_success_at": "2026-12-05T20:57:37.294202+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.820392+00:00",
+      "last_success_at": "2026-12-06T02:24:18.820392+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
@@ -4401,10 +4106,10 @@
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-05T20:57:37.299174+00:00",
-      "last_success_at": "2026-12-05T20:57:37.299174+00:00",
+      "last_attempt_at": "2026-12-06T02:24:18.820961+00:00",
+      "last_success_at": "2026-12-06T02:24:18.820961+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 10,
       "error_type": null,
@@ -4412,14 +4117,14 @@
     }
   ],
   "extraction_telemetry": {
-    "extraction_attempts": 18,
+    "extraction_attempts": 17,
     "successful_full_body_extractions": 12,
-    "cached_content": 10,
-    "rss_only_fallbacks": 6,
+    "cached_content": 11,
+    "rss_only_fallbacks": 5,
     "blocked_pages": 0,
     "missing_content": 0,
-    "average_extracted_word_count": 859.2,
+    "average_extracted_word_count": 832.7,
     "ai_enhancement_success": 0,
-    "ai_fallback_usage": 18
+    "ai_fallback_usage": 17
   }
 }
