@@ -1,68 +1,66 @@
 {
   "id": "cluster_1",
   "clean_id": "cluster_1",
-  "title": "Joint Statement Cryptography",
-  "headline": "Joint Statement Cryptography",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "headline": "Scaling a coordinated response to critical vulnerabilities",
   "subtitle": "",
-  "publisher": "Anthropic Official News",
-  "publisher_id": "anthropic",
-  "publisher_group_id": "anthropic",
+  "publisher": "OpenAI News",
+  "publisher_id": "openai",
+  "publisher_group_id": "openai",
   "author": "",
-  "published_at": null,
-  "category": "Frontier Models",
-  "topic": "Frontier Models",
-  "impact_level": "Breakthrough",
-  "pulse_score": 86.8,
-  "article_type": "frontier_launch",
-  "signal_badge": "Frontier Launch",
+  "published_at": "2026-12-08T18:00:00+00:00",
+  "category": "AI Safety",
+  "topic": "AI Safety",
+  "impact_level": "Major",
+  "pulse_score": 77.2,
+  "article_type": "security_vulnerability",
+  "signal_badge": "Security & Policy",
   "trust_tier": 1,
   "tier": "Official Lab",
   "is_official": true,
-  "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "original_source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "canonical_url": "https://openai.com/index/vulnerability-response-with-ai",
+  "original_source_url": "https://openai.com/index/vulnerability-response-with-ai",
   "reading_time": "1 min read",
-  "word_count": 310,
-  "extraction_status": "cached",
-  "content_hash": "3671dccf68f578f9",
+  "word_count": 21,
+  "extraction_status": "fallback_summary",
+  "content_hash": "",
   "is_llm_generated": false,
   "enhancement_source": "editorial_synthesis",
   "enhancement_label": "Editorial Synthesis",
-  "ai_overview": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
-  "ai_what_happened": "These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
+  "ai_overview": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "ai_what_happened": "OpenAI News published verified documentation on Scaling a coordinated response to critical vulnerabilities.",
   "ai_key_details": [
-    "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly.",
-    "The government referred to these discoveries in its December 2 announcement."
+    "Primary documentation verified from OpenAI News."
   ],
-  "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Joint Statement Cryptography from Anthropic Official News.",
-  "ai_technical_breakdown": "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
+  "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Scaling a coordinated response to critical vulnerabilities from OpenAI News.",
+  "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by OpenAI News for Scaling a coordinated response to critical vulnerabilities; full reproducible checkpoints and benchmarks remain ongoing.",
   "ai_industry_impact": {
-    "Developers": "Enables engineers to integrate Joint Statement Cryptography capabilities from Anthropic Official News directly into technical workflows.",
+    "Developers": "Enables engineers to integrate Scaling a coordinated response to critical vulnerabilities capabilities from OpenAI News directly into technical workflows.",
     "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-    "Researchers": "Provides reproducible methodology and reference capability disclosures documented by Anthropic Official News."
+    "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
   },
-  "ai_whats_new": "We strongly support the government\u2019s call to speed up the move to post-quantum cryptography\u2014the new standards rely on different math principles that do not share the same weaknesses.",
+  "ai_whats_new": "Delivers Scaling a coordinated response to critical vulnerabilities as documented in verified primary release notes from OpenAI News.",
   "ai_key_takeaways": [
-    "These weaknesses are also unrelated to Anthropic\u2019s recent papers on lattice cryptography.",
-    "AI is advancing quickly, and American labs are not the only research labs.",
-    "We and everyone else can address these challenges by taking the steps the NSA has laid out."
+    "Verified development tracked in Frontier Models.",
+    "Primary documentation available from OpenAI News."
   ],
   "ai_limitations": "First-party disclosures: Capability metrics reflect vendor-conducted benchmarks; independent third-party reproduction and long-term production validation remain ongoing.",
   "reported_facts": [
-    "Official news announcement from Anthropic: Joint Statement Cryptography.",
-    "Official development released and documented by Anthropic Official News."
+    "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "Official development released and documented by OpenAI News."
   ],
-  "text": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.\nWe promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.\nWe strongly support the government\u2019s call to speed up the move to post-quantum cryptography\u2014the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic\u2019s recent papers on lattice cryptography.\nAI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\nWe test our models\u2019 cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
-  "full_text": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.\nWe promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.\nWe strongly support the government\u2019s call to speed up the move to post-quantum cryptography\u2014the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic\u2019s recent papers on lattice cryptography.\nAI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\nWe test our models\u2019 cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+  "text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "full_text": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
   "sections": [
     {
       "heading": "Main Context",
-      "content": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement. We strongly support the government\u2019s call to speed up the move to post-quantum cryptography\u2014the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic\u2019s recent papers on lattice cryptography. AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier. We test our models\u2019 cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
+      "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
     }
   ],
   "paragraphs": [
-    "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement. We strongly support the government\u2019s call to speed up the move to post-quantum cryptography\u2014the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic\u2019s recent papers on lattice cryptography. AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier. We test our models\u2019 cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
+    "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
   ],
   "corroborating_sources": []
 }
