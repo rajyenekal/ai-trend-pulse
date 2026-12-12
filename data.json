@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "data_status": "source_linked",
-  "generated_at": "2026-12-11T21:30:06.896616+00:00",
-  "last_successful_update": "2026-12-11T21:30:06.896616+00:00",
-  "last_attempt_at": "2026-12-11T21:30:06.896616+00:00",
+  "data_status": "fresh",
+  "generated_at": "2026-12-12T11:33:28.189466+00:00",
+  "last_successful_update": "2026-12-12T11:33:28.189466+00:00",
+  "last_attempt_at": "2026-12-12T11:33:28.189466+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
-    "total_developments_today": 82,
-    "last_updated": "2026-12-11T21:30:06.896616+00:00",
+    "total_developments_today": 80,
+    "last_updated": "2026-12-12T11:33:28.189466+00:00",
     "briefing_text": "Today's AI developments span Frontier Models, AI Infrastructure, and AI Agents. Research and engineering teams are focusing on verifiable model evaluations, practical agentic workflows, and production reliability.",
     "top_developments": [
       {
@@ -101,24 +101,6 @@
         "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from frontier labs.",
         "target_audience": "For practitioners & teams",
         "impact": "Offers new practical efficiencies and tooling options for frontier AI workflows.",
-        "score": 70.2,
-        "score_reasons": [
-          "+ Material policy regulation development (+30 impact)",
-          "+ Independent technology journalism desk (85 authority)"
-        ]
-      },
-      {
-        "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-        "topic": "AI Policy",
-        "category": "AI Policy",
-        "source": "The Decoder",
-        "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
-        "article_type": "policy_regulation",
-        "signal_badge": "Security & Policy",
-        "what_changed": "Getty Images has lost its UK copyright appeal against Stability AI.",
-        "why_it_matters": "Advances AI Policy capabilities through verified primary disclosures from frontier labs.",
-        "target_audience": "For creators & publishers",
-        "impact": "Clarifies copyright boundaries, training opt-outs, and content licensing practices involving frontier AI.",
         "score": 70.2,
         "score_reasons": [
           "+ Material policy regulation development (+30 impact)",
@@ -223,428 +205,319 @@
         "+ Material policy regulation development (+30 impact)",
         "+ Independent technology journalism desk (85 authority)"
       ]
-    },
-    {
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "topic": "AI Policy",
-      "category": "AI Policy",
-      "source": "The Decoder",
-      "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
-      "article_type": "policy_regulation",
-      "signal_badge": "Security & Policy",
-      "what_changed": "Getty Images has lost its UK copyright appeal against Stability AI.",
-      "why_it_matters": "Advances AI Policy capabilities through verified primary disclosures from frontier labs.",
-      "target_audience": "For creators & publishers",
-      "impact": "Clarifies copyright boundaries, training opt-outs, and content licensing practices involving frontier AI.",
-      "score": 70.2,
-      "score_reasons": [
-        "+ Material policy regulation development (+30 impact)",
-        "+ Independent technology journalism desk (85 authority)"
-      ]
     }
   ],
-  "takeaway": "Frontier research labs and independent publications report accelerating momentum across reasoning architectures, developer agents, and regulatory compliance standards.",
+  "takeaway": "Frontier AI providers continue releasing more capable flagship models while discovering critical mathematical weaknesses in legacy internet cryptography. In response, industry leaders are coordinating to accelerate migration toward post-quantum encryption standards as commercialization milestones advance.",
   "trends": [
     {
-      "title": "Introducing GPT\u20116.3 Astra",
+      "title": "OpenAI Introduces GPT-6.3 Astra Flagship Model",
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "trend_type": "single_development",
       "article_type": "frontier_launch",
       "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 3,
-      "independent_publisher_count": 3,
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "first_published_at": "2026-12-11T19:00:00+00:00",
-      "latest_updated_at": "2026-12-11T20:45:53+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ Corroborated by 3 independent publishers (+15 evidence)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
+      "theme_relationship": null,
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
+          "text": "OpenAI introduced GPT-6.3 Astra as a new flagship model designed for advanced coding, visual design, and professional tasks.",
           "evidence": [
             {
-              "article_id": "cluster_1",
+              "article_id": "art_openai_news_cd838a8ef67f",
               "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
               "publisher_id": "openai",
               "publisher_group_id": "openai",
               "source_name": "OpenAI News",
               "trust_tier": 1,
               "is_official": true,
-              "supporting_excerpt": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-              "text_verified": true
+              "source_type": "official",
+              "supporting_excerpt": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work. It\u2019s smarter, faster, and a better collaborator.",
+              "text_verified": false
             }
           ],
-          "claim_corroboration": 3,
-          "verification_status": "independently_corroborated"
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "GPT-6.3 Astra scores higher than both Gemini 4 Neon and Claude on the Terminal-Bench 4.1 benchmark.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_cd838a8ef67f",
+              "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "On Terminal-Bench 4.1, GPT\u20116.3 Astra scores higher than both Gemini 4 Neon and Claude",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
         }
       ],
       "evidence_objects": [
         {
-          "article_id": "cluster_1",
+          "article_id": "art_openai_news_cd838a8ef67f",
           "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra",
           "publisher_id": "openai",
           "publisher_group_id": "openai",
           "source_name": "OpenAI News",
           "trust_tier": 1,
           "is_official": true,
-          "supporting_excerpt": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-          "text_verified": true
+          "source_type": "official",
+          "supporting_excerpt": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work. It\u2019s smarter, faster, and a better collaborator.",
+          "text_verified": false
         }
       ],
-      "what_happened": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-      "what_changed": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
-      "reported_facts": [
-        "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-        "Official development released and documented by OpenAI News."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "what_happened": "OpenAI announced GPT-6.3 Astra as its latest flagship model geared toward coding, visual design, and professional workflows.",
+      "what_changed": "OpenAI announced GPT-6.3 Astra as its latest flagship model geared toward coding, visual design, and professional workflows.",
+      "why_it_matters": "The model demonstrates state-of-the-art capability gains on Terminal-Bench 4.1 over competing models like Gemini 4 Neon and Claude.",
+      "who_affected": "Developers",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
       "category_confidence": 0.9,
       "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
-      "who_affected": "Developers, Enterprise Decision Makers",
       "source": "OpenAI News",
       "tier": "Official Lab",
-      "status": "official_claim",
+      "status": "official_announcement",
       "evidence_article_ids": [
-        "cluster_1"
+        "art_openai_news_cd838a8ef67f"
       ],
       "evidence_urls": [
         "https://openai.com/index/introducing-gpt-6-3-astra"
       ],
       "topic": "Frontier Models",
       "company": "openai",
-      "reading_time": "7 min read",
+      "reading_time": "1 min read",
       "audience_pills": [
-        "Developers",
-        "Enterprise Decision Makers"
+        "Developers"
       ],
       "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+        "target": "For developers",
+        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with Openai."
       },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
-      "evidence_status": "independently_corroborated",
-      "evidence_label": "Official announcement + 2 independent reports",
-      "independent_source_count": 3,
+      "target_audience": "For developers",
+      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Openai.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
       "key_points": [
-        "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work."
+        "OpenAI announced GPT-6.3 Astra as its latest flagship model geared toward coding, visual design, and professional workflows.",
+        "The model demonstrates state-of-the-art capability gains on Terminal-Bench 4.1 over competing models like Gemini 4 Neon and Claude."
       ],
-      "detailed_analysis": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
-      "image_url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
-      "image_alt": "Visual representation for Introducing GPT\u20116.3 Astra",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
+      "detailed_analysis": "OpenAI announced GPT-6.3 Astra as its latest flagship model geared toward coding, visual design, and professional workflows.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for OpenAI Introduces GPT-6.3 Astra Flagship Model",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Easing power grid congestion",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 1,
-      "independent_publisher_count": 1,
-      "published_at": "2026-12-11T14:59:34+00:00",
-      "first_published_at": "2026-12-11T14:59:34+00:00",
-      "latest_updated_at": "2026-12-11T14:59:34+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-          "evidence": [
-            {
-              "article_id": "cluster_30",
-              "canonical_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-              "publisher_id": "google_deepmind",
-              "publisher_group_id": "google",
-              "source_name": "Google DeepMind",
-              "trust_tier": 1,
-              "is_official": true,
-              "supporting_excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-              "text_verified": true
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "cluster_30",
-          "canonical_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-          "publisher_id": "google_deepmind",
-          "publisher_group_id": "google",
-          "source_name": "Google DeepMind",
-          "trust_tier": 1,
-          "is_official": true,
-          "supporting_excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-          "text_verified": true
-        }
-      ],
-      "what_happened": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "what_changed": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "why_it_matters": "Expands compute capacity or improves inference efficiency, lowering latency and hardware hosting costs.",
-      "reported_facts": [
-        "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-        "Official development released and documented by Google DeepMind."
-      ],
-      "potential_impact": "Analytical Projection: Compute scaling from Google may influence production latency profiles and hardware utilization benchmarks.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "affected_stakeholders": [
-        "Infrastructure Architects",
-        "DevOps Engineers",
-        "Hardware Procurement"
-      ],
-      "category": "AI Infrastructure",
-      "category_confidence": 0.92,
-      "category_rationale": "Matched hardware architecture, silicon accelerators, data center systems, or compute energy grid",
-      "who_affected": "Infrastructure Architects, DevOps Engineers, Hardware Procurement",
-      "source": "Google DeepMind",
-      "tier": "Official Lab",
-      "status": "official_claim",
-      "evidence_article_ids": [
-        "cluster_30"
-      ],
-      "evidence_urls": [
-        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
-      ],
-      "topic": "AI Infrastructure",
-      "company": "google",
-      "reading_time": "4 min read",
-      "audience_pills": [
-        "Infrastructure Architects",
-        "DevOps Engineers",
-        "Hardware Procurement"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Google workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Google workflows.",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-      ],
-      "detailed_analysis": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Easing power grid congestion",
-      "image_type": "official_asset",
-      "image_credit": "Google announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 1,
-      "independent_publisher_count": 1,
-      "published_at": "2026-12-11T16:12:47+00:00",
-      "first_published_at": "2026-12-11T16:12:47+00:00",
-      "latest_updated_at": "2026-12-10T16:52:43+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Claude Managed Agents for Amazon Bedrock is now in preview.",
-          "evidence": [
-            {
-              "article_id": "cluster_36",
-              "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-              "publisher_id": "aws",
-              "publisher_group_id": "amazon",
-              "source_name": "AWS Machine Learning",
-              "trust_tier": 1,
-              "is_official": true,
-              "supporting_excerpt": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway.",
-              "text_verified": true
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "cluster_36",
-          "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_name": "AWS Machine Learning",
-          "trust_tier": 1,
-          "is_official": true,
-          "supporting_excerpt": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway.",
-          "text_verified": true
-        }
-      ],
-      "what_happened": "Claude Managed Agents for Amazon Bedrock is now in preview.",
-      "what_changed": "Claude Managed Agents for Amazon Bedrock is now in preview.",
-      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Anthropic.",
-      "reported_facts": [
-        "Claude Managed Agents for Amazon Bedrock is now in preview.",
-        "Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "who_affected": "Developers, Enterprise Decision Makers",
-      "source": "AWS Machine Learning",
-      "tier": "Official Lab",
-      "status": "official_claim",
-      "evidence_article_ids": [
-        "cluster_36"
-      ],
-      "evidence_urls": [
-        "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview"
-      ],
-      "topic": "AI Agents",
-      "company": "anthropic",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "Claude Managed Agents for Amazon Bedrock is now in preview.",
-        "Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway."
-      ],
-      "detailed_analysis": "Claude Managed Agents for Amazon Bedrock is now in preview.\n\nAnthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "image_type": "official_asset",
-      "image_credit": "Anthropic announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Joint Statement Cryptography",
+      "title": "AI Labs Identify Cryptographic Flaws and Urge Transition to Post-Quantum Standards",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 2,
-      "independent_publisher_count": 2,
-      "published_at": null,
-      "first_published_at": "Recent",
-      "latest_updated_at": "2026-12-05T09:00:00+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ Corroborated by 2 independent publishers (+10 evidence)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
+      "trend_type": "emerging_theme",
+      "article_type": "security_vulnerability",
+      "signal_badge": "Security & Policy",
+      "theme_relationship": "Internal model testing at Anthropic and OpenAI uncovered long-standing mathematical flaws in internet encryption, prompting a multi-industry call to accelerate the adoption of NIST post-quantum standards.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Official news announcement from Anthropic: Joint Statement Cryptography.",
+          "text": "Researchers at Anthropic and OpenAI separately discovered underlying mathematical weaknesses in cryptography protecting the internet.",
           "evidence": [
             {
-              "article_id": "cluster_13",
+              "article_id": "art_anthropic_news_f33736d5d378",
               "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
               "publisher_id": "anthropic",
               "publisher_group_id": "anthropic",
               "source_name": "Anthropic Official News",
               "trust_tier": 1,
               "is_official": true,
-              "supporting_excerpt": "Official news announcement from Anthropic: Joint Statement Cryptography.",
-              "text_verified": true
+              "source_type": "official",
+              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+              "text_verified": false
             }
           ],
-          "claim_corroboration": 2,
-          "verification_status": "independently_corroborated"
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "Major tech companies issued a joint statement supporting U.S. government guidance to accelerate migration to NIST Post-Quantum Cryptography standards.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_74c09d8b7109",
+              "canonical_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
         }
       ],
       "evidence_objects": [
         {
-          "article_id": "cluster_13",
+          "article_id": "art_anthropic_news_f33736d5d378",
           "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "publisher_id": "anthropic",
           "publisher_group_id": "anthropic",
           "source_name": "Anthropic Official News",
           "trust_tier": 1,
           "is_official": true,
-          "supporting_excerpt": "Official news announcement from Anthropic: Joint Statement Cryptography.",
-          "text_verified": true
+          "source_type": "official",
+          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_anthropic_news_74c09d8b7109",
+          "canonical_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+          "text_verified": false
         }
       ],
-      "what_happened": "Official news announcement from Anthropic: Joint Statement Cryptography.",
-      "what_changed": "Official news announcement from Anthropic: Joint Statement Cryptography.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
-      "reported_facts": [
-        "Official news announcement from Anthropic: Joint Statement Cryptography.",
-        "Official development released and documented by Anthropic Official News."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "what_happened": "Researchers testing unreleased frontier models discovered underlying mathematical weaknesses in current internet cryptography, driving tech leaders to issue a joint statement urging accelerated post-quantum migration.",
+      "what_changed": "Researchers testing unreleased frontier models discovered underlying mathematical weaknesses in current internet cryptography, driving tech leaders to issue a joint statement urging accelerated post-quantum migration.",
+      "why_it_matters": "Although these vulnerabilities do not affect NIST post-quantum algorithms or present immediate public danger, they emphasize the urgency for enterprise infrastructure to transition to quantum-resilient security.",
+      "who_affected": "Enterprises",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
       "category_confidence": 0.7,
       "category_rationale": "General frontier AI development or ecosystem milestone",
-      "who_affected": "Developers, Enterprise Decision Makers",
       "source": "Anthropic Official News",
       "tier": "Official Lab",
-      "status": "official_claim",
+      "status": "emerging_theme",
       "evidence_article_ids": [
-        "cluster_13"
+        "art_anthropic_news_f33736d5d378",
+        "art_anthropic_news_74c09d8b7109"
       ],
       "evidence_urls": [
-        "https://www.anthropic.com/news/joint-statement-cryptography"
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
       ],
       "topic": "Frontier Models",
       "company": "anthropic",
       "reading_time": "1 min read",
       "audience_pills": [
+        "Enterprises"
+      ],
+      "audience_impact": {
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Anthropic."
+      },
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 2,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
+      "independent_source_count": 1,
+      "key_points": [
+        "Researchers testing unreleased frontier models discovered underlying mathematical weaknesses in current internet cryptography, driving tech leaders to issue a joint statement urging accelerated post-quantum migration.",
+        "Although these vulnerabilities do not affect NIST post-quantum algorithms or present immediate public danger, they emphasize the urgency for enterprise infrastructure to transition to quantum-resilient security."
+      ],
+      "detailed_analysis": "Researchers testing unreleased frontier models discovered underlying mathematical weaknesses in current internet cryptography, driving tech leaders to issue a joint statement urging accelerated post-quantum migration.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for AI Labs Identify Cryptographic Flaws and Urge Transition to Post-Quantum Standards",
+      "image_type": "official_asset",
+      "image_credit": "Anthropic announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Anthropic Completes Initial Public Offering",
+      "link": "https://www.anthropic.com/news/ipo-close",
+      "trend_type": "single_development",
+      "article_type": "case_study_pr",
+      "signal_badge": "Case Study",
+      "theme_relationship": null,
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "Anthropic closed its initial public offering of 1,127,000,000 Class A shares at a price of $83.00 per share.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_4b11daad4414",
+              "canonical_url": "https://www.anthropic.com/news/ipo-close",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_anthropic_news_4b11daad4414",
+          "canonical_url": "https://www.anthropic.com/news/ipo-close",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "Anthropic announced the closing of its initial public offering of 1,127,000,000 shares of Class A common stock at $83.00 per share.",
+      "what_changed": "Anthropic announced the closing of its initial public offering of 1,127,000,000 shares of Class A common stock at $83.00 per share.",
+      "why_it_matters": "The listing marks a substantial public-market milestone providing capital scale for continued frontier model research and infrastructure.",
+      "who_affected": "Enterprises",
+      "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "source": "Anthropic Official News",
+      "tier": "Official Lab",
+      "status": "official_announcement",
+      "evidence_article_ids": [
+        "art_anthropic_news_4b11daad4414"
+      ],
+      "evidence_urls": [
+        "https://www.anthropic.com/news/ipo-close"
+      ],
+      "topic": "Frontier Models",
+      "company": "anthropic",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Enterprises"
       ],
       "audience_impact": {
         "target": "For practitioners & teams",
@@ -652,18 +525,21 @@
       },
       "target_audience": "For practitioners & teams",
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
-      "evidence_status": "independently_corroborated",
-      "evidence_label": "Official announcement + 1 independent reports",
-      "independent_source_count": 2,
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
       "key_points": [
-        "Official news announcement from Anthropic: Joint Statement Cryptography."
+        "Anthropic announced the closing of its initial public offering of 1,127,000,000 shares of Class A common stock at $83.00 per share.",
+        "The listing marks a substantial public-market milestone providing capital scale for continued frontier model research and infrastructure."
       ],
-      "detailed_analysis": "Official news announcement from Anthropic: Joint Statement Cryptography.",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "image_alt": "Visual representation for Joint Statement Cryptography",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
+      "detailed_analysis": "Anthropic announced the closing of its initial public offering of 1,127,000,000 shares of Class A common stock at $83.00 per share.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Anthropic Completes Initial Public Offering",
+      "image_type": "official_asset",
+      "image_credit": "Anthropic announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     }
   ],
@@ -707,13 +583,13 @@
       "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
       "original_source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "word_count": 1491,
-      "extraction_status": "extracted",
+      "extraction_status": "cached",
       "content_hash": "9908a19dff31cc7c",
       "extracted_content": {
         "headline": "Introducing GPT\u20116.3 Astra",
         "word_count": 1491,
         "reading_time": "7 min read",
-        "extraction_status": "extracted",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
@@ -740,7 +616,7 @@
       "is_official": true,
       "published": "Dec 11, 19:00 UTC",
       "published_at": "2026-12-11T19:00:00+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
       "image_url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
@@ -762,7 +638,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 85,
       "popularity_score": 85,
       "source_quality_score": 100,
@@ -851,13 +727,13 @@
       "ai_limitations": "Hardware & infrastructure bounds: Realized cluster throughput depends on datacenter thermal limits, memory bandwidth, and interconnect topology.",
       "original_source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
       "word_count": 899,
-      "extraction_status": "extracted",
+      "extraction_status": "cached",
       "content_hash": "241271d0474d5988",
       "extracted_content": {
         "headline": "Easing power grid congestion",
         "word_count": 899,
         "reading_time": "4 min read",
-        "extraction_status": "extracted",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
@@ -885,7 +761,7 @@
       "is_official": true,
       "published": "Dec 11, 14:59 UTC",
       "published_at": "2026-12-11T14:59:34+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -907,7 +783,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Google workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -999,7 +875,7 @@
       "is_official": true,
       "published": "Dec 11, 16:12 UTC",
       "published_at": "2026-12-11T16:12:47+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -1022,7 +898,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1155,7 +1031,7 @@
       "is_official": true,
       "published": "Dec 10, 15:00 UTC",
       "published_at": "2026-12-10T15:00:00+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://openai.com/index/investing-in-san-francisco-housing",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
@@ -1178,7 +1054,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1272,7 +1148,7 @@
       "is_official": true,
       "published": "Dec 10, 14:00 UTC",
       "published_at": "2026-12-10T14:00:00+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://openai.com/index/honoring-human-rights-defenders",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
@@ -1295,7 +1171,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1390,7 +1266,7 @@
       "is_official": true,
       "published": "Dec 10, 17:06 UTC",
       "published_at": "2026-12-10T17:06:40+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
@@ -1412,7 +1288,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Google workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1508,7 +1384,7 @@
       "is_official": true,
       "published": "Dec 10, 13:59 UTC",
       "published_at": "2026-12-10T13:59:25+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -1530,7 +1406,7 @@
       "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Google.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1622,7 +1498,7 @@
       "is_official": true,
       "published": "Dec 10, 18:52 UTC",
       "published_at": "2026-12-10T18:52:09+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -1645,7 +1521,7 @@
       "audience_impact_statement": "Advances research methodologies and empirical evaluations for Amazon architectures.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1664,121 +1540,6 @@
       ],
       "first_published_at": "2026-12-10T18:52:09+00:00",
       "latest_updated_at": "2026-12-10T18:52:09+00:00",
-      "eligible_for_top_developments": true,
-      "eligible_for_briefing": true,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_42",
-      "article_id": "cluster_42",
-      "article_url": "articles/cluster_42.json",
-      "publisher_id": "aws",
-      "publisher_group_id": "amazon",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "impact_level": "Breakthrough",
-      "title": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
-      "one_liner": "World models demand real-time model reasoning, making latency a product constraint.",
-      "summary": "World models demand real-time model reasoning, making latency a product constraint.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "World models demand real-time inference, making latency a product constraint.",
-      "ai_what_happened": "AWS Machine Learning published verified documentation on Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200.",
-      "ai_key_details": [
-        "Primary documentation verified from AWS Machine Learning."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200 from AWS Machine Learning.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by AWS Machine Learning for Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200 capabilities from AWS Machine Learning directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
-      },
-      "ai_whats_new": "Delivers Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200 as documented in verified primary release notes from AWS Machine Learning.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from AWS Machine Learning."
-      ],
-      "ai_limitations": "First-party disclosures: Capability metrics reflect vendor-conducted benchmarks; independent third-party reproduction and long-term production validation remain ongoing.",
-      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
-      "word_count": 11,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
-        "word_count": 11,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "World models demand real-time inference, making latency a product constraint.",
-        "Official development released and documented by AWS Machine Learning."
-      ],
-      "what_changed": "World models demand real-time inference, making latency a product constraint.",
-      "why_it_matters": "Expands compute capacity or improves inference efficiency, lowering latency and hardware hosting costs.",
-      "affected_stakeholders": [
-        "Infrastructure Architects",
-        "DevOps Engineers",
-        "Hardware Procurement"
-      ],
-      "potential_impact": "Analytical Projection: Compute scaling from Amazon may influence production latency profiles and hardware utilization benchmarks.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "AI Infrastructure",
-      "category_confidence": 0.92,
-      "category_rationale": "Matched hardware architecture, silicon accelerators, data center systems, or compute energy grid",
-      "topic": "AI Infrastructure",
-      "source": "AWS Machine Learning",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Dec 08, 21:36 UTC",
-      "published_at": "2026-12-08T21:36:23+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
-      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
-      "image_type": "official_asset",
-      "image_credit": "Amazon announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
-      "company": "amazon",
-      "reading_time": "1 min read",
-      "key_points": [
-        "World models demand real-time model reasoning, making latency a product constraint."
-      ],
-      "detailed_analysis": "World models demand real-time model reasoning, making latency a product constraint.",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Amazon workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
-      "importance_score": 90,
-      "relevance_score": 95,
-      "freshness_score": 50,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 86.8,
-      "overall_score": 86.8,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "first_published_at": "2026-12-08T21:36:23+00:00",
-      "latest_updated_at": "2026-12-08T21:36:23+00:00",
       "eligible_for_top_developments": true,
       "eligible_for_briefing": true,
       "related_sources": [],
@@ -1854,7 +1615,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -1984,7 +1745,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -2100,7 +1861,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://www.anthropic.com/news/features",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -2214,7 +1975,7 @@
       "is_official": false,
       "published": "Dec 11, 13:00 UTC",
       "published_at": "2026-12-11T13:00:00+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -2236,7 +1997,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Verge workflows.",
       "importance_score": 80,
       "relevance_score": 70,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -2256,6 +2017,121 @@
       "latest_updated_at": "2026-12-11T13:00:00+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
+      "related_sources": [],
+      "covered_by_sources_count": 1
+    },
+    {
+      "id": "cluster_42",
+      "article_id": "cluster_42",
+      "article_url": "articles/cluster_42.json",
+      "publisher_id": "aws",
+      "publisher_group_id": "amazon",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "impact_level": "Breakthrough",
+      "title": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
+      "one_liner": "World models demand real-time model reasoning, making latency a product constraint.",
+      "summary": "World models demand real-time model reasoning, making latency a product constraint.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "World models demand real-time inference, making latency a product constraint.",
+      "ai_what_happened": "AWS Machine Learning published verified documentation on Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200.",
+      "ai_key_details": [
+        "Primary documentation verified from AWS Machine Learning."
+      ],
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200 from AWS Machine Learning.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by AWS Machine Learning for Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200 capabilities from AWS Machine Learning directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
+      },
+      "ai_whats_new": "Delivers Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200 as documented in verified primary release notes from AWS Machine Learning.",
+      "ai_key_takeaways": [
+        "Verified development tracked in Frontier Models.",
+        "Primary documentation available from AWS Machine Learning."
+      ],
+      "ai_limitations": "First-party disclosures: Capability metrics reflect vendor-conducted benchmarks; independent third-party reproduction and long-term production validation remain ongoing.",
+      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "word_count": 11,
+      "extraction_status": "fallback_summary",
+      "content_hash": "",
+      "extracted_content": {
+        "headline": "Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
+        "word_count": 11,
+        "reading_time": "1 min read",
+        "extraction_status": "fallback_summary",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "World models demand real-time inference, making latency a product constraint.",
+        "Official development released and documented by AWS Machine Learning."
+      ],
+      "what_changed": "World models demand real-time inference, making latency a product constraint.",
+      "why_it_matters": "Expands compute capacity or improves inference efficiency, lowering latency and hardware hosting costs.",
+      "affected_stakeholders": [
+        "Infrastructure Architects",
+        "DevOps Engineers",
+        "Hardware Procurement"
+      ],
+      "potential_impact": "Analytical Projection: Compute scaling from Amazon may influence production latency profiles and hardware utilization benchmarks.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "AI Infrastructure",
+      "category_confidence": 0.92,
+      "category_rationale": "Matched hardware architecture, silicon accelerators, data center systems, or compute energy grid",
+      "topic": "AI Infrastructure",
+      "source": "AWS Machine Learning",
+      "tier": "Official Lab",
+      "trust_tier": 1,
+      "is_official": true,
+      "published": "Dec 08, 21:36 UTC",
+      "published_at": "2026-12-08T21:36:23+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
+      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Odyssey\u2019s path to real-time world model inference on Amazon EC2 P6-B200",
+      "image_type": "official_asset",
+      "image_credit": "Amazon announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
+      "company": "amazon",
+      "reading_time": "1 min read",
+      "key_points": [
+        "World models demand real-time model reasoning, making latency a product constraint."
+      ],
+      "detailed_analysis": "World models demand real-time model reasoning, making latency a product constraint.",
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Amazon workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
+      "importance_score": 90,
+      "relevance_score": 95,
+      "freshness_score": 25,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 100,
+      "confidence_score": 100,
+      "pulse_score": 86.8,
+      "overall_score": 86.8,
+      "confidence_label": "high",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
+      "first_published_at": "2026-12-08T21:36:23+00:00",
+      "latest_updated_at": "2026-12-08T21:36:23+00:00",
+      "eligible_for_top_developments": true,
+      "eligible_for_briefing": true,
       "related_sources": [],
       "covered_by_sources_count": 1
     },
@@ -2327,7 +2203,7 @@
       "is_official": false,
       "published": "Dec 10, 21:28 UTC",
       "published_at": "2026-12-10T21:28:16+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
       "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
@@ -2349,7 +2225,7 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Nvidia.",
       "importance_score": 80,
       "relevance_score": 70,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -2367,120 +2243,6 @@
       ],
       "first_published_at": "2026-12-10T21:28:16+00:00",
       "latest_updated_at": "2026-12-10T21:28:16+00:00",
-      "eligible_for_top_developments": false,
-      "eligible_for_briefing": false,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_82",
-      "article_id": "cluster_82",
-      "article_url": "articles/cluster_82.json",
-      "publisher_id": "the_decoder",
-      "publisher_group_id": "the_decoder",
-      "article_type": "policy_regulation",
-      "signal_badge": "Security & Policy",
-      "impact_level": "Notable",
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "one_liner": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material\u2014and without a copy, there\u2019s no infringing copy.",
-      "summary": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material\u2014and without a copy, there\u2019s no infringing copy.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material\u2014and without a copy, there\u2019s no infringing copy.",
-      "ai_what_happened": "Still, the ruling is far from the last word on AI and copyright.",
-      "ai_key_details": [
-        "Primary documentation verified from The Decoder."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation from The Decoder.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation capabilities from The Decoder directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
-      },
-      "ai_whats_new": "Delivers UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation as documented in verified primary release notes from The Decoder.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from The Decoder."
-      ],
-      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
-      "original_source_url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
-      "word_count": 34,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-        "word_count": 34,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "Getty Images has lost its UK copyright appeal against Stability AI.",
-        "The appeals court ruled unanimously that the model weights contain no copies of the training material\u2014and without a copy, there\u2019s no infringing copy."
-      ],
-      "what_changed": "Getty Images has lost its UK copyright appeal against Stability AI.",
-      "why_it_matters": "Advances AI Policy capabilities through verified primary disclosures from frontier labs.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "AI Policy",
-      "category_confidence": 0.95,
-      "category_rationale": "Matched legal proceedings, court ruling, regulatory compliance, environmental impact, or copyright policy",
-      "topic": "AI Policy",
-      "source": "The Decoder",
-      "tier": "Independent Journalism",
-      "trust_tier": 2,
-      "is_official": false,
-      "published": "Dec 10, 19:01 UTC",
-      "published_at": "2026-12-10T19:01:31+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
-      "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "image_type": "category_fallback",
-      "image_credit": "AI Policy curation",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "default",
-      "reading_time": "1 min read",
-      "key_points": [
-        "Getty Images has lost its UK copyright appeal against Stability AI.",
-        "The appeals court ruled unanimously that the model weights contain no copies of the training material\u2014and without a copy, there\u2019s no infringing copy."
-      ],
-      "detailed_analysis": "Getty Images has lost its UK copyright appeal against Stability AI.\n\nThe appeals court ruled unanimously that the model weights contain no copies of the training material\u2014and without a copy, there\u2019s no infringing copy.",
-      "audience_impact": {
-        "target": "For creators & publishers",
-        "impact": "Clarifies copyright boundaries, training opt-outs, and content licensing practices involving frontier AI."
-      },
-      "target_audience": "For creators & publishers",
-      "audience_impact_statement": "Clarifies copyright boundaries, training opt-outs, and content licensing practices involving frontier AI.",
-      "importance_score": 80,
-      "relevance_score": 70,
-      "freshness_score": 70,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 85,
-      "confidence_score": 85,
-      "pulse_score": 70.2,
-      "overall_score": 70.2,
-      "confidence_label": "medium",
-      "evidence_status": "single_source",
-      "evidence_label": "Single-Source Report",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Material policy regulation development (+30 impact)",
-        "+ Independent technology journalism desk (85 authority)"
-      ],
-      "first_published_at": "2026-12-10T19:01:31+00:00",
-      "latest_updated_at": "2026-12-10T19:01:31+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -2556,7 +2318,7 @@
       "is_official": true,
       "published": "Dec 10, 17:09 UTC",
       "published_at": "2026-12-10T17:09:29+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2578,7 +2340,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
       "importance_score": 75,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -2670,7 +2432,7 @@
       "is_official": true,
       "published": "Dec 09, 17:59 UTC",
       "published_at": "2026-12-09T17:59:36+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2812,7 +2574,7 @@
       "is_official": true,
       "published": "Dec 10, 21:29 UTC",
       "published_at": "2026-12-10T21:29:28+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2835,7 +2597,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
       "importance_score": 75,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -2929,7 +2691,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
       "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
@@ -3045,7 +2807,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3161,7 +2923,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -3274,7 +3036,7 @@
       "is_official": true,
       "published": "Dec 11, 00:00 UTC",
       "published_at": "2026-12-11T00:00:00+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://huggingface.co/blog/training-swarms-part-2",
       "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
@@ -3388,7 +3150,7 @@
       "is_official": true,
       "published": "Dec 11, 00:00 UTC",
       "published_at": "2026-12-11T00:00:00+00:00",
-      "last_fetched_at": "2026-12-11T21:30:06.896616+00:00",
+      "last_fetched_at": "2026-12-12T11:33:28.189466+00:00",
       "link": "https://huggingface.co/blog/hf-s3ream",
       "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
@@ -3581,8 +3343,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 270671,
-      "forks": 61854,
+      "stars": 270823,
+      "forks": 61902,
       "language": "Python",
       "topics": [
         "ai",
@@ -3594,12 +3356,12 @@
       ],
       "license": "NOASSERTION",
       "stars_gained_24h": null,
-      "stars_gained_7d": 2319,
+      "stars_gained_7d": 2373,
       "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+2319 stars); Active commit activity in the last 24h.",
+      "score_explanation": "7-day growth momentum (+2373 stars); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-11T21:28:04Z",
-      "collected_at": "2026-12-11T21:30:04.355113+00:00"
+      "updated_at": "2026-12-12T11:32:24Z",
+      "collected_at": "2026-12-12T11:33:25.880596+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -3607,8 +3369,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-      "stars": 87984,
-      "forks": 16033,
+      "stars": 88045,
+      "forks": 16019,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -3620,12 +3382,38 @@
       ],
       "license": "MIT",
       "stars_gained_24h": null,
-      "stars_gained_7d": 1477,
+      "stars_gained_7d": 1491,
       "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+1477 stars); Active commit activity in the last 24h.",
+      "score_explanation": "7-day growth momentum (+1491 stars); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
-      "updated_at": "2026-12-11T21:28:35Z",
-      "collected_at": "2026-12-11T21:30:04.355113+00:00"
+      "updated_at": "2026-12-12T11:02:22Z",
+      "collected_at": "2026-12-12T11:33:25.880596+00:00"
+    },
+    {
+      "repository": "ZhuLinsen/daily_stock_analysis",
+      "name": "daily_stock_analysis",
+      "owner": "ZhuLinsen",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": 77202,
+      "forks": 59932,
+      "language": "Python",
+      "topics": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant",
+        "quantitative-finance"
+      ],
+      "license": "MIT",
+      "stars_gained_24h": null,
+      "stars_gained_7d": 1130,
+      "developer_trend_score": 95.0,
+      "score_explanation": "7-day growth momentum (+1130 stars); Active commit activity in the last 24h.",
+      "created_at": "2026-01-10T06:43:20Z",
+      "updated_at": "2026-12-12T06:02:03Z",
+      "collected_at": "2026-12-12T11:33:25.880596+00:00"
     },
     {
       "repository": "open-webui/open-webui",
@@ -3633,8 +3421,8 @@
       "owner": "open-webui",
       "url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 160825,
-      "forks": 23318,
+      "stars": 160878,
+      "forks": 23323,
       "language": "Svelte",
       "topics": [
         "ai",
@@ -3646,12 +3434,12 @@
       ],
       "license": "NOASSERTION",
       "stars_gained_24h": null,
-      "stars_gained_7d": 581,
+      "stars_gained_7d": 597,
       "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+581 stars); Active commit activity in the last 24h.",
+      "score_explanation": "7-day growth momentum (+597 stars); Active commit activity in the last 24h.",
       "created_at": "2023-10-06T22:08:27Z",
-      "updated_at": "2026-12-11T18:09:54Z",
-      "collected_at": "2026-12-11T21:30:04.355113+00:00"
+      "updated_at": "2026-12-12T09:39:03Z",
+      "collected_at": "2026-12-12T11:33:25.880596+00:00"
     },
     {
       "repository": "langchain-ai/langchain",
@@ -3659,8 +3447,8 @@
       "owner": "langchain-ai",
       "url": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
-      "stars": 150665,
-      "forks": 25271,
+      "stars": 150694,
+      "forks": 25283,
       "language": "Python",
       "topics": [
         "agents",
@@ -3672,12 +3460,12 @@
       ],
       "license": "MIT",
       "stars_gained_24h": null,
-      "stars_gained_7d": 273,
+      "stars_gained_7d": 283,
       "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+273 stars); Active commit activity in the last 24h.",
+      "score_explanation": "7-day growth momentum (+283 stars); Active commit activity in the last 24h.",
       "created_at": "2022-10-17T02:58:36Z",
-      "updated_at": "2026-12-11T20:48:20Z",
-      "collected_at": "2026-12-11T21:30:04.355113+00:00"
+      "updated_at": "2026-12-12T09:23:13Z",
+      "collected_at": "2026-12-12T11:33:25.880596+00:00"
     },
     {
       "repository": "Shubhamsaboo/awesome-llm-apps",
@@ -3685,8 +3473,8 @@
       "owner": "Shubhamsaboo",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 147646,
-      "forks": 21812,
+      "stars": 147694,
+      "forks": 21821,
       "language": "Python",
       "topics": [
         "agents",
@@ -3696,12 +3484,12 @@
       ],
       "license": "Apache-2.0",
       "stars_gained_24h": null,
-      "stars_gained_7d": 764,
+      "stars_gained_7d": 754,
       "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+764 stars); Active commit activity in the last 24h.",
+      "score_explanation": "7-day growth momentum (+754 stars); Active commit activity in the last 24h.",
       "created_at": "2024-04-29T05:30:25Z",
       "updated_at": "2026-12-11T20:29:35Z",
-      "collected_at": "2026-12-11T21:30:04.355113+00:00"
+      "collected_at": "2026-12-12T11:33:25.880596+00:00"
     },
     {
       "repository": "infiniflow/ragflow",
@@ -3709,8 +3497,8 @@
       "owner": "infiniflow",
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 95453,
-      "forks": 11586,
+      "stars": 95471,
+      "forks": 11594,
       "language": "Go",
       "topics": [
         "agent-harness",
@@ -3722,12 +3510,12 @@
       ],
       "license": "Apache-2.0",
       "stars_gained_24h": null,
-      "stars_gained_7d": 280,
+      "stars_gained_7d": 286,
       "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+280 stars); Active commit activity in the last 24h.",
+      "score_explanation": "7-day growth momentum (+286 stars); Active commit activity in the last 24h.",
       "created_at": "2023-12-12T06:13:13Z",
-      "updated_at": "2026-12-11T13:10:23Z",
-      "collected_at": "2026-12-11T21:30:04.355113+00:00"
+      "updated_at": "2026-12-12T08:00:49Z",
+      "collected_at": "2026-12-12T11:33:25.880596+00:00"
     },
     {
       "repository": "morluto/rea",
@@ -3735,8 +3523,8 @@
       "owner": "morluto",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 496600,
-      "forks": 119437,
+      "stars": 497018,
+      "forks": 119526,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -3748,38 +3536,12 @@
       ],
       "license": "MIT",
       "stars_gained_24h": null,
-      "stars_gained_7d": 7079,
+      "stars_gained_7d": 6976,
       "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+7079 stars); Active commit activity in the last 24h.",
+      "score_explanation": "7-day growth momentum (+6976 stars); Active commit activity in the last 24h.",
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-11T21:29:06Z",
-      "collected_at": "2026-12-11T21:30:04.355113+00:00"
-    },
-    {
-      "repository": "n8n-io/n8n",
-      "name": "n8n",
-      "owner": "n8n-io",
-      "url": "https://github.com/n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 213873,
-      "forks": 61823,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "apis",
-        "automation",
-        "cli",
-        "data-flow",
-        "development"
-      ],
-      "license": "NOASSERTION",
-      "stars_gained_24h": null,
-      "stars_gained_7d": 747,
-      "developer_trend_score": 95.0,
-      "score_explanation": "7-day growth momentum (+747 stars); Active commit activity in the last 24h.",
-      "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-11T21:29:18Z",
-      "collected_at": "2026-12-11T21:30:04.355113+00:00"
+      "updated_at": "2026-12-12T11:29:31Z",
+      "collected_at": "2026-12-12T11:33:25.880596+00:00"
     }
   ],
   "source_health_summary": {
@@ -3790,17 +3552,17 @@
     "failed_fetches_count": 0,
     "valid_empty_sources_count": 0,
     "total_articles_received": 2596,
-    "rejected_by_relevance_count": 14,
-    "rejected_by_freshness_count": 1028,
-    "fresh_articles_accepted_count": 93,
-    "unique_article_count": 93
+    "rejected_by_relevance_count": 15,
+    "rejected_by_freshness_count": 1029,
+    "fresh_articles_accepted_count": 91,
+    "unique_article_count": 91
   },
   "source_health_details": [
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-11T21:29:57.461931+00:00",
-      "last_success_at": "2026-12-11T21:29:57.461931+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.093568+00:00",
+      "last_success_at": "2026-12-12T11:32:21.093568+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1459,
@@ -3811,8 +3573,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-11T21:29:57.462637+00:00",
-      "last_success_at": "2026-12-11T21:29:57.462637+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.094534+00:00",
+      "last_success_at": "2026-12-12T11:32:21.094534+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 29,
@@ -3823,8 +3585,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-11T21:29:57.463059+00:00",
-      "last_success_at": "2026-12-11T21:29:57.463059+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.095074+00:00",
+      "last_success_at": "2026-12-12T11:32:21.095074+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -3835,10 +3597,10 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-11T21:29:57.463577+00:00",
-      "last_success_at": "2026-12-11T21:29:57.463577+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.095805+00:00",
+      "last_success_at": "2026-12-12T11:32:21.095805+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 1,
       "articles_accepted": 0,
       "error_type": null,
@@ -3847,8 +3609,8 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-11T21:29:57.464001+00:00",
-      "last_success_at": "2026-12-11T21:29:57.464001+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.096814+00:00",
+      "last_success_at": "2026-12-12T11:32:21.096814+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
@@ -3859,20 +3621,20 @@
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-11T21:29:57.467453+00:00",
-      "last_success_at": "2026-12-11T21:29:57.467453+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.100177+00:00",
+      "last_success_at": "2026-12-12T11:32:21.100177+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 937,
-      "articles_accepted": 11,
+      "articles_accepted": 10,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-11T21:29:57.468491+00:00",
-      "last_success_at": "2026-12-11T21:29:57.468491+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.101186+00:00",
+      "last_success_at": "2026-12-12T11:32:21.101186+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -3883,8 +3645,8 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-11T21:29:57.476339+00:00",
-      "last_success_at": "2026-12-11T21:29:57.476339+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.103175+00:00",
+      "last_success_at": "2026-12-12T11:32:21.103175+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -3895,20 +3657,20 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-11T21:29:57.477475+00:00",
-      "last_success_at": "2026-12-11T21:29:57.477475+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.116688+00:00",
+      "last_success_at": "2026-12-12T11:32:21.116688+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
-      "articles_accepted": 12,
+      "articles_accepted": 11,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-11T21:29:57.477759+00:00",
-      "last_success_at": "2026-12-11T21:29:57.477759+00:00",
+      "last_attempt_at": "2026-12-12T11:32:21.117677+00:00",
+      "last_success_at": "2026-12-12T11:32:21.117677+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -3918,14 +3680,14 @@
     }
   ],
   "extraction_telemetry": {
-    "extraction_attempts": 15,
+    "extraction_attempts": 14,
     "successful_full_body_extractions": 9,
-    "cached_content": 7,
-    "rss_only_fallbacks": 6,
+    "cached_content": 9,
+    "rss_only_fallbacks": 5,
     "blocked_pages": 0,
     "missing_content": 0,
     "average_extracted_word_count": 750.7,
     "ai_enhancement_success": 0,
-    "ai_fallback_usage": 15
+    "ai_fallback_usage": 14
   }
 }
