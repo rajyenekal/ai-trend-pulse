@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "data_status": "fresh",
-  "generated_at": "2026-12-17T02:32:03.182135+00:00",
-  "last_successful_update": "2026-12-17T02:32:03.182135+00:00",
-  "last_attempt_at": "2026-12-17T02:32:03.182135+00:00",
+  "generated_at": "2026-12-17T08:59:29.440894+00:00",
+  "last_successful_update": "2026-12-17T08:59:29.440894+00:00",
+  "last_attempt_at": "2026-12-17T08:59:29.440894+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
     "total_developments_today": 89,
-    "last_updated": "2026-12-17T02:32:03.182135+00:00",
+    "last_updated": "2026-12-17T08:59:29.440894+00:00",
     "briefing_text": "Today's AI developments center on Frontier Models alongside notable updates in AI Agents. Teams are prioritizing benchmark accuracy, automated workflows, and system guardrails.",
     "top_developments": [
       {
@@ -281,19 +281,146 @@
       ]
     }
   ],
-  "takeaway": "Leading AI laboratories are releasing next-generation models and agentic interfaces while actively addressing frontier governance, security risks, and hardware integration. Major strategic milestones also include collaborative threat mitigation, physical computing standards, and significant institutional corporate maturation.",
+  "takeaway": "Leading AI laboratories are releasing next-generation models and agentic interfaces while actively collaborating on systemic security threats such as cryptographic flaws and state-sponsored disinformation. Concurrently, major corporate milestones including Anthropic's public market debut highlight the commercial expansion and heightened operational governance of frontier AI.",
   "trends": [
     {
-      "title": "OpenAI Introduces GPT-6.3 Astra Frontier Model",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "theme_relationship": null,
+      "title": "Frontier AI Labs Identify Cryptographic Vulnerabilities and Counter Influence Campaigns",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "trend_type": "emerging_theme",
+      "article_type": "security_vulnerability",
+      "signal_badge": "Security & Policy",
+      "theme_relationship": "Multiple frontier AI providers (Anthropic, OpenAI, and Meta) are coordinating joint disclosures on foundational internet security risks and malicious state-sponsored abuse.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "GPT-6.3 Astra outperforms Gemini 4 Neon and Claude on Terminal-Bench 4.1 benchmarks.",
+          "text": "Researchers at Anthropic and OpenAI identified underlying mathematical weaknesses in internet cryptography while testing unreleased models.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_f33736d5d378",
+              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "Anthropic, OpenAI, and Meta jointly detected and halted covert recruitment activity supporting Russia's war efforts.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_87f7d0449652",
+              "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_anthropic_news_f33736d5d378",
+          "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_anthropic_news_87f7d0449652",
+          "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "Anthropic and OpenAI independently identified mathematical vulnerabilities in internet cryptography, while also coordinating with Meta to disrupt Russian deceptive recruitment operations.",
+      "what_changed": "Anthropic and OpenAI independently identified mathematical vulnerabilities in internet cryptography, while also coordinating with Meta to disrupt Russian deceptive recruitment operations.",
+      "why_it_matters": "Cross-lab collaboration is becoming essential for securing critical infrastructure and preventing the coordinated weaponization of AI systems across platforms.",
+      "who_affected": "Enterprises",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across AI Safety.",
+      "category": "AI Safety",
+      "category_confidence": 0.95,
+      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
+      "source": "Anthropic Official News",
+      "tier": "Official Lab",
+      "status": "emerging_theme",
+      "evidence_article_ids": [
+        "art_anthropic_news_f33736d5d378",
+        "art_anthropic_news_87f7d0449652"
+      ],
+      "evidence_urls": [
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      ],
+      "topic": "AI Safety",
+      "company": "anthropic",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Enterprises"
+      ],
+      "audience_impact": {
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Anthropic."
+      },
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Anthropic.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 2,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
+      "independent_source_count": 1,
+      "key_points": [
+        "Anthropic and OpenAI independently identified mathematical vulnerabilities in internet cryptography, while also coordinating with Meta to disrupt Russian deceptive recruitment operations.",
+        "Cross-lab collaboration is becoming essential for securing critical infrastructure and preventing the coordinated weaponization of AI systems across platforms."
+      ],
+      "detailed_analysis": "Anthropic and OpenAI independently identified mathematical vulnerabilities in internet cryptography, while also coordinating with Meta to disrupt Russian deceptive recruitment operations.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Frontier AI Labs Identify Cryptographic Vulnerabilities and Counter Influence Campaigns",
+      "image_type": "official_asset",
+      "image_credit": "Anthropic announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "OpenAI Releases GPT-6.3 Astra and Introduces High-Speed Computer Agent Interface Skydive",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "trend_type": "emerging_theme",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "theme_relationship": "OpenAI is advancing both raw model performance and multimodal desktop execution by pairing its latest flagship model with a rapid computer-use interface.",
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "GPT-6.3 Astra was introduced as a new flagship model that surpasses Gemini 4 Neon and Claude on Terminal-Bench 4.1.",
           "evidence": [
             {
               "article_id": "art_openai_news_cd838a8ef67f",
@@ -305,6 +432,26 @@
               "is_official": true,
               "source_type": "official",
               "supporting_excerpt": "On Terminal-Bench 4.1, GPT\u20116.3 Astra scores higher than both Gemini 4 Neon and Claude",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "Skydive operates via voice or text within the macOS desktop app at speeds exceeding 10x previous computer-use capabilities.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_77f0872c2b7c",
+              "canonical_url": "https://openai.com/index/meet-skydive",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10\u00d7 faster than ChatGPT\u2019s existing computer use capabilities.",
               "text_verified": false
             }
           ],
@@ -324,89 +471,7 @@
           "source_type": "official",
           "supporting_excerpt": "On Terminal-Bench 4.1, GPT\u20116.3 Astra scores higher than both Gemini 4 Neon and Claude",
           "text_verified": false
-        }
-      ],
-      "what_happened": "OpenAI introduced GPT-6.3 Astra as its new flagship model designed for advanced coding, visual design, and professional workflows.",
-      "what_changed": "OpenAI introduced GPT-6.3 Astra as its new flagship model designed for advanced coding, visual design, and professional workflows.",
-      "why_it_matters": "The model demonstrates enhanced capabilities by outscoring both Gemini 4 Neon and Claude on the Terminal-Bench 4.1 benchmark.",
-      "who_affected": "Developers and Enterprises",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.9,
-      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "status": "official_announcement",
-      "evidence_article_ids": [
-        "art_openai_news_cd838a8ef67f"
-      ],
-      "evidence_urls": [
-        "https://openai.com/index/introducing-gpt-6-3-astra"
-      ],
-      "topic": "Frontier Models",
-      "company": "openai",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Developers",
-        "Enterprises"
-      ],
-      "audience_impact": {
-        "target": "For developers",
-        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with Openai."
-      },
-      "target_audience": "For developers",
-      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Openai.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "OpenAI introduced GPT-6.3 Astra as its new flagship model designed for advanced coding, visual design, and professional workflows.",
-        "The model demonstrates enhanced capabilities by outscoring both Gemini 4 Neon and Claude on the Terminal-Bench 4.1 benchmark."
-      ],
-      "detailed_analysis": "OpenAI introduced GPT-6.3 Astra as its new flagship model designed for advanced coding, visual design, and professional workflows.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI Introduces GPT-6.3 Astra Frontier Model",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "OpenAI Releases Skydive Computer-Use Interface for Desktop",
-      "link": "https://openai.com/index/meet-skydive",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "theme_relationship": null,
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Skydive executes actions via macOS desktop interface at speeds exceeding 10x previous ChatGPT computer use tools.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_77f0872c2b7c",
-              "canonical_url": "https://openai.com/index/meet-skydive",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "watch it happen in real-time at speeds over 10\u00d7 faster than ChatGPT\u2019s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
+        },
         {
           "article_id": "art_openai_news_77f0872c2b7c",
           "canonical_url": "https://openai.com/index/meet-skydive",
@@ -416,36 +481,37 @@
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "watch it happen in real-time at speeds over 10\u00d7 faster than ChatGPT\u2019s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS.",
+          "supporting_excerpt": "Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10\u00d7 faster than ChatGPT\u2019s existing computer use capabilities.",
           "text_verified": false
         }
       ],
-      "what_happened": "OpenAI launched Skydive, a desktop interface for macOS that executes computer actions directly from text and voice commands.",
-      "what_changed": "OpenAI launched Skydive, a desktop interface for macOS that executes computer actions directly from text and voice commands.",
-      "why_it_matters": "The tool operates at speeds over ten times faster than previous computer-use capabilities available within ChatGPT.",
-      "who_affected": "Consumers and Developers",
+      "what_happened": "OpenAI launched GPT-6.3 Astra for complex technical work alongside Skydive, a macOS desktop interface executing actions over ten times faster than prior computer use tools.",
+      "what_changed": "OpenAI launched GPT-6.3 Astra for complex technical work alongside Skydive, a macOS desktop interface executing actions over ten times faster than prior computer use tools.",
+      "why_it_matters": "Higher benchmark performance combined with low-latency desktop execution enables users to delegate end-to-end multi-step computing workflows more reliably.",
+      "who_affected": "Developers",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "potential_impact": "Impacts roadmap decisions across AI Agents.",
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
       "source": "OpenAI News",
       "tier": "Official Lab",
-      "status": "official_announcement",
+      "status": "emerging_theme",
       "evidence_article_ids": [
+        "art_openai_news_cd838a8ef67f",
         "art_openai_news_77f0872c2b7c"
       ],
       "evidence_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra",
         "https://openai.com/index/meet-skydive"
       ],
-      "topic": "Frontier Models",
+      "topic": "AI Agents",
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Consumers",
         "Developers"
       ],
       "audience_impact": {
@@ -455,246 +521,24 @@
       "target_audience": "For practitioners & teams",
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
       "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "OpenAI launched Skydive, a desktop interface for macOS that executes computer actions directly from text and voice commands.",
-        "The tool operates at speeds over ten times faster than previous computer-use capabilities available within ChatGPT."
-      ],
-      "detailed_analysis": "OpenAI launched Skydive, a desktop interface for macOS that executes computer actions directly from text and voice commands.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI Releases Skydive Computer-Use Interface for Desktop",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Frontier Labs Jointly Detect Cryptographic Flaws and Disrupt Foreign Recruitment Networks",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "trend_type": "emerging_theme",
-      "article_type": "security_vulnerability",
-      "signal_badge": "Security & Policy",
-      "theme_relationship": "Frontier AI providers Anthropic, OpenAI, and Meta are coordinating to uncover systemic security vulnerabilities and counter malicious state-linked threat actors.",
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Anthropic and OpenAI discovered underlying mathematical weaknesses in internet cryptography while testing unreleased models.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_f33736d5d378",
-              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "Anthropic, OpenAI, and Meta acted together to halt deceptive campaigns recruiting foreign nationals for Russia's war in Ukraine.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_87f7d0449652",
-              "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_anthropic_news_f33736d5d378",
-          "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_anthropic_news_87f7d0449652",
-          "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "Anthropic and OpenAI identified mathematical weaknesses in foundational web cryptography, while collaborating with Meta to disrupt covert Russian recruitment campaigns.",
-      "what_changed": "Anthropic and OpenAI identified mathematical weaknesses in foundational web cryptography, while collaborating with Meta to disrupt covert Russian recruitment campaigns.",
-      "why_it_matters": "Coordinated detection across rival labs highlights the essential role frontier AI systems play in discovering infrastructure risks and preventing nation-state platform abuse.",
-      "who_affected": "Enterprises and AI Practitioners",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "Anthropic Official News",
-      "tier": "Official Lab",
-      "status": "emerging_theme",
-      "evidence_article_ids": [
-        "art_anthropic_news_f33736d5d378",
-        "art_anthropic_news_87f7d0449652"
-      ],
-      "evidence_urls": [
-        "https://www.anthropic.com/news/joint-statement-cryptography",
-        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-      ],
-      "topic": "Frontier Models",
-      "company": "anthropic",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Enterprises",
-        "Ai Practitioners"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
-      "claim_corroboration": 1,
       "trend_signal_diversity": 2,
       "evidence_status": "emerging_theme",
       "evidence_label": "Emerging Theme (2 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "Anthropic and OpenAI identified mathematical weaknesses in foundational web cryptography, while collaborating with Meta to disrupt covert Russian recruitment campaigns.",
-        "Coordinated detection across rival labs highlights the essential role frontier AI systems play in discovering infrastructure risks and preventing nation-state platform abuse."
+        "OpenAI launched GPT-6.3 Astra for complex technical work alongside Skydive, a macOS desktop interface executing actions over ten times faster than prior computer use tools.",
+        "Higher benchmark performance combined with low-latency desktop execution enables users to delegate end-to-end multi-step computing workflows more reliably."
       ],
-      "detailed_analysis": "Anthropic and OpenAI identified mathematical weaknesses in foundational web cryptography, while collaborating with Meta to disrupt covert Russian recruitment campaigns.",
+      "detailed_analysis": "OpenAI launched GPT-6.3 Astra for complex technical work alongside Skydive, a macOS desktop interface executing actions over ten times faster than prior computer use tools.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Frontier Labs Jointly Detect Cryptographic Flaws and Disrupt Foreign Recruitment Networks",
+      "image_alt": "Visual representation for OpenAI Releases GPT-6.3 Astra and Introduces High-Speed Computer Agent Interface Skydive",
       "image_type": "official_asset",
-      "image_credit": "Anthropic announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Anthropic, Arm, and HHMI Partner on Physical Hardware Standard for AI Agents",
-      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "trend_type": "single_development",
-      "article_type": "sdk_api_update",
-      "signal_badge": "Developer SDK",
-      "theme_relationship": null,
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "The Model Hardware Standard provides a formal specification for AI agents to safely operate physical devices such as sensors and robotics.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_78b9d4f274b2",
-              "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard\u2019s networking features",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_anthropic_news_78b9d4f274b2",
-          "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard\u2019s networking features",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "Anthropic, HHMI Janelia Research Campus, and Arm partnered to expand the Model Hardware Standard across connected physical equipment and robotics.",
-      "what_changed": "Anthropic, HHMI Janelia Research Campus, and Arm partnered to expand the Model Hardware Standard across connected physical equipment and robotics.",
-      "why_it_matters": "The shared specification establishes standard networking and control safeguards allowing AI agents to reliably operate physical hardware devices.",
-      "who_affected": "Developers and AI Practitioners",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across AI Agents.",
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "source": "Anthropic Official News",
-      "tier": "Official Lab",
-      "status": "official_announcement",
-      "evidence_article_ids": [
-        "art_anthropic_news_78b9d4f274b2"
-      ],
-      "evidence_urls": [
-        "https://www.anthropic.com/news/model-hardware-standard-arm"
-      ],
-      "topic": "AI Agents",
-      "company": "anthropic",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Developers",
-        "Ai Practitioners"
-      ],
-      "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Anthropic."
-      },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "Anthropic, HHMI Janelia Research Campus, and Arm partnered to expand the Model Hardware Standard across connected physical equipment and robotics.",
-        "The shared specification establishes standard networking and control safeguards allowing AI agents to reliably operate physical hardware devices."
-      ],
-      "detailed_analysis": "Anthropic, HHMI Janelia Research Campus, and Arm partnered to expand the Model Hardware Standard across connected physical equipment and robotics.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic, Arm, and HHMI Partner on Physical Hardware Standard for AI Agents",
-      "image_type": "official_asset",
-      "image_credit": "Anthropic announcement visual",
+      "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Anthropic Concludes Initial Public Offering at $83 Per Share",
+      "title": "Anthropic Closes Initial Public Offering at $83.00 Per Share",
       "link": "https://www.anthropic.com/news/ipo-close",
       "trend_type": "single_development",
       "article_type": "case_study_pr",
@@ -703,7 +547,7 @@
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Anthropic closed an aggregate of 1,127,000,000 Class A shares in its IPO priced at $83.00 per share.",
+          "text": "Anthropic closed its IPO of 1,127,000,000 shares of Class A common stock at $83.00 per share, including the full underwriter option.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_4b11daad4414",
@@ -714,7 +558,7 @@
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share",
+              "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares",
               "text_verified": false
             }
           ],
@@ -732,13 +576,13 @@
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share",
+          "supporting_excerpt": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares",
           "text_verified": false
         }
       ],
-      "what_happened": "Anthropic, PBC announced the pricing and closing of its initial public offering of over 1.1 billion Class A shares at $83.00 per share.",
-      "what_changed": "Anthropic, PBC announced the pricing and closing of its initial public offering of over 1.1 billion Class A shares at $83.00 per share.",
-      "why_it_matters": "This public offering marks an unprecedented capital-raising event establishing significant liquidity and public valuation for a dedicated frontier AI lab.",
+      "what_happened": "Anthropic announced the closing of its initial public offering of 1,127,000,000 Class A common stock shares priced at $83.00 per share.",
+      "what_changed": "Anthropic announced the closing of its initial public offering of 1,127,000,000 Class A common stock shares priced at $83.00 per share.",
+      "why_it_matters": "The successful closing of Anthropic's public offering provides substantial capital reserves to fund frontier model research and scaling infrastructure.",
       "who_affected": "Enterprises",
       "affected_stakeholders": [
         "Developers",
@@ -775,19 +619,19 @@
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Anthropic, PBC announced the pricing and closing of its initial public offering of over 1.1 billion Class A shares at $83.00 per share.",
-        "This public offering marks an unprecedented capital-raising event establishing significant liquidity and public valuation for a dedicated frontier AI lab."
+        "Anthropic announced the closing of its initial public offering of 1,127,000,000 Class A common stock shares priced at $83.00 per share.",
+        "The successful closing of Anthropic's public offering provides substantial capital reserves to fund frontier model research and scaling infrastructure."
       ],
-      "detailed_analysis": "Anthropic, PBC announced the pricing and closing of its initial public offering of over 1.1 billion Class A shares at $83.00 per share.",
+      "detailed_analysis": "Anthropic announced the closing of its initial public offering of 1,127,000,000 Class A common stock shares priced at $83.00 per share.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic Concludes Initial Public Offering at $83 Per Share",
+      "image_alt": "Visual representation for Anthropic Closes Initial Public Offering at $83.00 Per Share",
       "image_type": "official_asset",
       "image_credit": "Anthropic announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Google DeepMind Integrates Gemini 4 into Scientific Agent Platform Antigravity",
+      "title": "Google DeepMind Integrates Gemini 4 Into Antigravity for Scientific Research",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
       "trend_type": "single_development",
       "article_type": "frontier_launch",
@@ -796,7 +640,7 @@
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Gemini 4 powers agentic scientific workflows within DeepMind's Google Antigravity platform.",
+          "text": "Gemini models have been incorporated into Google Antigravity to support agentic workflows for researchers tackling scientific challenges.",
           "evidence": [
             {
               "article_id": "art_deepmind_blog_ac918701bf22",
@@ -807,7 +651,7 @@
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges",
+              "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
               "text_verified": false
             }
           ],
@@ -825,14 +669,14 @@
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges",
+          "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
           "text_verified": false
         }
       ],
-      "what_happened": "Google DeepMind integrated Gemini 4 models into its Google Antigravity AI platform to assist computational researchers with action-oriented workflows.",
-      "what_changed": "Google DeepMind integrated Gemini 4 models into its Google Antigravity AI platform to assist computational researchers with action-oriented workflows.",
-      "why_it_matters": "Domain-focused AI agents are being structured to accelerate discovery workflows on complex scientific and computational challenges.",
-      "who_affected": "AI Practitioners and Enterprises",
+      "what_happened": "Google DeepMind deployed Gemini 4 models into its Google Antigravity platform to power action-taking research workflows for scientific discovery.",
+      "what_changed": "Google DeepMind deployed Gemini 4 models into its Google Antigravity platform to power action-taking research workflows for scientific discovery.",
+      "why_it_matters": "Deploying agentic workflows in dedicated research platforms helps computational scientists automate complex data exploration and experiment execution.",
+      "who_affected": "AI Practitioners",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
@@ -854,8 +698,7 @@
       "company": "google",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Ai Practitioners",
-        "Enterprises"
+        "Ai Practitioners"
       ],
       "audience_impact": {
         "target": "For everyday users",
@@ -869,15 +712,108 @@
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Google DeepMind integrated Gemini 4 models into its Google Antigravity AI platform to assist computational researchers with agentic workflows.",
-        "Domain-focused AI agents are being structured to accelerate discovery workflows on complex scientific and computational challenges."
+        "Google DeepMind deployed Gemini 4 models into its Google Antigravity platform to power agentic research workflows for scientific discovery.",
+        "Deploying agentic workflows in dedicated research platforms helps computational scientists automate complex data exploration and experiment execution."
       ],
-      "detailed_analysis": "Google DeepMind integrated Gemini 4 models into its Google Antigravity AI platform to assist computational researchers with agentic workflows.",
+      "detailed_analysis": "Google DeepMind deployed Gemini 4 models into its Google Antigravity platform to power agentic research workflows for scientific discovery.",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Google DeepMind Integrates Gemini 4 into Scientific Agent Platform Antigravity",
+      "image_alt": "Visual representation for Google DeepMind Integrates Gemini 4 Into Antigravity for Scientific Research",
       "image_type": "official_asset",
       "image_credit": "Google announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Anthropic and Arm Partner to Expand Model Hardware Standard for Edge Devices and Robotics",
+      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "trend_type": "single_development",
+      "article_type": "sdk_api_update",
+      "signal_badge": "Developer SDK",
+      "theme_relationship": null,
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "Arm has collaborated with Anthropic and HHMI Janelia to implement the Model Hardware Standard across sensors and robotic equipment.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_78b9d4f274b2",
+              "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard\u2019s networking features",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_anthropic_news_78b9d4f274b2",
+          "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard\u2019s networking features",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "Anthropic, HHMI Janelia Research Campus, and Arm expanded the Model Hardware Standard to enable AI agents to safely interface with physical devices, sensors, and robots.",
+      "what_changed": "Anthropic, HHMI Janelia Research Campus, and Arm expanded the Model Hardware Standard to enable AI agents to safely interface with physical devices, sensors, and robots.",
+      "why_it_matters": "Establishing standard protocols between AI models and compute hardware reduces integration friction and improves safety controls for embodied physical agents.",
+      "who_affected": "Developers",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across AI Agents.",
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "source": "Anthropic Official News",
+      "tier": "Official Lab",
+      "status": "official_announcement",
+      "evidence_article_ids": [
+        "art_anthropic_news_78b9d4f274b2"
+      ],
+      "evidence_urls": [
+        "https://www.anthropic.com/news/model-hardware-standard-arm"
+      ],
+      "topic": "AI Agents",
+      "company": "anthropic",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Developers"
+      ],
+      "audience_impact": {
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Anthropic."
+      },
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "key_points": [
+        "Anthropic, HHMI Janelia Research Campus, and Arm expanded the Model Hardware Standard to enable AI agents to safely interface with physical devices, sensors, and robots.",
+        "Establishing standard protocols between AI models and compute hardware reduces integration friction and improves safety controls for embodied physical agents."
+      ],
+      "detailed_analysis": "Anthropic, HHMI Janelia Research Campus, and Arm expanded the Model Hardware Standard to enable AI agents to safely interface with physical devices, sensors, and robots.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Anthropic and Arm Partner to Expand Model Hardware Standard for Edge Devices and Robotics",
+      "image_type": "official_asset",
+      "image_credit": "Anthropic announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
     }
   ],
@@ -953,7 +889,7 @@
       "is_official": true,
       "published": "Dec 16, 20:03 UTC",
       "published_at": "2026-12-16T20:03:38+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
@@ -1107,7 +1043,7 @@
       "is_official": true,
       "published": "Dec 16, 20:36 UTC",
       "published_at": "2026-12-16T20:36:31+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22300-featured-image-1121x630.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22300-featured-image-1121x630.png",
@@ -1130,7 +1066,7 @@
       "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Amazon.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1225,7 +1161,7 @@
       "is_official": true,
       "published": "Dec 15, 17:53 UTC",
       "published_at": "2026-12-15T17:53:30+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
@@ -1247,7 +1183,7 @@
       "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Google.",
       "importance_score": 100,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1341,7 +1277,7 @@
       "is_official": true,
       "published": "Dec 15, 18:00 UTC",
       "published_at": "2026-12-15T18:00:00+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://openai.com/index/the-judgement-bubble",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
@@ -1363,7 +1299,7 @@
       "audience_impact_statement": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing Openai deployments.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1456,7 +1392,7 @@
       "is_official": true,
       "published": "Dec 15, 18:01 UTC",
       "published_at": "2026-12-15T18:01:30+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
@@ -1478,7 +1414,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Google workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1574,7 +1510,7 @@
       "is_official": true,
       "published": "Dec 15, 19:22 UTC",
       "published_at": "2026-12-15T19:22:56+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22421-featured-image-1121x630.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22421-featured-image-1121x630.png",
@@ -1597,7 +1533,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1622,9 +1558,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_78",
-      "article_id": "cluster_78",
-      "article_url": "articles/cluster_78.json",
+      "id": "cluster_79",
+      "article_id": "cluster_79",
+      "article_url": "articles/cluster_79.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "open_source_release",
@@ -1689,7 +1625,7 @@
       "is_official": false,
       "published": "Dec 15, 21:34 UTC",
       "published_at": "2026-12-15T21:34:10+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
       "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
@@ -1807,7 +1743,7 @@
       "is_official": true,
       "published": "Dec 14, 18:00 UTC",
       "published_at": "2026-12-14T18:00:00+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://openai.com/index/meet-skydive",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
@@ -1924,7 +1860,7 @@
       "is_official": true,
       "published": "Dec 14, 12:00 UTC",
       "published_at": "2026-12-14T12:00:00+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://openai.com/index/preserving-human-understanding",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
@@ -2041,7 +1977,7 @@
       "is_official": true,
       "published": "Dec 14, 20:02 UTC",
       "published_at": "2026-12-14T20:02:11+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22548-featured-image-1121x630.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22548-featured-image-1121x630.png",
@@ -2156,7 +2092,7 @@
       "is_official": false,
       "published": "Dec 16, 19:02 UTC",
       "published_at": "2026-12-16T19:02:15+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -2272,7 +2208,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -2388,7 +2324,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -2517,7 +2453,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
       "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
@@ -2631,7 +2567,7 @@
       "is_official": false,
       "published": "Dec 16, 18:20 UTC",
       "published_at": "2026-12-16T18:20:59+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -2677,9 +2613,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_69",
-      "article_id": "cluster_69",
-      "article_url": "articles/cluster_69.json",
+      "id": "cluster_70",
+      "article_id": "cluster_70",
+      "article_url": "articles/cluster_70.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "policy_regulation",
@@ -2744,7 +2680,7 @@
       "is_official": false,
       "published": "Dec 16, 20:48 UTC",
       "published_at": "2026-12-16T20:48:54+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -2766,7 +2702,7 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Techcrunch.",
       "importance_score": 80,
       "relevance_score": 70,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -2859,7 +2795,7 @@
       "is_official": true,
       "published": "Dec 15, 20:43 UTC",
       "published_at": "2026-12-15T20:43:18+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2881,7 +2817,7 @@
       "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Amazon.",
       "importance_score": 75,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -3010,7 +2946,7 @@
       "is_official": true,
       "published": "Dec 14, 18:44 UTC",
       "published_at": "2026-12-14T18:44:07+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3127,7 +3063,7 @@
       "is_official": true,
       "published": "Dec 16, 16:43 UTC",
       "published_at": "2026-12-16T16:43:51+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3241,7 +3177,7 @@
       "is_official": true,
       "published": "Dec 15, 16:39 UTC",
       "published_at": "2026-12-15T16:39:10+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3264,7 +3200,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
       "importance_score": 75,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -3358,7 +3294,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3472,7 +3408,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3585,7 +3521,7 @@
       "is_official": true,
       "published": "Dec 16, 12:20 UTC",
       "published_at": "2026-12-16T12:20:44+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
@@ -3607,7 +3543,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Huggingface workflows.",
       "importance_score": 45,
       "relevance_score": 95,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -3700,7 +3636,7 @@
       "is_official": true,
       "published": "Dec 16, 00:00 UTC",
       "published_at": "2026-12-16T00:00:00+00:00",
-      "last_fetched_at": "2026-12-17T02:32:03.182135+00:00",
+      "last_fetched_at": "2026-12-17T08:59:29.440894+00:00",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
@@ -3891,8 +3827,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 273571,
-      "forks": 62438,
+      "stars": 273699,
+      "forks": 62455,
       "language": "Python",
       "topics": [
         "ai",
@@ -3903,13 +3839,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 527,
-      "stars_gained_7d": 3915,
+      "stars_gained_24h": 310,
+      "stars_gained_7d": 3865,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+527); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+310); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-17T02:31:47Z",
-      "collected_at": "2026-12-17T02:32:00.034220+00:00"
+      "updated_at": "2026-12-17T08:57:08Z",
+      "collected_at": "2026-12-17T08:59:26.745772+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -3917,8 +3853,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 89010,
-      "forks": 16153,
+      "stars": 89062,
+      "forks": 16168,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -3929,13 +3865,91 @@
         "claude-code"
       ],
       "license": "MIT",
-      "stars_gained_24h": 236,
-      "stars_gained_7d": 1370,
+      "stars_gained_24h": 169,
+      "stars_gained_7d": 1325,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+236); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+169); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
       "updated_at": "2026-12-16T22:17:48Z",
-      "collected_at": "2026-12-17T02:32:00.034220+00:00"
+      "collected_at": "2026-12-17T08:59:26.745772+00:00"
+    },
+    {
+      "repository": "morluto/rea",
+      "name": "rea",
+      "owner": "morluto",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 502257,
+      "forks": 120299,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp"
+      ],
+      "license": "MIT",
+      "stars_gained_24h": 976,
+      "stars_gained_7d": 7030,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+976); Active commit activity in the last 24h.",
+      "created_at": "2026-04-14T00:51:32Z",
+      "updated_at": "2026-12-17T08:58:09Z",
+      "collected_at": "2026-12-17T08:59:26.745772+00:00"
+    },
+    {
+      "repository": "affaan-m/ECC",
+      "name": "ECC",
+      "owner": "affaan-m",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 324082,
+      "forks": 47396,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm"
+      ],
+      "license": "MIT",
+      "stars_gained_24h": 334,
+      "stars_gained_7d": 3553,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+334); Active commit activity in the last 24h.",
+      "created_at": "2026-01-18T00:51:51Z",
+      "updated_at": "2026-12-17T08:50:55Z",
+      "collected_at": "2026-12-17T08:59:26.745772+00:00"
+    },
+    {
+      "repository": "n8n-io/n8n",
+      "name": "n8n",
+      "owner": "n8n-io",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "stars": 214409,
+      "forks": 61884,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development"
+      ],
+      "license": "NOASSERTION",
+      "stars_gained_24h": 91,
+      "stars_gained_7d": 762,
+      "developer_trend_score": 98.9,
+      "score_explanation": "Rapid 24h adoption (+91 stars); Active commit activity in the last 24h.",
+      "created_at": "2019-06-22T09:24:21Z",
+      "updated_at": "2026-12-17T08:59:25Z",
+      "collected_at": "2026-12-17T08:59:26.745772+00:00"
     },
     {
       "repository": "open-webui/open-webui",
@@ -3943,7 +3957,7 @@
       "owner": "open-webui",
       "url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 161282,
+      "stars": 161308,
       "forks": 23382,
       "language": "Svelte",
       "topics": [
@@ -3955,115 +3969,13 @@
         "mcp"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 114,
-      "stars_gained_7d": 621,
-      "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+114); Active commit activity in the last 24h.",
+      "stars_gained_24h": 90,
+      "stars_gained_7d": 601,
+      "developer_trend_score": 98.8,
+      "score_explanation": "Rapid 24h adoption (+90 stars); Active commit activity in the last 24h.",
       "created_at": "2023-10-06T22:08:27Z",
-      "updated_at": "2026-12-17T00:36:17Z",
-      "collected_at": "2026-12-17T02:32:00.034220+00:00"
-    },
-    {
-      "repository": "morluto/rea",
-      "name": "rea",
-      "owner": "morluto",
-      "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 501887,
-      "forks": 120253,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "claude-code",
-        "cli",
-        "cpp"
-      ],
-      "license": "MIT",
-      "stars_gained_24h": 1259,
-      "stars_gained_7d": 7236,
-      "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+1259); Active commit activity in the last 24h.",
-      "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-17T02:30:05Z",
-      "collected_at": "2026-12-17T02:32:00.034220+00:00"
-    },
-    {
-      "repository": "affaan-m/ECC",
-      "name": "ECC",
-      "owner": "affaan-m",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 323978,
-      "forks": 47385,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "developer-tools",
-        "llm"
-      ],
-      "license": "MIT",
-      "stars_gained_24h": 467,
-      "stars_gained_7d": 3780,
-      "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+467); Active commit activity in the last 24h.",
-      "created_at": "2026-01-18T00:51:51Z",
-      "updated_at": "2026-12-16T02:51:03Z",
-      "collected_at": "2026-12-17T02:32:00.034220+00:00"
-    },
-    {
-      "repository": "n8n-io/n8n",
-      "name": "n8n",
-      "owner": "n8n-io",
-      "url": "https://github.com/n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 214381,
-      "forks": 61880,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "apis",
-        "automation",
-        "cli",
-        "data-flow",
-        "development"
-      ],
-      "license": "NOASSERTION",
-      "stars_gained_24h": 115,
-      "stars_gained_7d": 795,
-      "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+115); Active commit activity in the last 24h.",
-      "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-17T02:20:47Z",
-      "collected_at": "2026-12-17T02:32:00.034220+00:00"
-    },
-    {
-      "repository": "datawhalechina/hello-agents",
-      "name": "hello-agents",
-      "owner": "datawhalechina",
-      "url": "https://github.com/datawhalechina/hello-agents",
-      "description": "\ud83d\udcda \u300a\u4ece\u96f6\u5f00\u59cb\u6784\u5efa\u667a\u80fd\u4f53\u300b\u2014\u2014\u4ece\u96f6\u5f00\u59cb\u7684\u667a\u80fd\u4f53\u539f\u7406\u4e0e\u5b9e\u8df5\u6559\u7a0b",
-      "stars": 90077,
-      "forks": 11254,
-      "language": "Python",
-      "topics": [
-        "agent",
-        "llm",
-        "rag",
-        "tutorial"
-      ],
-      "license": "NOASSERTION",
-      "stars_gained_24h": 72,
-      "stars_gained_7d": 521,
-      "developer_trend_score": 96.6,
-      "score_explanation": "Rapid 24h adoption (+72 stars); Active commit activity in the last 24h.",
-      "created_at": "2025-09-07T09:50:24Z",
-      "updated_at": "2026-12-16T08:31:49Z",
-      "collected_at": "2026-12-17T02:32:00.034220+00:00"
+      "updated_at": "2026-12-17T08:52:07Z",
+      "collected_at": "2026-12-17T08:59:26.745772+00:00"
     },
     {
       "repository": "Graphify-Labs/graphify",
@@ -4071,8 +3983,8 @@
       "owner": "Graphify-Labs",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 161808,
-      "forks": 15626,
+      "stars": 161901,
+      "forks": 15637,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -4083,13 +3995,39 @@
         "code-search"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 408,
-      "stars_gained_7d": 2729,
+      "stars_gained_24h": 315,
+      "stars_gained_7d": 2604,
       "developer_trend_score": 96.0,
-      "score_explanation": "Breakout 24h star growth (+408); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+315); Active commit activity in the last 24h.",
       "created_at": "2026-04-03T15:49:07Z",
       "updated_at": "2026-12-16T20:09:00Z",
-      "collected_at": "2026-12-17T02:32:00.034220+00:00"
+      "collected_at": "2026-12-17T08:59:26.745772+00:00"
+    },
+    {
+      "repository": "thedotmack/claude-mem",
+      "name": "claude-mem",
+      "owner": "thedotmack",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "stars": 123181,
+      "forks": 10813,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb"
+      ],
+      "license": "Apache-2.0",
+      "stars_gained_24h": 99,
+      "stars_gained_7d": 738,
+      "developer_trend_score": 95.9,
+      "score_explanation": "Rapid 24h adoption (+99 stars); Active commit activity in the last 24h.",
+      "created_at": "2025-08-31T20:50:03Z",
+      "updated_at": "2026-12-17T08:56:51Z",
+      "collected_at": "2026-12-17T08:59:26.745772+00:00"
     }
   ],
   "source_health_summary": {
@@ -4109,8 +4047,8 @@
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-17T02:30:30.831712+00:00",
-      "last_success_at": "2026-12-17T02:30:30.831712+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.295329+00:00",
+      "last_success_at": "2026-12-17T08:56:05.295329+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1472,
@@ -4121,8 +4059,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-17T02:30:30.832666+00:00",
-      "last_success_at": "2026-12-17T02:30:30.832666+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.295965+00:00",
+      "last_success_at": "2026-12-17T08:56:05.295965+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 30,
@@ -4133,8 +4071,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-17T02:30:30.833222+00:00",
-      "last_success_at": "2026-12-17T02:30:30.833222+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.296323+00:00",
+      "last_success_at": "2026-12-17T08:56:05.296323+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -4145,8 +4083,8 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-17T02:30:30.833940+00:00",
-      "last_success_at": "2026-12-17T02:30:30.833940+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.296656+00:00",
+      "last_success_at": "2026-12-17T08:56:05.296656+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 1,
@@ -4157,8 +4095,8 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-17T02:30:30.834423+00:00",
-      "last_success_at": "2026-12-17T02:30:30.834423+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.297063+00:00",
+      "last_success_at": "2026-12-17T08:56:05.297063+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 20,
@@ -4169,8 +4107,8 @@
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-17T02:30:30.835439+00:00",
-      "last_success_at": "2026-12-17T02:30:30.835439+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.297609+00:00",
+      "last_success_at": "2026-12-17T08:56:05.297609+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 941,
@@ -4181,10 +4119,10 @@
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-17T02:30:30.839903+00:00",
-      "last_success_at": "2026-12-17T02:30:30.839903+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.300718+00:00",
+      "last_success_at": "2026-12-17T08:56:05.300718+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 5,
       "error_type": null,
@@ -4193,8 +4131,8 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-17T02:30:30.840922+00:00",
-      "last_success_at": "2026-12-17T02:30:30.840922+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.308565+00:00",
+      "last_success_at": "2026-12-17T08:56:05.308565+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -4205,8 +4143,8 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-17T02:30:30.847961+00:00",
-      "last_success_at": "2026-12-17T02:30:30.847961+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.309179+00:00",
+      "last_success_at": "2026-12-17T08:56:05.309179+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
@@ -4217,10 +4155,10 @@
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-17T02:30:30.850748+00:00",
-      "last_success_at": "2026-12-17T02:30:30.850748+00:00",
+      "last_attempt_at": "2026-12-17T08:56:05.309699+00:00",
+      "last_success_at": "2026-12-17T08:56:05.309699+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 10,
       "error_type": null,
