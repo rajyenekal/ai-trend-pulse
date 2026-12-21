@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "data_status": "fresh",
-  "generated_at": "2026-12-20T22:54:20.366928+00:00",
-  "last_successful_update": "2026-12-20T22:54:20.366928+00:00",
-  "last_attempt_at": "2026-12-20T22:54:20.366928+00:00",
+  "generated_at": "2026-12-21T02:16:44.958240+00:00",
+  "last_successful_update": "2026-12-21T02:16:44.958240+00:00",
+  "last_attempt_at": "2026-12-21T02:16:44.958240+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
-    "total_developments_today": 74,
-    "last_updated": "2026-12-20T22:54:20.366928+00:00",
+    "total_developments_today": 73,
+    "last_updated": "2026-12-21T02:16:44.958240+00:00",
     "briefing_text": "Today's AI developments span AI Agents, Frontier Models, and Developer Tools. Research and engineering teams are focusing on verifiable model evaluations, practical agentic workflows, and production reliability.",
     "top_developments": [
       {
@@ -277,19 +277,19 @@
       ]
     }
   ],
-  "takeaway": "Leading AI laboratories are prioritizing governance and risk mitigation around agentic workflows, automated AI research, and cybersecurity vulnerabilities. Concurrently, frontier providers are rolling out multimodal advancements, hardware-level standardizations, and domain-tailored applications for scientific and enterprise workflows.",
+  "takeaway": "Leading AI laboratories are intensifying safeguards and oversight frameworks around automated AI research while coordinating on shared security risks such as cryptographic weaknesses and state-backed influence campaigns. At the same time, frontier capabilities continue to expand into real-time full-duplex video interactions and physical hardware standardization.",
   "trends": [
     {
-      "title": "Frontier Labs Address Risks of Autonomous AI-Driven Research and Model Oversight",
+      "title": "Frontier Labs Establish Safeguards and Oversight for Autonomous AI Research",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "trend_type": "emerging_theme",
-      "article_type": "research_paper",
-      "signal_badge": "Research Paper",
-      "theme_relationship": "OpenAI and Anthropic are simultaneously publishing frameworks and guardrails to govern automated AI R&D, maintain human oversight, and preempt runaway recursive development.",
+      "article_type": "policy_regulation",
+      "signal_badge": "Security & Policy",
+      "theme_relationship": "Both OpenAI and Anthropic are concurrently developing mechanisms to restrict and monitor the use of advanced models for recursive or automated model development.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "OpenAI is measuring human oversight in agentic research to avoid delegating key AI shaping decisions entirely to AI systems.",
+          "text": "OpenAI highlighted the risk of relinquishing foundational AI development decisions to autonomous agents without human oversight.",
           "evidence": [
             {
               "article_id": "art_openai_news_68066f198ad4",
@@ -309,7 +309,7 @@
         },
         {
           "claim_id": "claim_2",
-          "text": "Anthropic is expanding safeguards to block the use of its next Opus model for research on large language model pretraining.",
+          "text": "Anthropic will explicitly restrict its next Opus model from performing pretraining research.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_ca97b56ca639",
@@ -329,7 +329,7 @@
         },
         {
           "claim_id": "claim_3",
-          "text": "Anthropic updated its Risk Report to reflect findings on catastrophic risk related to misalignment and automated AI R&D.",
+          "text": "Anthropic updated its Risk Report to reflect findings regarding misalignment and automated AI research and development.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_7bec9b9f2967",
@@ -386,19 +386,19 @@
           "text_verified": false
         }
       ],
-      "what_happened": "OpenAI published research on quantifying human oversight in agent-mediated research, while Anthropic introduced restrictions blocking Claude from conducting research on LLM pretraining.",
-      "what_changed": "OpenAI published research on quantifying human oversight in agent-mediated research, while Anthropic introduced restrictions blocking Claude from conducting research on LLM pretraining.",
-      "why_it_matters": "Unrestricted automated AI development risks outpacing human understanding and accelerating catastrophic risks associated with advanced alignment failures.",
+      "what_happened": "Anthropic announced restrictions blocking the use of its upcoming Opus model for pretraining research, while OpenAI published research emphasizing the necessity of human oversight in agent-mediated AI R&D.",
+      "what_changed": "Anthropic announced restrictions blocking the use of its upcoming Opus model for pretraining research, while OpenAI published research emphasizing the necessity of human oversight in agent-mediated AI R&D.",
+      "why_it_matters": "Unrestricted automated AI development creates catastrophic and misalignment risks that require proactive governance boundaries before models become self-directing.",
       "who_affected": "AI Practitioners",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across AI Agents.",
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "source": "OpenAI News & Anthropic Official News",
+      "potential_impact": "Impacts roadmap decisions across AI Safety.",
+      "category": "AI Safety",
+      "category_confidence": 0.95,
+      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
+      "source": "OpenAI and Anthropic Official Announcements",
       "tier": "Official Lab",
       "status": "emerging_theme",
       "evidence_article_ids": [
@@ -411,37 +411,37 @@
         "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "https://www.anthropic.com/news/risk-report-updates"
       ],
-      "topic": "AI Agents",
+      "topic": "AI Safety",
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
         "Ai Practitioners"
       ],
       "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai."
       },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 3,
       "evidence_status": "emerging_theme",
       "evidence_label": "Emerging Theme (3 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI published research on quantifying human oversight in agent-mediated research, while Anthropic introduced restrictions blocking Claude from conducting research on LLM pretraining.",
-        "Unrestricted automated AI development risks outpacing human understanding and accelerating catastrophic risks associated with advanced alignment failures."
+        "Anthropic announced restrictions blocking the use of its upcoming Opus model for pretraining research, while OpenAI published research emphasizing the necessity of human oversight in agent-mediated AI R&D.",
+        "Unrestricted automated AI development creates catastrophic and misalignment risks that require proactive governance boundaries before models become self-directing."
       ],
-      "detailed_analysis": "OpenAI published research on quantifying human oversight in agent-mediated research, while Anthropic introduced restrictions blocking Claude from conducting research on LLM pretraining.",
+      "detailed_analysis": "Anthropic announced restrictions blocking the use of its upcoming Opus model for pretraining research, while OpenAI published research emphasizing the necessity of human oversight in agent-mediated AI R&D.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Frontier Labs Address Risks of Autonomous AI-Driven Research and Model Oversight",
+      "image_alt": "Visual representation for Frontier Labs Establish Safeguards and Oversight for Autonomous AI Research",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
+      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Anthropic and OpenAI Discover Cryptographic Mathematics Weaknesses During Pre-Release Testing",
+      "title": "Frontier Models Uncover Pre-Existing Cryptographic Vulnerabilities",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "trend_type": "single_development",
       "article_type": "security_vulnerability",
@@ -450,7 +450,7 @@
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Anthropic and OpenAI separately discovered underlying mathematical weaknesses in internet cryptography that do not impact NIST post-quantum standards.",
+          "text": "Researchers at Anthropic and OpenAI separately uncovered underlying mathematical flaws in internet cryptography during model testing.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_f33736d5d378",
@@ -461,7 +461,27 @@
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
+              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "The identified mathematical weaknesses do not compromise NIST post-quantum standards or represent immediate public threats.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_f33736d5d378",
+              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
               "text_verified": false
             }
           ],
@@ -479,23 +499,23 @@
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
+          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
           "text_verified": false
         }
       ],
-      "what_happened": "Researchers at Anthropic and OpenAI independently identified mathematical weaknesses in internet-protecting cryptography while evaluating unreleased frontier models.",
-      "what_changed": "Researchers at Anthropic and OpenAI independently identified mathematical weaknesses in internet-protecting cryptography while evaluating unreleased frontier models.",
-      "why_it_matters": "Although NIST's post-quantum standards remain unaffected and no immediate public threat was identified, proactive reporting allows security maintainers to address core mathematical flaws before malicious exploitation occurs.",
-      "who_affected": "Developers",
+      "what_happened": "Anthropic and OpenAI researchers independently used unreleased models to uncover pre-existing mathematical weaknesses in foundational internet cryptography.",
+      "what_changed": "Anthropic and OpenAI researchers independently used unreleased models to uncover pre-existing mathematical weaknesses in foundational internet cryptography.",
+      "why_it_matters": "The findings underscore how advanced reasoning models can surface critical infrastructure vulnerabilities that precede current security baselines without breaking post-quantum standards.",
+      "who_affected": "Enterprises",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "Anthropic Official News",
+      "potential_impact": "Impacts roadmap decisions across AI Safety.",
+      "category": "AI Safety",
+      "category_confidence": 0.95,
+      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
+      "source": "Anthropic and OpenAI Joint Statement",
       "tier": "Official Lab",
       "status": "official_announcement",
       "evidence_article_ids": [
@@ -504,37 +524,37 @@
       "evidence_urls": [
         "https://www.anthropic.com/news/joint-statement-cryptography"
       ],
-      "topic": "Frontier Models",
+      "topic": "AI Safety",
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Developers"
+        "Enterprises"
       ],
       "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai."
       },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
       "evidence_status": "official_announcement",
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Researchers at Anthropic and OpenAI independently identified mathematical weaknesses in internet-protecting cryptography while evaluating unreleased frontier models.",
-        "Although NIST's post-quantum standards remain unaffected and no immediate public threat was identified, proactive reporting allows security maintainers to address core mathematical flaws before malicious exploitation occurs."
+        "Anthropic and OpenAI researchers independently used unreleased models to uncover pre-existing mathematical weaknesses in foundational internet cryptography.",
+        "The findings underscore how advanced reasoning models can surface critical infrastructure vulnerabilities that precede current security baselines without breaking post-quantum standards."
       ],
-      "detailed_analysis": "Researchers at Anthropic and OpenAI independently identified mathematical weaknesses in internet-protecting cryptography while evaluating unreleased frontier models.",
+      "detailed_analysis": "Anthropic and OpenAI researchers independently used unreleased models to uncover pre-existing mathematical weaknesses in foundational internet cryptography.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic and OpenAI Discover Cryptographic Mathematics Weaknesses During Pre-Release Testing",
+      "image_alt": "Visual representation for Frontier Models Uncover Pre-Existing Cryptographic Vulnerabilities",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "OpenAI Launches GPT-Live-1.2 with Full-Duplex Video and Voice Interaction",
+      "title": "OpenAI Releases GPT-Live-1.2 with Full-Duplex Video Capabilities",
       "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "trend_type": "single_development",
       "article_type": "frontier_launch",
@@ -543,7 +563,7 @@
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "GPT-Live-1.2 enables simultaneous listening, speaking, and visual processing in natural conversational real-time.",
+          "text": "GPT-Live-1.2 provides integrated support for simultaneous vision, audio processing, and speech generation in natural conversations.",
           "evidence": [
             {
               "article_id": "art_openai_news_43aa5d408fd1",
@@ -576,9 +596,9 @@
           "text_verified": false
         }
       ],
-      "what_happened": "OpenAI introduced GPT-Live-1.2, a voice model that natively supports full-duplex live video streaming for simultaneous listening, viewing, and speaking.",
-      "what_changed": "OpenAI introduced GPT-Live-1.2, a voice model that natively supports full-duplex live video streaming for simultaneous listening, viewing, and speaking.",
-      "why_it_matters": "Real-time multimodal duplex processing enables responsive natural back-and-forth interactions such as proactive feedback, step-by-step guidance, and real-time visual translation.",
+      "what_happened": "OpenAI launched GPT-Live-1.2, introducing native full-duplex video alongside speech processing to enable simultaneous listening, viewing, and speaking.",
+      "what_changed": "OpenAI launched GPT-Live-1.2, introducing native full-duplex video alongside speech processing to enable simultaneous listening, viewing, and speaking.",
+      "why_it_matters": "Real-time multimodal streaming provides step-by-step contextual guidance and proactive assistance directly through live visual and auditory feeds.",
       "who_affected": "Consumers",
       "affected_stakeholders": [
         "Developers",
@@ -588,7 +608,7 @@
       "category": "Frontier Models",
       "category_confidence": 0.9,
       "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
-      "source": "OpenAI News",
+      "source": "OpenAI Official Announcement",
       "tier": "Official Lab",
       "status": "official_announcement",
       "evidence_article_ids": [
@@ -615,19 +635,19 @@
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI introduced GPT-Live-1.2, a voice model that natively supports full-duplex live video streaming for simultaneous listening, viewing, and speaking.",
-        "Real-time multimodal duplex processing enables responsive natural back-and-forth interactions such as proactive feedback, step-by-step guidance, and real-time visual translation."
+        "OpenAI launched GPT-Live-1.2, introducing native full-duplex video alongside speech processing to enable simultaneous listening, viewing, and speaking.",
+        "Real-time multimodal streaming provides step-by-step contextual guidance and proactive assistance directly through live visual and auditory feeds."
       ],
-      "detailed_analysis": "OpenAI introduced GPT-Live-1.2, a voice model that natively supports full-duplex live video streaming for simultaneous listening, viewing, and speaking.",
+      "detailed_analysis": "OpenAI launched GPT-Live-1.2, introducing native full-duplex video alongside speech processing to enable simultaneous listening, viewing, and speaking.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI Launches GPT-Live-1.2 with Full-Duplex Video and Voice Interaction",
+      "image_alt": "Visual representation for OpenAI Releases GPT-Live-1.2 with Full-Duplex Video Capabilities",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Anthropic, HHMI Janelia, and Arm Collaborate on Model Hardware Standard for Edge Devices and Robotics",
+      "title": "Anthropic and Arm Partner to Expand Model Hardware Standard for Edge and Robotics",
       "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "trend_type": "single_development",
       "article_type": "sdk_api_update",
@@ -636,7 +656,7 @@
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Arm, Anthropic, and HHMI Janelia are expanding the Model Hardware Standard to allow AI agents to safely operate physical devices.",
+          "text": "The Model Hardware Standard was created to provide a universal specification for AI agents to safely operate physical hardware.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_78b9d4f274b2",
@@ -647,7 +667,7 @@
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard\u2019s networking features and is w",
+              "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices.",
               "text_verified": false
             }
           ],
@@ -665,13 +685,13 @@
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard\u2019s networking features and is w",
+          "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices.",
           "text_verified": false
         }
       ],
-      "what_happened": "Anthropic and HHMI Janelia partnered with Arm to extend the Model Hardware Standard specification across physical sensors and robotics hardware.",
-      "what_changed": "Anthropic and HHMI Janelia partnered with Arm to extend the Model Hardware Standard specification across physical sensors and robotics hardware.",
-      "why_it_matters": "Standardizing hardware and networking specifications ensures that autonomous AI agents can safely control and navigate diverse physical edge infrastructure.",
+      "what_happened": "Anthropic, HHMI Janelia Research Campus, and Arm partnered to advance the Model Hardware Standard specification across robotic systems and connected sensors.",
+      "what_changed": "Anthropic, HHMI Janelia Research Campus, and Arm partnered to advance the Model Hardware Standard specification across robotic systems and connected sensors.",
+      "why_it_matters": "Standardizing hardware integration allows autonomous AI agents to interact reliably and securely with physical machines across heterogeneous platforms.",
       "who_affected": "Developers",
       "affected_stakeholders": [
         "Infrastructure Architects",
@@ -682,7 +702,7 @@
       "category": "AI Infrastructure",
       "category_confidence": 0.92,
       "category_rationale": "Matched hardware architecture, silicon accelerators, data center systems, or compute energy grid",
-      "source": "Anthropic Official News",
+      "source": "Anthropic Official Announcement",
       "tier": "Official Lab",
       "status": "official_announcement",
       "evidence_article_ids": [
@@ -698,39 +718,39 @@
         "Developers"
       ],
       "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Anthropic."
       },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
       "evidence_status": "official_announcement",
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Anthropic and HHMI Janelia partnered with Arm to extend the Model Hardware Standard specification across physical sensors and robotics hardware.",
-        "Standardizing hardware and networking specifications ensures that autonomous AI agents can safely control and navigate diverse physical edge infrastructure."
+        "Anthropic, HHMI Janelia Research Campus, and Arm partnered to advance the Model Hardware Standard specification across robotic systems and connected sensors.",
+        "Standardizing hardware integration allows autonomous AI agents to interact reliably and securely with physical machines across heterogeneous platforms."
       ],
-      "detailed_analysis": "Anthropic and HHMI Janelia partnered with Arm to extend the Model Hardware Standard specification across physical sensors and robotics hardware.",
+      "detailed_analysis": "Anthropic, HHMI Janelia Research Campus, and Arm partnered to advance the Model Hardware Standard specification across robotic systems and connected sensors.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic, HHMI Janelia, and Arm Collaborate on Model Hardware Standard for Edge Devices and Robotics",
+      "image_alt": "Visual representation for Anthropic and Arm Partner to Expand Model Hardware Standard for Edge and Robotics",
       "image_type": "official_asset",
       "image_credit": "Anthropic announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Frontier AI Platforms Jointly Disrupt Foreign Deceptive Recruitment and Influence Operations",
+      "title": "Major AI Providers Coordinate to Disrupt Covert State Recruitment Operations",
       "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "trend_type": "emerging_theme",
-      "article_type": "policy_regulation",
+      "trend_type": "single_development",
+      "article_type": "security_vulnerability",
       "signal_badge": "Security & Policy",
-      "theme_relationship": "Leading AI labs are publishing joint findings and post-election reports detailing threat disruptions and safeguards against covert foreign manipulation.",
+      "theme_relationship": null,
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Anthropic, OpenAI, and Meta disrupted covert recruitment campaigns on their services that sought foreign nationals for Russia's military efforts.",
+          "text": "Anthropic, OpenAI, and Meta detected and halted activity aimed at recruiting foreign nationals for Russia's military campaign.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_87f7d0449652",
@@ -742,26 +762,6 @@
               "is_official": true,
               "source_type": "official",
               "supporting_excerpt": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "OpenAI reported defense measures and platform observations from global elections in 2026 as user volume reached roughly a billion weekly active users.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_aa3a8dd567c6",
-              "canonical_url": "https://openai.com/index/global-post-election-report",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026. ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago.",
               "text_verified": false
             }
           ],
@@ -781,23 +781,11 @@
           "source_type": "official",
           "supporting_excerpt": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
           "text_verified": false
-        },
-        {
-          "article_id": "art_openai_news_aa3a8dd567c6",
-          "canonical_url": "https://openai.com/index/global-post-election-report",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026. ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago.",
-          "text_verified": false
         }
       ],
-      "what_happened": "Anthropic, OpenAI, and Meta coordinated to identify and neutralize covert campaigns deceptively recruiting foreign personnel in support of Russia's war in Ukraine.",
-      "what_changed": "Anthropic, OpenAI, and Meta coordinated to identify and neutralize covert campaigns deceptively recruiting foreign personnel in support of Russia's war in Ukraine.",
-      "why_it_matters": "Cross-industry intelligence sharing is becoming necessary to protect global election integrity and deter coordinated nation-state misuse across commercial AI platforms.",
+      "what_happened": "Anthropic, OpenAI, and Meta shared operational intelligence after independently identifying and disrupting campaigns deceptively recruiting foreign personnel for the Russian military.",
+      "what_changed": "Anthropic, OpenAI, and Meta shared operational intelligence after independently identifying and disrupting campaigns deceptively recruiting foreign personnel for the Russian military.",
+      "why_it_matters": "Cross-industry threat intelligence sharing prevents malicious actors from exploiting competitive barriers between platforms to execute geopolitical information operations.",
       "who_affected": "Enterprises",
       "affected_stakeholders": [
         "Developers",
@@ -807,232 +795,43 @@
       "category": "Frontier Models",
       "category_confidence": 0.7,
       "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "Anthropic Official News & OpenAI News",
+      "source": "Anthropic Official Announcement",
       "tier": "Official Lab",
-      "status": "emerging_theme",
+      "status": "official_announcement",
       "evidence_article_ids": [
-        "art_anthropic_news_87f7d0449652",
-        "art_openai_news_aa3a8dd567c6"
+        "art_anthropic_news_87f7d0449652"
       ],
       "evidence_urls": [
-        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-        "https://openai.com/index/global-post-election-report"
+        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
       ],
       "topic": "Frontier Models",
-      "company": "openai",
+      "company": "anthropic",
       "reading_time": "1 min read",
       "audience_pills": [
         "Enterprises"
       ],
       "audience_impact": {
         "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
       },
       "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
       "claim_corroboration": 1,
-      "trend_signal_diversity": 2,
-      "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Anthropic, OpenAI, and Meta coordinated to identify and neutralize covert campaigns deceptively recruiting foreign personnel in support of Russia's war in Ukraine.",
-        "Cross-industry intelligence sharing is becoming necessary to protect global election integrity and deter coordinated nation-state misuse across commercial AI platforms."
+        "Anthropic, OpenAI, and Meta shared operational intelligence after independently identifying and disrupting campaigns deceptively recruiting foreign personnel for the Russian military.",
+        "Cross-industry threat intelligence sharing prevents malicious actors from exploiting competitive barriers between platforms to execute geopolitical information operations."
       ],
-      "detailed_analysis": "Anthropic, OpenAI, and Meta coordinated to identify and neutralize covert campaigns deceptively recruiting foreign personnel in support of Russia's war in Ukraine.",
+      "detailed_analysis": "Anthropic, OpenAI, and Meta shared operational intelligence after independently identifying and disrupting campaigns deceptively recruiting foreign personnel for the Russian military.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Frontier AI Platforms Jointly Disrupt Foreign Deceptive Recruitment and Influence Operations",
+      "image_alt": "Visual representation for Major AI Providers Coordinate to Disrupt Covert State Recruitment Operations",
       "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
+      "image_credit": "Anthropic announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Automating Hardware Kernel Optimization and Inference via Specialized AI Workflows",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "trend_type": "single_development",
-      "article_type": "case_study_pr",
-      "signal_badge": "Case Study",
-      "theme_relationship": null,
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "OpenAI models were utilized to automatically generate and optimize inference software for Etched hardware architectures.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_25eb8411add3",
-              "canonical_url": "https://openai.com/index/faster-inference-with-etched",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent fro",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_openai_news_25eb8411add3",
-          "canonical_url": "https://openai.com/index/faster-inference-with-etched",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent fro",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "OpenAI partnered with chip startup Etched to automatically develop and optimize model reasoning kernels for custom silicon hardware.",
-      "what_changed": "OpenAI partnered with chip startup Etched to automatically develop and optimize model reasoning kernels for custom silicon hardware.",
-      "why_it_matters": "Automating kernel development reduces the heavy manual engineering traditionally needed to bring up and optimize software on non-standard AI silicon architectures.",
-      "who_affected": "Developers",
-      "affected_stakeholders": [
-        "Infrastructure Architects",
-        "DevOps Engineers",
-        "Hardware Procurement"
-      ],
-      "potential_impact": "Impacts roadmap decisions across AI Infrastructure.",
-      "category": "AI Infrastructure",
-      "category_confidence": 0.92,
-      "category_rationale": "Matched hardware architecture, silicon accelerators, data center systems, or compute energy grid",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "status": "official_announcement",
-      "evidence_article_ids": [
-        "art_openai_news_25eb8411add3"
-      ],
-      "evidence_urls": [
-        "https://openai.com/index/faster-inference-with-etched"
-      ],
-      "topic": "AI Infrastructure",
-      "company": "openai",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Developers"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "OpenAI partnered with chip startup Etched to automatically develop and optimize inference kernels for custom silicon hardware.",
-        "Automating kernel development reduces the heavy manual engineering traditionally needed to bring up and optimize software on non-standard AI silicon architectures."
-      ],
-      "detailed_analysis": "OpenAI partnered with chip startup Etched to automatically develop and optimize inference kernels for custom silicon hardware.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Automating Hardware Kernel Optimization and Inference via Specialized AI Workflows",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Google DeepMind Integrates Gemini 4 into the Antigravity Agent Platform for Scientific Research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "theme_relationship": null,
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Gemini 4 models are deployed in Google Antigravity to empower researchers through agentic scientific workflows.",
-          "evidence": [
-            {
-              "article_id": "art_deepmind_blog_ac918701bf22",
-              "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-              "publisher_id": "google_deepmind",
-              "publisher_group_id": "google",
-              "source_name": "Google DeepMind",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_deepmind_blog_ac918701bf22",
-          "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-          "publisher_id": "google_deepmind",
-          "publisher_group_id": "google",
-          "source_name": "Google DeepMind",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "Google DeepMind announced the deployment of Gemini 4 within Google Antigravity, an AI agent platform designed to automate scientific workflows.",
-      "what_changed": "Google DeepMind announced the deployment of Gemini 4 within Google Antigravity, an AI agent platform designed to automate scientific workflows.",
-      "why_it_matters": "Deploying agentic AI models directly into computational research workflows accelerates discovery and hypothesis testing across complex scientific challenges.",
-      "who_affected": "AI Practitioners",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across AI Agents.",
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "source": "Google DeepMind",
-      "tier": "Independent Journalism",
-      "status": "official_announcement",
-      "evidence_article_ids": [
-        "art_deepmind_blog_ac918701bf22"
-      ],
-      "evidence_urls": [
-        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
-      ],
-      "topic": "AI Agents",
-      "company": "google",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Ai Practitioners"
-      ],
-      "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Google."
-      },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Google.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "Google DeepMind announced the deployment of Gemini 4 within Google Antigravity, an AI agent platform designed to automate scientific workflows.",
-        "Deploying agentic AI models directly into computational research workflows accelerates discovery and hypothesis testing across complex scientific challenges."
-      ],
-      "detailed_analysis": "Google DeepMind announced the deployment of Gemini 4 within Google Antigravity, an AI agent platform designed to automate scientific workflows.",
-      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Google DeepMind Integrates Gemini 4 into the Antigravity Agent Platform for Scientific Research",
-      "image_type": "official_asset",
-      "image_credit": "Google announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
     }
   ],
   "top_stories": [
@@ -1108,7 +907,7 @@
       "is_official": true,
       "published": "Dec 18, 11:30 UTC",
       "published_at": "2026-12-18T11:30:00+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
@@ -1226,7 +1025,7 @@
       "is_official": true,
       "published": "Dec 18, 08:00 UTC",
       "published_at": "2026-12-18T08:00:00+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
@@ -1268,122 +1067,6 @@
       ],
       "first_published_at": "2026-12-18T08:00:00+00:00",
       "latest_updated_at": "2026-12-18T08:00:00+00:00",
-      "eligible_for_top_developments": true,
-      "eligible_for_briefing": true,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_5",
-      "article_id": "cluster_5",
-      "article_url": "articles/cluster_5.json",
-      "publisher_id": "openai",
-      "publisher_group_id": "openai",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "impact_level": "Breakthrough",
-      "title": "Market beyond your means",
-      "one_liner": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Market beyond your means ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team. As marketers, we\u2019ve learned to edit our ambition to fit our resources, often before we\u2019ve even written the brief.",
-      "ai_what_happened": "Today we\u2019re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have.",
-      "ai_key_details": [
-        "The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one.",
-        "When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Market beyond your means from OpenAI News.",
-      "ai_technical_breakdown": "You show ChatGPT where your context lives - guides, templates, design systems, research, and more.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Market beyond your means capabilities from OpenAI News directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
-      },
-      "ai_whats_new": "Connect your marketing tools to ChatGPT Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch.",
-      "ai_key_takeaways": [
-        "Every time you use the Marketing plugin, it pulls in the right context to ensure that all the work you produce is consistent and on brand.",
-        "How the Marketing plugin helps teams do more Find out what your customers really think See how ChatGPT uses interview notes from Slack, past projects, and a survey to suggest what to explore and how to reach your audience.",
-        "What\u2019s stopping [audience] from trying [product]?"
-      ],
-      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
-      "original_source_url": "https://openai.com/index/market-beyond-your-means",
-      "word_count": 555,
-      "extraction_status": "cached",
-      "content_hash": "970c669d5e4724db",
-      "extracted_content": {
-        "headline": "Market beyond your means",
-        "word_count": 555,
-        "reading_time": "2 min read",
-        "extraction_status": "cached",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-        "Official development released and documented by OpenAI News."
-      ],
-      "what_changed": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "topic": "Frontier Models",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Dec 18, 00:00 UTC",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-      "image_alt": "Visual representation for Market beyond your means",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "openai",
-      "reading_time": "2 min read",
-      "key_points": [
-        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-      ],
-      "detailed_analysis": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
-      },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
-      "importance_score": 90,
-      "relevance_score": 95,
-      "freshness_score": 50,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 86.8,
-      "overall_score": 86.8,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "first_published_at": "2026-12-18T00:00:00+00:00",
-      "latest_updated_at": "2026-12-18T00:00:00+00:00",
       "eligible_for_top_developments": true,
       "eligible_for_briefing": true,
       "related_sources": [],
@@ -1457,7 +1140,7 @@
       "is_official": true,
       "published": "Dec 18, 19:10 UTC",
       "published_at": "2026-12-18T19:10:24+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -1530,9 +1213,9 @@
       "covered_by_sources_count": 3
     },
     {
-      "id": "cluster_74",
-      "article_id": "cluster_74",
-      "article_url": "articles/cluster_74.json",
+      "id": "cluster_73",
+      "article_id": "cluster_73",
+      "article_url": "articles/cluster_73.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "security_vulnerability",
@@ -1597,7 +1280,7 @@
       "is_official": false,
       "published": "Dec 20, 10:00 UTC",
       "published_at": "2026-12-20T10:00:20+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
       "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
@@ -1713,7 +1396,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1829,7 +1512,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
       "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
@@ -1945,7 +1628,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -2003,6 +1686,122 @@
         }
       ],
       "covered_by_sources_count": 2
+    },
+    {
+      "id": "cluster_5",
+      "article_id": "cluster_5",
+      "article_url": "articles/cluster_5.json",
+      "publisher_id": "openai",
+      "publisher_group_id": "openai",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "impact_level": "Breakthrough",
+      "title": "Market beyond your means",
+      "one_liner": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "Market beyond your means ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team. As marketers, we\u2019ve learned to edit our ambition to fit our resources, often before we\u2019ve even written the brief.",
+      "ai_what_happened": "Today we\u2019re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have.",
+      "ai_key_details": [
+        "The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one.",
+        "When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process."
+      ],
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Market beyond your means from OpenAI News.",
+      "ai_technical_breakdown": "You show ChatGPT where your context lives - guides, templates, design systems, research, and more.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate Market beyond your means capabilities from OpenAI News directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
+      },
+      "ai_whats_new": "Connect your marketing tools to ChatGPT Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch.",
+      "ai_key_takeaways": [
+        "Every time you use the Marketing plugin, it pulls in the right context to ensure that all the work you produce is consistent and on brand.",
+        "How the Marketing plugin helps teams do more Find out what your customers really think See how ChatGPT uses interview notes from Slack, past projects, and a survey to suggest what to explore and how to reach your audience.",
+        "What\u2019s stopping [audience] from trying [product]?"
+      ],
+      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
+      "original_source_url": "https://openai.com/index/market-beyond-your-means",
+      "word_count": 555,
+      "extraction_status": "cached",
+      "content_hash": "970c669d5e4724db",
+      "extracted_content": {
+        "headline": "Market beyond your means",
+        "word_count": 555,
+        "reading_time": "2 min read",
+        "extraction_status": "cached",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "Official development released and documented by OpenAI News."
+      ],
+      "what_changed": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
+      "source": "OpenAI News",
+      "tier": "Official Lab",
+      "trust_tier": 1,
+      "is_official": true,
+      "published": "Dec 18, 00:00 UTC",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "image_alt": "Visual representation for Market beyond your means",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "openai",
+      "reading_time": "2 min read",
+      "key_points": [
+        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+      ],
+      "detailed_analysis": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "audience_impact": {
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
+      },
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "importance_score": 90,
+      "relevance_score": 95,
+      "freshness_score": 25,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 100,
+      "confidence_score": 100,
+      "pulse_score": 86.8,
+      "overall_score": 86.8,
+      "confidence_label": "high",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
+      "first_published_at": "2026-12-18T00:00:00+00:00",
+      "latest_updated_at": "2026-12-18T00:00:00+00:00",
+      "eligible_for_top_developments": true,
+      "eligible_for_briefing": true,
+      "related_sources": [],
+      "covered_by_sources_count": 1
     },
     {
       "id": "cluster_29",
@@ -2075,7 +1874,7 @@
       "is_official": true,
       "published": "Dec 16, 20:03 UTC",
       "published_at": "2026-12-16T20:03:38+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
@@ -2214,7 +2013,7 @@
       "is_official": true,
       "published": "Dec 17, 21:02 UTC",
       "published_at": "2026-12-17T21:02:54+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2329,7 +2128,7 @@
       "is_official": true,
       "published": "Dec 17, 18:31 UTC",
       "published_at": "2026-12-17T18:31:34+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2444,7 +2243,7 @@
       "is_official": false,
       "published": "Dec 18, 22:37 UTC",
       "published_at": "2026-12-18T22:37:33+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -2484,121 +2283,6 @@
       ],
       "first_published_at": "2026-12-18T22:37:33+00:00",
       "latest_updated_at": "2026-12-18T22:37:33+00:00",
-      "eligible_for_top_developments": false,
-      "eligible_for_briefing": false,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_55",
-      "article_id": "cluster_55",
-      "article_url": "articles/cluster_55.json",
-      "publisher_id": "the_verge",
-      "publisher_group_id": "vox_media",
-      "article_type": "policy_regulation",
-      "signal_badge": "Security & Policy",
-      "impact_level": "Notable",
-      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-      "one_liner": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
-      "ai_what_happened": "The Verge AI published verified documentation on Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test.",
-      "ai_key_details": [
-        "Primary documentation verified from The Verge AI."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test from The Verge AI.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Verge AI for Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test capabilities from The Verge AI directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Verge AI."
-      },
-      "ai_whats_new": "Delivers Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test as documented in verified primary release notes from The Verge AI.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from The Verge AI."
-      ],
-      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
-      "original_source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "word_count": 47,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-        "word_count": 47,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
-        "It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure."
-      ],
-      "what_changed": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
-      "why_it_matters": "Expands compute capacity or improves inference efficiency, lowering latency and hardware hosting costs.",
-      "affected_stakeholders": [
-        "Infrastructure Architects",
-        "DevOps Engineers",
-        "Hardware Procurement"
-      ],
-      "potential_impact": "Analytical Projection: Compute scaling from Meta may influence production latency profiles and hardware utilization benchmarks.",
-      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "AI Infrastructure",
-      "category_confidence": 0.92,
-      "category_rationale": "Matched hardware architecture, silicon accelerators, data center systems, or compute energy grid",
-      "topic": "AI Infrastructure",
-      "source": "The Verge AI",
-      "tier": "Independent Journalism",
-      "trust_tier": 2,
-      "is_official": false,
-      "published": "Dec 18, 02:01 UTC",
-      "published_at": "2026-12-18T02:01:55+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "image": "https://images.unsplash.com/photo-1618172193763-c511deb635ca?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618172193763-c511deb635ca?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-      "image_type": "official_asset",
-      "image_credit": "Meta announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
-      "company": "meta",
-      "reading_time": "1 min read",
-      "key_points": [
-        "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
-        "It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure."
-      ],
-      "detailed_analysis": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.\n\nIt's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Meta workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Meta workflows.",
-      "importance_score": 80,
-      "relevance_score": 70,
-      "freshness_score": 50,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 85,
-      "confidence_score": 85,
-      "pulse_score": 70.2,
-      "overall_score": 70.2,
-      "confidence_label": "medium",
-      "evidence_status": "single_source",
-      "evidence_label": "Single-Source Report",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Material policy regulation development (+30 impact)",
-        "+ Independent technology journalism desk (85 authority)"
-      ],
-      "first_published_at": "2026-12-18T02:01:55+00:00",
-      "latest_updated_at": "2026-12-18T02:01:55+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -2675,7 +2359,7 @@
       "is_official": true,
       "published": "Dec 15, 17:53 UTC",
       "published_at": "2026-12-15T17:53:30+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
@@ -2790,7 +2474,7 @@
       "is_official": true,
       "published": "Dec 15, 18:01 UTC",
       "published_at": "2026-12-15T18:01:30+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
@@ -2906,7 +2590,7 @@
       "is_official": true,
       "published": "Dec 17, 16:02 UTC",
       "published_at": "2026-12-17T16:02:12+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2947,236 +2631,6 @@
       ],
       "first_published_at": "2026-12-17T16:02:12+00:00",
       "latest_updated_at": "2026-12-17T16:02:12+00:00",
-      "eligible_for_top_developments": true,
-      "eligible_for_briefing": true,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_45",
-      "article_id": "cluster_45",
-      "article_url": "articles/cluster_45.json",
-      "publisher_id": "aws",
-      "publisher_group_id": "amazon",
-      "article_type": "sdk_api_update",
-      "signal_badge": "Developer SDK",
-      "impact_level": "Major",
-      "title": "Trust in Depth at work: Let agents do more, on your terms",
-      "one_liner": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
-      "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
-      "ai_what_happened": "AWS Machine Learning published verified documentation on Trust in Depth at work: Let agents do more, on your terms.",
-      "ai_key_details": [
-        "Primary documentation verified from AWS Machine Learning."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Trust in Depth at work: Let agents do more, on your terms from AWS Machine Learning.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by AWS Machine Learning for Trust in Depth at work: Let agents do more, on your terms; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Trust in Depth at work: Let agents do more, on your terms capabilities from AWS Machine Learning directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
-      },
-      "ai_whats_new": "Delivers Trust in Depth at work: Let agents do more, on your terms as documented in verified primary release notes from AWS Machine Learning.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from AWS Machine Learning."
-      ],
-      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
-      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
-      "word_count": 21,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "Trust in Depth at work: Let agents do more, on your terms",
-        "word_count": 21,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
-        "Official development released and documented by AWS Machine Learning."
-      ],
-      "what_changed": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
-      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Amazon.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "topic": "AI Agents",
-      "source": "AWS Machine Learning",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Dec 16, 16:43 UTC",
-      "published_at": "2026-12-16T16:43:51+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
-      "link": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Trust in Depth at work: Let agents do more, on your terms",
-      "image_type": "official_asset",
-      "image_credit": "Amazon announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
-      "company": "amazon",
-      "reading_time": "1 min read",
-      "key_points": [
-        "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them."
-      ],
-      "detailed_analysis": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them.",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Amazon workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
-      "importance_score": 75,
-      "relevance_score": 95,
-      "freshness_score": 25,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 79.0,
-      "overall_score": 79.0,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Actionable developer SDK / runtime tooling (+25 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ Direct developer actionability / runnable tooling (90 actionability)"
-      ],
-      "first_published_at": "2026-12-16T16:43:51+00:00",
-      "latest_updated_at": "2026-12-16T16:43:51+00:00",
-      "eligible_for_top_developments": true,
-      "eligible_for_briefing": false,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    }
-  ],
-  "dev_radar": [
-    {
-      "id": "cluster_41",
-      "article_id": "cluster_41",
-      "article_url": "articles/cluster_41.json",
-      "publisher_id": "aws",
-      "publisher_group_id": "amazon",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "impact_level": "Breakthrough",
-      "title": "How operations teams use AWS Quick to achieve operational excellence",
-      "one_liner": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer.",
-      "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer.",
-      "ai_what_happened": "AWS Machine Learning published verified documentation on How operations teams use AWS Quick to achieve operational excellence.",
-      "ai_key_details": [
-        "Primary documentation verified from AWS Machine Learning."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for How operations teams use AWS Quick to achieve operational excellence from AWS Machine Learning.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by AWS Machine Learning for How operations teams use AWS Quick to achieve operational excellence; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate How operations teams use AWS Quick to achieve operational excellence capabilities from AWS Machine Learning directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
-      },
-      "ai_whats_new": "Delivers How operations teams use AWS Quick to achieve operational excellence as documented in verified primary release notes from AWS Machine Learning.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from AWS Machine Learning."
-      ],
-      "ai_limitations": "First-party disclosures: Capability metrics reflect vendor-conducted benchmarks; independent third-party reproduction and long-term production validation remain ongoing.",
-      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
-      "word_count": 16,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "How operations teams use AWS Quick to achieve operational excellence",
-        "word_count": 16,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer.",
-        "Official development released and documented by AWS Machine Learning."
-      ],
-      "what_changed": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Amazon.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "topic": "Frontier Models",
-      "source": "AWS Machine Learning",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Dec 17, 18:12 UTC",
-      "published_at": "2026-12-17T18:12:48+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for How operations teams use AWS Quick to achieve operational excellence",
-      "image_type": "official_asset",
-      "image_credit": "Amazon announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "amazon",
-      "reading_time": "1 min read",
-      "key_points": [
-        "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer."
-      ],
-      "detailed_analysis": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer.",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Amazon workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
-      "importance_score": 90,
-      "relevance_score": 95,
-      "freshness_score": 25,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 86.8,
-      "overall_score": 86.8,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "first_published_at": "2026-12-17T18:12:48+00:00",
-      "latest_updated_at": "2026-12-17T18:12:48+00:00",
       "eligible_for_top_developments": true,
       "eligible_for_briefing": true,
       "related_sources": [],
@@ -3250,7 +2704,7 @@
       "is_official": true,
       "published": "Dec 16, 20:36 UTC",
       "published_at": "2026-12-16T20:36:31+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3292,6 +2746,244 @@
       ],
       "first_published_at": "2026-12-16T20:36:31+00:00",
       "latest_updated_at": "2026-12-16T20:36:31+00:00",
+      "eligible_for_top_developments": true,
+      "eligible_for_briefing": true,
+      "related_sources": [],
+      "covered_by_sources_count": 1
+    }
+  ],
+  "dev_radar": [
+    {
+      "id": "cluster_6",
+      "article_id": "cluster_6",
+      "article_url": "articles/cluster_6.json",
+      "publisher_id": "openai",
+      "publisher_group_id": "openai",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "impact_level": "Breakthrough",
+      "title": "From better models to faster inference with Etched",
+      "one_liner": "OpenAI models sped up model reasoning on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary": "OpenAI models sped up model reasoning on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "From better models to faster inference with Etched Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering. OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models\u2019 training data in a matter of hours.",
+      "ai_what_happened": "Given documentation for Etched\u2019s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours.",
+      "ai_key_details": [
+        "OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode.",
+        "These early results demonstrate the potential of our models to generalize across heterogeneous compute platforms.",
+        "Given documentation for Etched\u2019s programming model and architecture, our models created a numerically accurate Gated MLA kernel and optimized it to 97% of roofline in 28 hours.",
+        "Starting from a Kimi-K3 implementation already optimized by both expert kernel engineers and AI agents, our models increased prefill throughput per chip by 14.2% in 30 hours."
+      ],
+      "ai_why_it_matters": "This demonstrates how our models can accelerate development on new hardware, achieving in hours and days what historically has taken teams weeks and months.",
+      "ai_technical_breakdown": "Reaching near-roofline performance from scratch Our models can develop software for newly supported models much faster than engineers can alone.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate From better models to faster inference with Etched capabilities from OpenAI News directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
+      },
+      "ai_whats_new": "Model capabilities continue to improve with generalization across heterogeneous compute platforms being an important new skill.",
+      "ai_key_takeaways": [
+        "Roofline estimates the performance ceiling for a workload given the hardware\u2019s compute and memory-bandwidth limits.",
+        "Optimizing for unfamiliar hardware Etched\u2019s architecture and programming environment were not included in our models\u2019 training data.",
+        "Strong prefill performance is key for modern inference workloads, which process increasingly long context lengths and prompt sizes."
+      ],
+      "ai_limitations": "Hardware & infrastructure bounds: Realized cluster throughput depends on datacenter thermal limits, memory bandwidth, and interconnect topology.",
+      "original_source_url": "https://openai.com/index/faster-inference-with-etched",
+      "word_count": 421,
+      "extraction_status": "cached",
+      "content_hash": "d34babcc73f13d36",
+      "extracted_content": {
+        "headline": "From better models to faster inference with Etched",
+        "word_count": 421,
+        "reading_time": "2 min read",
+        "extraction_status": "cached",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "OpenAI models sped up inference on Etched chips.",
+        "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+      ],
+      "what_changed": "OpenAI models sped up inference on Etched chips.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
+      "source": "OpenAI News",
+      "tier": "Official Lab",
+      "trust_tier": 1,
+      "is_official": true,
+      "published": "Dec 18, 00:00 UTC",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+      "image_alt": "Visual representation for From better models to faster inference with Etched",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "openai",
+      "reading_time": "2 min read",
+      "key_points": [
+        "OpenAI models sped up model reasoning on Etched chips.",
+        "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+      ],
+      "detailed_analysis": "OpenAI models sped up model reasoning on Etched chips.\n\nIn 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
+      "importance_score": 90,
+      "relevance_score": 95,
+      "freshness_score": 25,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 100,
+      "confidence_score": 100,
+      "pulse_score": 86.8,
+      "overall_score": 86.8,
+      "confidence_label": "high",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
+      "first_published_at": "2026-12-18T00:00:00+00:00",
+      "latest_updated_at": "2026-12-18T00:00:00+00:00",
+      "eligible_for_top_developments": true,
+      "eligible_for_briefing": true,
+      "related_sources": [],
+      "covered_by_sources_count": 1
+    },
+    {
+      "id": "cluster_7",
+      "article_id": "cluster_7",
+      "article_url": "articles/cluster_7.json",
+      "publisher_id": "openai",
+      "publisher_group_id": "openai",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "impact_level": "Breakthrough",
+      "title": "Global post-election report",
+      "one_liner": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "Global post-election report What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026. ChatGPT added roughly a billion weekly active users since voters went to the polls two years ago.",
+      "ai_what_happened": "Frontier models have advanced quickly, with new tool integrations, agentic workflows, and improvements across reasoning and coding that have changed how people explore, create, and build.",
+      "ai_key_details": [
+        "OpenAI\u2019s teams prepared for many different scenarios as technology continued to evolve in the lead-up to the 2026 election cycle in democracies around the world.",
+        "Election preparedness remains a shared responsibility across industry, government, and civil society, and we are committed to surfacing insights that empower our partners, industry peers, regulators, and the public as we work together to secure elections and participation."
+      ],
+      "ai_why_it_matters": "So our models are designed to avoid behavior that could manipulate someone or conceal relevant facts or viewpoints.",
+      "ai_technical_breakdown": "We enlist specialized investigations teams, engage civil society and governments, conduct red teaming, and run evaluations of our models to anticipate how we can best help voters and counter abuse.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate Global post-election report capabilities from OpenAI News directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
+      },
+      "ai_whats_new": "Delivering on those goals involved investment in new data partnerships, new safeguards, and deeper engagement with stakeholders.",
+      "ai_key_takeaways": [
+        "This report highlights notable trends we observed and insights surfaced from our approach this year.",
+        "OpenAI continually invests in election preparedness, not just during major elections.",
+        "By extrapolating trends and forecasting how they may develop, we sharpen our understanding of the key risks and opportunities around elections."
+      ],
+      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
+      "original_source_url": "https://openai.com/index/global-post-election-report",
+      "word_count": 2968,
+      "extraction_status": "cached",
+      "content_hash": "8553062bc589749f",
+      "extracted_content": {
+        "headline": "Global post-election report",
+        "word_count": 2968,
+        "reading_time": "14 min read",
+        "extraction_status": "cached",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+        "The report covers efforts to curb AI misuse and protect election systems."
+      ],
+      "what_changed": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
+      "source": "OpenAI News",
+      "tier": "Official Lab",
+      "trust_tier": 1,
+      "is_official": true,
+      "published": "Dec 17, 17:00 UTC",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "link": "https://openai.com/index/global-post-election-report",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+      "image_alt": "Visual representation for Global post-election report",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "openai",
+      "reading_time": "14 min read",
+      "key_points": [
+        "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+        "The report covers efforts to curb AI misuse and protect election systems."
+      ],
+      "detailed_analysis": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.\n\nThe report covers efforts to curb AI misuse and protect election systems.",
+      "audience_impact": {
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
+      },
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "importance_score": 90,
+      "relevance_score": 95,
+      "freshness_score": 25,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 100,
+      "confidence_score": 100,
+      "pulse_score": 86.8,
+      "overall_score": 86.8,
+      "confidence_label": "high",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
+      "first_published_at": "2026-12-17T17:00:00+00:00",
+      "latest_updated_at": "2026-12-17T17:00:00+00:00",
       "eligible_for_top_developments": true,
       "eligible_for_briefing": true,
       "related_sources": [],
@@ -3367,7 +3059,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3481,7 +3173,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3528,9 +3220,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_65",
-      "article_id": "cluster_65",
-      "article_url": "articles/cluster_65.json",
+      "id": "cluster_64",
+      "article_id": "cluster_64",
+      "article_url": "articles/cluster_64.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
@@ -3595,7 +3287,7 @@
       "is_official": false,
       "published": "Dec 20, 16:38 UTC",
       "published_at": "2026-12-20T16:38:16+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense",
       "image": "https://images.unsplash.com/photo-1633419461186-7d40a38105ec?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1633419461186-7d40a38105ec?auto=format&fit=crop&w=1200&q=80",
@@ -3707,7 +3399,7 @@
       "is_official": true,
       "published": "Dec 18, 05:00 UTC",
       "published_at": "2026-12-18T05:00:13+00:00",
-      "last_fetched_at": "2026-12-20T22:54:20.366928+00:00",
+      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
       "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
@@ -3792,39 +3484,6 @@
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Market beyond your means",
-      "topic": "Frontier Models",
-      "category": "Frontier Models",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "company": "openai",
-      "published": "Dec 18, 00:00 UTC",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "first_published_at": "2026-12-18T00:00:00+00:00",
-      "latest_updated_at": "2026-12-18T00:00:00+00:00",
-      "what_happened": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "what_changed": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "one_liner": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "key_points": [
-        "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
-      ],
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
-      },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "Introducing GLM 5.4 on Amazon Bedrock",
       "topic": "Developer Tools",
       "category": "Developer Tools",
@@ -3891,6 +3550,39 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for frontier AI.",
       "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Announcements",
+      "topic": "Frontier Models",
+      "category": "Frontier Models",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "company": "anthropic",
+      "published": "Recent",
+      "published_at": null,
+      "first_published_at": "Recent",
+      "latest_updated_at": "Recent",
+      "what_happened": "Official news announcement from Anthropic: Announcements.",
+      "what_changed": "Official news announcement from Anthropic: Announcements.",
+      "one_liner": "Official news announcement from Anthropic: Announcements.",
+      "summary": "Official news announcement from Anthropic: Announcements.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
+      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
+      "detailed_analysis": "Official news announcement from Anthropic: Announcements.",
+      "key_points": [
+        "Official news announcement from Anthropic: Announcements."
+      ],
+      "link": "https://www.anthropic.com/news/announcements",
+      "source": "Anthropic Official News",
+      "tier": "Official Lab",
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
+      "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
     }
   ],
   "developer_trends": [
@@ -3900,8 +3592,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 274862,
-      "forks": 62833,
+      "stars": 274909,
+      "forks": 62845,
       "language": "Python",
       "topics": [
         "ai",
@@ -3912,13 +3604,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 286,
-      "stars_gained_7d": 3330,
+      "stars_gained_24h": 298,
+      "stars_gained_7d": 3017,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+286); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+298); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-20T22:52:37Z",
-      "collected_at": "2026-12-20T22:54:18.074460+00:00"
+      "updated_at": "2026-12-21T02:09:37Z",
+      "collected_at": "2026-12-21T02:16:42.467714+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -3926,7 +3618,7 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 89695,
+      "stars": 89704,
       "forks": 16266,
       "language": "JavaScript",
       "topics": [
@@ -3938,13 +3630,13 @@
         "claude-code"
       ],
       "license": "MIT",
-      "stars_gained_24h": 176,
-      "stars_gained_7d": 1440,
+      "stars_gained_24h": 169,
+      "stars_gained_7d": 1376,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+176); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+169); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
-      "updated_at": "2026-12-20T19:38:08Z",
-      "collected_at": "2026-12-20T22:54:18.074460+00:00"
+      "updated_at": "2026-12-21T01:45:39Z",
+      "collected_at": "2026-12-21T02:16:42.467714+00:00"
     },
     {
       "repository": "ZhuLinsen/daily_stock_analysis",
@@ -3952,8 +3644,8 @@
       "owner": "ZhuLinsen",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 77738,
-      "forks": 60202,
+      "stars": 77749,
+      "forks": 60213,
       "language": "Python",
       "topics": [
         "a-stock",
@@ -3965,12 +3657,12 @@
       ],
       "license": "MIT",
       "stars_gained_24h": 106,
-      "stars_gained_7d": 447,
+      "stars_gained_7d": 428,
       "developer_trend_score": 100.0,
       "score_explanation": "Breakout 24h star growth (+106); Active commit activity in the last 24h.",
       "created_at": "2026-01-10T06:43:20Z",
       "updated_at": "2026-12-20T20:35:37Z",
-      "collected_at": "2026-12-20T22:54:18.074460+00:00"
+      "collected_at": "2026-12-21T02:16:42.467714+00:00"
     },
     {
       "repository": "Shubhamsaboo/awesome-llm-apps",
@@ -3978,8 +3670,8 @@
       "owner": "Shubhamsaboo",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 148696,
-      "forks": 21946,
+      "stars": 148704,
+      "forks": 21947,
       "language": "Python",
       "topics": [
         "agents",
@@ -3988,13 +3680,13 @@
         "rag"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 111,
-      "stars_gained_7d": 726,
+      "stars_gained_24h": 114,
+      "stars_gained_7d": 666,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+111); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+114); Active commit activity in the last 24h.",
       "created_at": "2024-04-29T05:30:25Z",
       "updated_at": "2026-12-20T19:52:46Z",
-      "collected_at": "2026-12-20T22:54:18.074460+00:00"
+      "collected_at": "2026-12-21T02:16:42.467714+00:00"
     },
     {
       "repository": "morluto/rea",
@@ -4002,8 +3694,8 @@
       "owner": "morluto",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 505631,
-      "forks": 120781,
+      "stars": 505717,
+      "forks": 120798,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -4014,13 +3706,13 @@
         "cpp"
       ],
       "license": "MIT",
-      "stars_gained_24h": 850,
-      "stars_gained_7d": 7393,
+      "stars_gained_24h": 866,
+      "stars_gained_7d": 6914,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+850); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+866); Active commit activity in the last 24h.",
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-20T22:54:10Z",
-      "collected_at": "2026-12-20T22:54:18.074460+00:00"
+      "updated_at": "2026-12-21T02:15:47Z",
+      "collected_at": "2026-12-21T02:16:42.467714+00:00"
     },
     {
       "repository": "affaan-m/ECC",
@@ -4028,8 +3720,8 @@
       "owner": "affaan-m",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 325745,
-      "forks": 47614,
+      "stars": 325803,
+      "forks": 47618,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -4040,13 +3732,13 @@
         "llm"
       ],
       "license": "MIT",
-      "stars_gained_24h": 614,
-      "stars_gained_7d": 3446,
+      "stars_gained_24h": 622,
+      "stars_gained_7d": 3221,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+614); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+622); Active commit activity in the last 24h.",
       "created_at": "2026-01-18T00:51:51Z",
       "updated_at": "2026-12-20T15:03:28Z",
-      "collected_at": "2026-12-20T22:54:18.074460+00:00"
+      "collected_at": "2026-12-21T02:16:42.467714+00:00"
     },
     {
       "repository": "n8n-io/n8n",
@@ -4054,8 +3746,8 @@
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 214787,
-      "forks": 61902,
+      "stars": 214802,
+      "forks": 61907,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -4066,13 +3758,13 @@
         "development"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 97,
-      "stars_gained_7d": 745,
-      "developer_trend_score": 99.6,
-      "score_explanation": "Rapid 24h adoption (+97 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 104,
+      "stars_gained_7d": 713,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+104); Active commit activity in the last 24h.",
       "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-20T22:52:45Z",
-      "collected_at": "2026-12-20T22:54:18.074460+00:00"
+      "updated_at": "2026-12-21T00:29:40Z",
+      "collected_at": "2026-12-21T02:16:42.467714+00:00"
     },
     {
       "repository": "Graphify-Labs/graphify",
@@ -4080,8 +3772,8 @@
       "owner": "Graphify-Labs",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 163201,
-      "forks": 15785,
+      "stars": 163251,
+      "forks": 15797,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -4092,13 +3784,13 @@
         "code-search"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 389,
-      "stars_gained_7d": 2677,
+      "stars_gained_24h": 391,
+      "stars_gained_7d": 2531,
       "developer_trend_score": 96.0,
-      "score_explanation": "Breakout 24h star growth (+389); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+391); Active commit activity in the last 24h.",
       "created_at": "2026-04-03T15:49:07Z",
       "updated_at": "2026-12-20T21:13:47Z",
-      "collected_at": "2026-12-20T22:54:18.074460+00:00"
+      "collected_at": "2026-12-21T02:16:42.467714+00:00"
     }
   ],
   "source_health_summary": {
@@ -4109,17 +3801,17 @@
     "failed_fetches_count": 0,
     "valid_empty_sources_count": 0,
     "total_articles_received": 1781,
-    "rejected_by_relevance_count": 4,
-    "rejected_by_freshness_count": 209,
-    "fresh_articles_accepted_count": 84,
-    "unique_article_count": 84
+    "rejected_by_relevance_count": 3,
+    "rejected_by_freshness_count": 211,
+    "fresh_articles_accepted_count": 83,
+    "unique_article_count": 83
   },
   "source_health_details": [
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-20T22:53:23.995199+00:00",
-      "last_success_at": "2026-12-20T22:53:23.995199+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.713162+00:00",
+      "last_success_at": "2026-12-21T02:16:19.713162+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1481,
@@ -4130,8 +3822,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-20T22:53:23.995932+00:00",
-      "last_success_at": "2026-12-20T22:53:23.995932+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.714056+00:00",
+      "last_success_at": "2026-12-21T02:16:19.714056+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 29,
@@ -4142,8 +3834,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-20T22:53:23.996275+00:00",
-      "last_success_at": "2026-12-20T22:53:23.996275+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.714596+00:00",
+      "last_success_at": "2026-12-21T02:16:19.714596+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -4154,8 +3846,8 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-20T22:53:23.996711+00:00",
-      "last_success_at": "2026-12-20T22:53:23.996711+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.715152+00:00",
+      "last_success_at": "2026-12-21T02:16:19.715152+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 1,
@@ -4166,8 +3858,8 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-20T22:53:23.997331+00:00",
-      "last_success_at": "2026-12-20T22:53:23.997331+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.715703+00:00",
+      "last_success_at": "2026-12-21T02:16:19.715703+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 20,
@@ -4178,20 +3870,20 @@
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-20T22:53:23.998034+00:00",
-      "last_success_at": "2026-12-20T22:53:23.998034+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.716542+00:00",
+      "last_success_at": "2026-12-21T02:16:19.716542+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 100,
-      "articles_accepted": 2,
+      "articles_accepted": 1,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-20T22:53:24.001988+00:00",
-      "last_success_at": "2026-12-20T22:53:24.001988+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.721709+00:00",
+      "last_success_at": "2026-12-21T02:16:19.721709+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 10,
@@ -4202,10 +3894,10 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-20T22:53:24.002982+00:00",
-      "last_success_at": "2026-12-20T22:53:24.002982+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.722702+00:00",
+      "last_success_at": "2026-12-21T02:16:19.722702+00:00",
       "fetch_status": "success",
-      "http_status": 304,
+      "http_status": 200,
       "articles_received": 10,
       "articles_accepted": 7,
       "error_type": null,
@@ -4214,8 +3906,8 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-20T22:53:24.010393+00:00",
-      "last_success_at": "2026-12-20T22:53:24.010393+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.734882+00:00",
+      "last_success_at": "2026-12-21T02:16:19.734882+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
@@ -4226,8 +3918,8 @@
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-20T22:53:24.011109+00:00",
-      "last_success_at": "2026-12-20T22:53:24.011109+00:00",
+      "last_attempt_at": "2026-12-21T02:16:19.735650+00:00",
+      "last_success_at": "2026-12-21T02:16:19.735650+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 10,
@@ -4237,14 +3929,14 @@
     }
   ],
   "extraction_telemetry": {
-    "extraction_attempts": 15,
+    "extraction_attempts": 14,
     "successful_full_body_extractions": 9,
     "cached_content": 9,
-    "rss_only_fallbacks": 6,
+    "rss_only_fallbacks": 5,
     "blocked_pages": 0,
     "missing_content": 0,
     "average_extracted_word_count": 1060.1,
     "ai_enhancement_success": 0,
-    "ai_fallback_usage": 15
+    "ai_fallback_usage": 14
   }
 }
