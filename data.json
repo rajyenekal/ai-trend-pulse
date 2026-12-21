@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "data_status": "fresh",
-  "generated_at": "2026-12-21T02:16:44.958240+00:00",
-  "last_successful_update": "2026-12-21T02:16:44.958240+00:00",
-  "last_attempt_at": "2026-12-21T02:16:44.958240+00:00",
+  "data_status": "source_linked",
+  "generated_at": "2026-12-21T09:16:14.369462+00:00",
+  "last_successful_update": "2026-12-21T09:16:14.369462+00:00",
+  "last_attempt_at": "2026-12-21T09:16:14.369462+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
-    "total_developments_today": 73,
-    "last_updated": "2026-12-21T02:16:44.958240+00:00",
-    "briefing_text": "Today's AI developments span AI Agents, Frontier Models, and Developer Tools. Research and engineering teams are focusing on verifiable model evaluations, practical agentic workflows, and production reliability.",
+    "total_developments_today": 72,
+    "last_updated": "2026-12-21T09:16:14.369462+00:00",
+    "briefing_text": "Today's AI developments span AI Agents, Developer Tools, and AI Safety. Research and engineering teams are focusing on verifiable model evaluations, practical agentic workflows, and production reliability.",
     "top_developments": [
       {
         "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -277,71 +277,40 @@
       ]
     }
   ],
-  "takeaway": "Leading AI laboratories are intensifying safeguards and oversight frameworks around automated AI research while coordinating on shared security risks such as cryptographic weaknesses and state-backed influence campaigns. At the same time, frontier capabilities continue to expand into real-time full-duplex video interactions and physical hardware standardization.",
+  "takeaway": "Frontier research labs and independent publications report accelerating momentum across reasoning architectures, developer agents, and regulatory compliance standards.",
   "trends": [
     {
-      "title": "Frontier Labs Establish Safeguards and Oversight for Autonomous AI Research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "trend_type": "emerging_theme",
-      "article_type": "policy_regulation",
-      "signal_badge": "Security & Policy",
-      "theme_relationship": "Both OpenAI and Anthropic are concurrently developing mechanisms to restrict and monitor the use of advanced models for recursive or automated model development.",
+      "trend_type": "single_development",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "trend_signal_diversity": 1,
+      "claim_corroboration": 1,
+      "independent_publisher_count": 1,
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "first_published_at": "2026-12-18T11:30:00+00:00",
+      "latest_updated_at": "2026-12-18T11:30:00+00:00",
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "OpenAI highlighted the risk of relinquishing foundational AI development decisions to autonomous agents without human oversight.",
+          "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
           "evidence": [
             {
-              "article_id": "art_openai_news_68066f198ad4",
+              "article_id": "cluster_1",
               "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
               "publisher_id": "openai",
               "publisher_group_id": "openai",
               "source_name": "OpenAI News",
               "trust_tier": 1,
               "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading(opens in a new window) the key decisions shaping AI to AI itself.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "Anthropic will explicitly restrict its next Opus model from performing pretraining research.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_ca97b56ca639",
-              "canonical_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_3",
-          "text": "Anthropic updated its Risk Report to reflect findings regarding misalignment and automated AI research and development.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_7bec9b9f2967",
-              "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Today, we\u2019re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D).",
-              "text_verified": false
+              "supporting_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+              "text_verified": true
             }
           ],
           "claim_corroboration": 1,
@@ -350,419 +319,102 @@
       ],
       "evidence_objects": [
         {
-          "article_id": "art_openai_news_68066f198ad4",
+          "article_id": "cluster_1",
           "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
           "publisher_id": "openai",
           "publisher_group_id": "openai",
           "source_name": "OpenAI News",
           "trust_tier": 1,
           "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading(opens in a new window) the key decisions shaping AI to AI itself.",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_anthropic_news_ca97b56ca639",
-          "canonical_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_anthropic_news_7bec9b9f2967",
-          "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Today, we\u2019re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D).",
-          "text_verified": false
+          "supporting_excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+          "text_verified": true
         }
       ],
-      "what_happened": "Anthropic announced restrictions blocking the use of its upcoming Opus model for pretraining research, while OpenAI published research emphasizing the necessity of human oversight in agent-mediated AI R&D.",
-      "what_changed": "Anthropic announced restrictions blocking the use of its upcoming Opus model for pretraining research, while OpenAI published research emphasizing the necessity of human oversight in agent-mediated AI R&D.",
-      "why_it_matters": "Unrestricted automated AI development creates catastrophic and misalignment risks that require proactive governance boundaries before models become self-directing.",
-      "who_affected": "AI Practitioners",
+      "what_happened": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "what_changed": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Openai.",
+      "reported_facts": [
+        "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "Official development released and documented by OpenAI News."
+      ],
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across AI Safety.",
-      "category": "AI Safety",
-      "category_confidence": 0.95,
-      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
-      "source": "OpenAI and Anthropic Official Announcements",
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "who_affected": "Developers, Enterprise Decision Makers",
+      "source": "OpenAI News",
       "tier": "Official Lab",
-      "status": "emerging_theme",
+      "status": "official_claim",
       "evidence_article_ids": [
-        "art_openai_news_68066f198ad4",
-        "art_anthropic_news_ca97b56ca639",
-        "art_anthropic_news_7bec9b9f2967"
+        "cluster_1"
       ],
       "evidence_urls": [
-        "https://openai.com/index/human-oversight-of-ai-research",
-        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "https://www.anthropic.com/news/risk-report-updates"
+        "https://openai.com/index/human-oversight-of-ai-research"
       ],
-      "topic": "AI Safety",
+      "topic": "AI Agents",
       "company": "openai",
-      "reading_time": "1 min read",
+      "reading_time": "9 min read",
       "audience_pills": [
-        "Ai Practitioners"
-      ],
-      "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai."
-      },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 3,
-      "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
-      "independent_source_count": 1,
-      "key_points": [
-        "Anthropic announced restrictions blocking the use of its upcoming Opus model for pretraining research, while OpenAI published research emphasizing the necessity of human oversight in agent-mediated AI R&D.",
-        "Unrestricted automated AI development creates catastrophic and misalignment risks that require proactive governance boundaries before models become self-directing."
-      ],
-      "detailed_analysis": "Anthropic announced restrictions blocking the use of its upcoming Opus model for pretraining research, while OpenAI published research emphasizing the necessity of human oversight in agent-mediated AI R&D.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Frontier Labs Establish Safeguards and Oversight for Autonomous AI Research",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Frontier Models Uncover Pre-Existing Cryptographic Vulnerabilities",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "trend_type": "single_development",
-      "article_type": "security_vulnerability",
-      "signal_badge": "Security & Policy",
-      "theme_relationship": null,
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Researchers at Anthropic and OpenAI separately uncovered underlying mathematical flaws in internet cryptography during model testing.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_f33736d5d378",
-              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "The identified mathematical weaknesses do not compromise NIST post-quantum standards or represent immediate public threats.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_f33736d5d378",
-              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_anthropic_news_f33736d5d378",
-          "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "Anthropic and OpenAI researchers independently used unreleased models to uncover pre-existing mathematical weaknesses in foundational internet cryptography.",
-      "what_changed": "Anthropic and OpenAI researchers independently used unreleased models to uncover pre-existing mathematical weaknesses in foundational internet cryptography.",
-      "why_it_matters": "The findings underscore how advanced reasoning models can surface critical infrastructure vulnerabilities that precede current security baselines without breaking post-quantum standards.",
-      "who_affected": "Enterprises",
-      "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across AI Safety.",
-      "category": "AI Safety",
-      "category_confidence": 0.95,
-      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
-      "source": "Anthropic and OpenAI Joint Statement",
-      "tier": "Official Lab",
-      "status": "official_announcement",
-      "evidence_article_ids": [
-        "art_anthropic_news_f33736d5d378"
-      ],
-      "evidence_urls": [
-        "https://www.anthropic.com/news/joint-statement-cryptography"
-      ],
-      "topic": "AI Safety",
-      "company": "openai",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Enterprises"
-      ],
-      "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai."
-      },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "Anthropic and OpenAI researchers independently used unreleased models to uncover pre-existing mathematical weaknesses in foundational internet cryptography.",
-        "The findings underscore how advanced reasoning models can surface critical infrastructure vulnerabilities that precede current security baselines without breaking post-quantum standards."
-      ],
-      "detailed_analysis": "Anthropic and OpenAI researchers independently used unreleased models to uncover pre-existing mathematical weaknesses in foundational internet cryptography.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Frontier Models Uncover Pre-Existing Cryptographic Vulnerabilities",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "OpenAI Releases GPT-Live-1.2 with Full-Duplex Video Capabilities",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "theme_relationship": null,
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "GPT-Live-1.2 provides integrated support for simultaneous vision, audio processing, and speech generation in natural conversations.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_43aa5d408fd1",
-              "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_openai_news_43aa5d408fd1",
-          "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "OpenAI launched GPT-Live-1.2, introducing native full-duplex video alongside speech processing to enable simultaneous listening, viewing, and speaking.",
-      "what_changed": "OpenAI launched GPT-Live-1.2, introducing native full-duplex video alongside speech processing to enable simultaneous listening, viewing, and speaking.",
-      "why_it_matters": "Real-time multimodal streaming provides step-by-step contextual guidance and proactive assistance directly through live visual and auditory feeds.",
-      "who_affected": "Consumers",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.9,
-      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
-      "source": "OpenAI Official Announcement",
-      "tier": "Official Lab",
-      "status": "official_announcement",
-      "evidence_article_ids": [
-        "art_openai_news_43aa5d408fd1"
-      ],
-      "evidence_urls": [
-        "https://openai.com/index/introducing-gpt-live-1-2"
-      ],
-      "topic": "Frontier Models",
-      "company": "openai",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Consumers"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "OpenAI launched GPT-Live-1.2, introducing native full-duplex video alongside speech processing to enable simultaneous listening, viewing, and speaking.",
-        "Real-time multimodal streaming provides step-by-step contextual guidance and proactive assistance directly through live visual and auditory feeds."
-      ],
-      "detailed_analysis": "OpenAI launched GPT-Live-1.2, introducing native full-duplex video alongside speech processing to enable simultaneous listening, viewing, and speaking.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI Releases GPT-Live-1.2 with Full-Duplex Video Capabilities",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Anthropic and Arm Partner to Expand Model Hardware Standard for Edge and Robotics",
-      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "trend_type": "single_development",
-      "article_type": "sdk_api_update",
-      "signal_badge": "Developer SDK",
-      "theme_relationship": null,
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "The Model Hardware Standard was created to provide a universal specification for AI agents to safely operate physical hardware.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_78b9d4f274b2",
-              "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_anthropic_news_78b9d4f274b2",
-          "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "MHS is a specification that allows AI agents to safely operate physical devices.",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "Anthropic, HHMI Janelia Research Campus, and Arm partnered to advance the Model Hardware Standard specification across robotic systems and connected sensors.",
-      "what_changed": "Anthropic, HHMI Janelia Research Campus, and Arm partnered to advance the Model Hardware Standard specification across robotic systems and connected sensors.",
-      "why_it_matters": "Standardizing hardware integration allows autonomous AI agents to interact reliably and securely with physical machines across heterogeneous platforms.",
-      "who_affected": "Developers",
-      "affected_stakeholders": [
-        "Infrastructure Architects",
-        "DevOps Engineers",
-        "Hardware Procurement"
-      ],
-      "potential_impact": "Impacts roadmap decisions across AI Infrastructure.",
-      "category": "AI Infrastructure",
-      "category_confidence": 0.92,
-      "category_rationale": "Matched hardware architecture, silicon accelerators, data center systems, or compute energy grid",
-      "source": "Anthropic Official Announcement",
-      "tier": "Official Lab",
-      "status": "official_announcement",
-      "evidence_article_ids": [
-        "art_anthropic_news_78b9d4f274b2"
-      ],
-      "evidence_urls": [
-        "https://www.anthropic.com/news/model-hardware-standard-arm"
-      ],
-      "topic": "AI Infrastructure",
-      "company": "anthropic",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Developers"
       ],
       "audience_impact": {
         "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Anthropic."
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
       },
       "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
       "evidence_status": "official_announcement",
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Anthropic, HHMI Janelia Research Campus, and Arm partnered to advance the Model Hardware Standard specification across robotic systems and connected sensors.",
-        "Standardizing hardware integration allows autonomous AI agents to interact reliably and securely with physical machines across heterogeneous platforms."
+        "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
       ],
-      "detailed_analysis": "Anthropic, HHMI Janelia Research Campus, and Arm partnered to advance the Model Hardware Standard specification across robotic systems and connected sensors.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic and Arm Partner to Expand Model Hardware Standard for Edge and Robotics",
-      "image_type": "official_asset",
-      "image_credit": "Anthropic announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
+      "detailed_analysis": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+      "image_alt": "Visual representation for Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Major AI Providers Coordinate to Disrupt Covert State Recruitment Operations",
-      "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "trend_type": "single_development",
-      "article_type": "security_vulnerability",
-      "signal_badge": "Security & Policy",
-      "theme_relationship": null,
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "trend_signal_diversity": 1,
+      "claim_corroboration": 1,
+      "independent_publisher_count": 1,
+      "published_at": "2026-12-18T19:10:24+00:00",
+      "first_published_at": "2026-12-18T19:10:24+00:00",
+      "latest_updated_at": "2026-12-16T19:53:32+00:00",
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Anthropic, OpenAI, and Meta detected and halted activity aimed at recruiting foreign nationals for Russia's military campaign.",
+          "text": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.",
           "evidence": [
             {
-              "article_id": "art_anthropic_news_87f7d0449652",
-              "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
+              "article_id": "cluster_37",
+              "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+              "publisher_id": "aws",
+              "publisher_group_id": "amazon",
+              "source_name": "AWS Machine Learning",
               "trust_tier": 1,
               "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
-              "text_verified": false
+              "supporting_excerpt": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+              "text_verified": true
             }
           ],
           "claim_corroboration": 1,
@@ -771,44 +423,154 @@
       ],
       "evidence_objects": [
         {
-          "article_id": "art_anthropic_news_87f7d0449652",
-          "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "article_id": "cluster_37",
+          "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_name": "AWS Machine Learning",
+          "trust_tier": 1,
+          "is_official": true,
+          "supporting_excerpt": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+          "text_verified": true
+        }
+      ],
+      "what_happened": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.",
+      "what_changed": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.",
+      "why_it_matters": "Advances Developer Tools capabilities through verified primary disclosures from Amazon.",
+      "reported_facts": [
+        "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.",
+        "In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding."
+      ],
+      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "category": "Developer Tools",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched developer tooling, software SDK release, IDE extension, or API capability",
+      "who_affected": "Developers, Enterprise Decision Makers",
+      "source": "AWS Machine Learning",
+      "tier": "Official Lab",
+      "status": "official_claim",
+      "evidence_article_ids": [
+        "cluster_37"
+      ],
+      "evidence_urls": [
+        "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock"
+      ],
+      "topic": "Developer Tools",
+      "company": "amazon",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "audience_impact": {
+        "target": "For developers",
+        "impact": "Expands programmatic API endpoints and tooling integrations available for Amazon."
+      },
+      "target_audience": "For developers",
+      "audience_impact_statement": "Expands programmatic API endpoints and tooling integrations available for Amazon.",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "key_points": [
+        "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.",
+        "In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding."
+      ],
+      "detailed_analysis": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.\n\nIn this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Introducing GLM 5.4 on Amazon Bedrock",
+      "image_type": "official_asset",
+      "image_credit": "Amazon announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Announcements",
+      "link": "https://www.anthropic.com/news/announcements",
+      "trend_type": "single_development",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "trend_signal_diversity": 1,
+      "claim_corroboration": 1,
+      "independent_publisher_count": 1,
+      "published_at": null,
+      "first_published_at": "Recent",
+      "latest_updated_at": "Recent",
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "Official news announcement from Anthropic: Announcements.",
+          "evidence": [
+            {
+              "article_id": "cluster_15",
+              "canonical_url": "https://www.anthropic.com/news/announcements",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "supporting_excerpt": "Official news announcement from Anthropic: Announcements.",
+              "text_verified": true
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "cluster_15",
+          "canonical_url": "https://www.anthropic.com/news/announcements",
           "publisher_id": "anthropic",
           "publisher_group_id": "anthropic",
           "source_name": "Anthropic Official News",
           "trust_tier": 1,
           "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
-          "text_verified": false
+          "supporting_excerpt": "Official news announcement from Anthropic: Announcements.",
+          "text_verified": true
         }
       ],
-      "what_happened": "Anthropic, OpenAI, and Meta shared operational intelligence after independently identifying and disrupting campaigns deceptively recruiting foreign personnel for the Russian military.",
-      "what_changed": "Anthropic, OpenAI, and Meta shared operational intelligence after independently identifying and disrupting campaigns deceptively recruiting foreign personnel for the Russian military.",
-      "why_it_matters": "Cross-industry threat intelligence sharing prevents malicious actors from exploiting competitive barriers between platforms to execute geopolitical information operations.",
-      "who_affected": "Enterprises",
+      "what_happened": "Official news announcement from Anthropic: Announcements.",
+      "what_changed": "Official news announcement from Anthropic: Announcements.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
+      "reported_facts": [
+        "Official news announcement from Anthropic: Announcements.",
+        "Official development released and documented by Anthropic Official News."
+      ],
+      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
       "category_confidence": 0.7,
       "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "Anthropic Official Announcement",
+      "who_affected": "Developers, Enterprise Decision Makers",
+      "source": "Anthropic Official News",
       "tier": "Official Lab",
-      "status": "official_announcement",
+      "status": "official_claim",
       "evidence_article_ids": [
-        "art_anthropic_news_87f7d0449652"
+        "cluster_15"
       ],
       "evidence_urls": [
-        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        "https://www.anthropic.com/news/announcements"
       ],
       "topic": "Frontier Models",
       "company": "anthropic",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Enterprises"
+        "Developers",
+        "Enterprise Decision Makers"
       ],
       "audience_impact": {
         "target": "For practitioners & teams",
@@ -816,21 +578,121 @@
       },
       "target_audience": "For practitioners & teams",
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
       "evidence_status": "official_announcement",
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Anthropic, OpenAI, and Meta shared operational intelligence after independently identifying and disrupting campaigns deceptively recruiting foreign personnel for the Russian military.",
-        "Cross-industry threat intelligence sharing prevents malicious actors from exploiting competitive barriers between platforms to execute geopolitical information operations."
+        "Official news announcement from Anthropic: Announcements."
       ],
-      "detailed_analysis": "Anthropic, OpenAI, and Meta shared operational intelligence after independently identifying and disrupting campaigns deceptively recruiting foreign personnel for the Russian military.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Major AI Providers Coordinate to Disrupt Covert State Recruitment Operations",
-      "image_type": "official_asset",
-      "image_credit": "Anthropic announcement visual",
+      "detailed_analysis": "Official news announcement from Anthropic: Announcements.",
+      "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+      "image_alt": "Visual representation for Announcements",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "trend_type": "single_development",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "trend_signal_diversity": 1,
+      "claim_corroboration": 1,
+      "independent_publisher_count": 1,
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "first_published_at": "2026-12-16T20:03:38+00:00",
+      "latest_updated_at": "2026-12-15T09:55:26+00:00",
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+          "evidence": [
+            {
+              "article_id": "cluster_29",
+              "canonical_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+              "publisher_id": "google_deepmind",
+              "publisher_group_id": "google",
+              "source_name": "Google DeepMind",
+              "trust_tier": 1,
+              "is_official": true,
+              "supporting_excerpt": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+              "text_verified": true
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "cluster_29",
+          "canonical_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "publisher_id": "google_deepmind",
+          "publisher_group_id": "google",
+          "source_name": "Google DeepMind",
+          "trust_tier": 1,
+          "is_official": true,
+          "supporting_excerpt": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+          "text_verified": true
+        }
+      ],
+      "what_happened": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+      "what_changed": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Google.",
+      "reported_facts": [
+        "Official development released and documented by Google DeepMind."
+      ],
+      "potential_impact": "Analytical Projection: Developments from Google may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "category": "Frontier Models",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "who_affected": "Developers, Enterprise Decision Makers",
+      "source": "Google DeepMind",
+      "tier": "Official Lab",
+      "status": "official_claim",
+      "evidence_article_ids": [
+        "cluster_29"
+      ],
+      "evidence_urls": [
+        "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+      ],
+      "topic": "Frontier Models",
+      "company": "google",
+      "reading_time": "6 min read",
+      "audience_pills": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "audience_impact": {
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Google."
+      },
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Google.",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "key_points": [
+        "Strategic development announced in Frontier Models."
+      ],
+      "detailed_analysis": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "image_alt": "Visual representation for Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     }
   ],
@@ -907,7 +769,7 @@
       "is_official": true,
       "published": "Dec 18, 11:30 UTC",
       "published_at": "2026-12-18T11:30:00+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
@@ -948,125 +810,6 @@
       ],
       "first_published_at": "2026-12-18T11:30:00+00:00",
       "latest_updated_at": "2026-12-18T11:30:00+00:00",
-      "eligible_for_top_developments": true,
-      "eligible_for_briefing": true,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_3",
-      "article_id": "cluster_3",
-      "article_url": "articles/cluster_3.json",
-      "publisher_id": "openai",
-      "publisher_group_id": "openai",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "impact_level": "Breakthrough",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "one_liner": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "We\u2019re introducing GPT\u2011Live\u20111.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
-      "ai_what_happened": "Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text.",
-      "ai_key_details": [
-        "For example, you can point your camera at furniture you\u2019re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.",
-        "You\u2019re always in control of what ChatGPT sees \u2013 the camera is only active when you turn on live video to ask questions about the world around you.",
-        "GPT\u2011Live\u20111.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android.",
-        "GPT\u2011Live\u20111.2 Quip is the default voice model for Free and Go users in ChatGPT."
-      ],
-      "ai_why_it_matters": "It also powers voice in Codex and calls with your dot.",
-      "ai_technical_breakdown": "Developers can now use GPT\u2011Live\u20111.2 in the OpenAI API, including full-duplex video capabilities.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate GPT-Live-1.2 with full-duplex video capabilities from OpenAI News directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
-      },
-      "ai_whats_new": "You can also share your phone screen with ChatGPT and talk through what\u2019s currently visible, like a car insurance form you\u2019re filling out or finding your way around a new app.",
-      "ai_key_takeaways": [
-        "It brings better intelligence than GPT\u2011Live\u20111.1 alongside improved audio perception and instruction following to our most accessible plans.",
-        "We\u2019re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.",
-        "We\u2019re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English\u2014bringing the total number of API voices you can choose to 40."
-      ],
-      "ai_limitations": "Hardware & infrastructure bounds: Realized cluster throughput depends on datacenter thermal limits, memory bandwidth, and interconnect topology.",
-      "original_source_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "word_count": 1509,
-      "extraction_status": "cached",
-      "content_hash": "72675dfaa55e35bf",
-      "extracted_content": {
-        "headline": "Introducing GPT-Live-1.2 with full-duplex video",
-        "word_count": 1509,
-        "reading_time": "7 min read",
-        "extraction_status": "cached",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
-        "It can see what you share while listening and responding to you in real time."
-      ],
-      "what_changed": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.9,
-      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
-      "topic": "Frontier Models",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Dec 18, 08:00 UTC",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-      "image_alt": "Visual representation for Introducing GPT-Live-1.2 with full-duplex video",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "openai",
-      "reading_time": "7 min read",
-      "key_points": [
-        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
-        "It can see what you share while listening and responding to you in real time."
-      ],
-      "detailed_analysis": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.\n\nIt can see what you share while listening and responding to you in real time.",
-      "audience_impact": {
-        "target": "For developers",
-        "impact": "Expands programmatic API endpoints and tooling integrations available for Openai."
-      },
-      "target_audience": "For developers",
-      "audience_impact_statement": "Expands programmatic API endpoints and tooling integrations available for Openai.",
-      "importance_score": 90,
-      "relevance_score": 95,
-      "freshness_score": 50,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 86.8,
-      "overall_score": 86.8,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "first_published_at": "2026-12-18T08:00:00+00:00",
-      "latest_updated_at": "2026-12-18T08:00:00+00:00",
       "eligible_for_top_developments": true,
       "eligible_for_briefing": true,
       "related_sources": [],
@@ -1140,7 +883,7 @@
       "is_official": true,
       "published": "Dec 18, 19:10 UTC",
       "published_at": "2026-12-18T19:10:24+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -1213,9 +956,9 @@
       "covered_by_sources_count": 3
     },
     {
-      "id": "cluster_73",
-      "article_id": "cluster_73",
-      "article_url": "articles/cluster_73.json",
+      "id": "cluster_72",
+      "article_id": "cluster_72",
+      "article_url": "articles/cluster_72.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "security_vulnerability",
@@ -1280,7 +1023,7 @@
       "is_official": false,
       "published": "Dec 20, 10:00 UTC",
       "published_at": "2026-12-20T10:00:20+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
       "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
@@ -1303,7 +1046,7 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for frontier AI.",
       "importance_score": 80,
       "relevance_score": 95,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1396,7 +1139,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1512,7 +1255,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
       "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
@@ -1628,7 +1371,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -1686,6 +1429,125 @@
         }
       ],
       "covered_by_sources_count": 2
+    },
+    {
+      "id": "cluster_3",
+      "article_id": "cluster_3",
+      "article_url": "articles/cluster_3.json",
+      "publisher_id": "openai",
+      "publisher_group_id": "openai",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "impact_level": "Breakthrough",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "one_liner": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "We\u2019re introducing GPT\u2011Live\u20111.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
+      "ai_what_happened": "Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text.",
+      "ai_key_details": [
+        "For example, you can point your camera at furniture you\u2019re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.",
+        "You\u2019re always in control of what ChatGPT sees \u2013 the camera is only active when you turn on live video to ask questions about the world around you.",
+        "GPT\u2011Live\u20111.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android.",
+        "GPT\u2011Live\u20111.2 Quip is the default voice model for Free and Go users in ChatGPT."
+      ],
+      "ai_why_it_matters": "It also powers voice in Codex and calls with your dot.",
+      "ai_technical_breakdown": "Developers can now use GPT\u2011Live\u20111.2 in the OpenAI API, including full-duplex video capabilities.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate GPT-Live-1.2 with full-duplex video capabilities from OpenAI News directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
+      },
+      "ai_whats_new": "You can also share your phone screen with ChatGPT and talk through what\u2019s currently visible, like a car insurance form you\u2019re filling out or finding your way around a new app.",
+      "ai_key_takeaways": [
+        "It brings better intelligence than GPT\u2011Live\u20111.1 alongside improved audio perception and instruction following to our most accessible plans.",
+        "We\u2019re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.",
+        "We\u2019re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English\u2014bringing the total number of API voices you can choose to 40."
+      ],
+      "ai_limitations": "Hardware & infrastructure bounds: Realized cluster throughput depends on datacenter thermal limits, memory bandwidth, and interconnect topology.",
+      "original_source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "word_count": 1509,
+      "extraction_status": "cached",
+      "content_hash": "72675dfaa55e35bf",
+      "extracted_content": {
+        "headline": "Introducing GPT-Live-1.2 with full-duplex video",
+        "word_count": 1509,
+        "reading_time": "7 min read",
+        "extraction_status": "cached",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+        "It can see what you share while listening and responding to you in real time."
+      ],
+      "what_changed": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "Frontier Models",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "topic": "Frontier Models",
+      "source": "OpenAI News",
+      "tier": "Official Lab",
+      "trust_tier": 1,
+      "is_official": true,
+      "published": "Dec 18, 08:00 UTC",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "image_alt": "Visual representation for Introducing GPT-Live-1.2 with full-duplex video",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "openai",
+      "reading_time": "7 min read",
+      "key_points": [
+        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+        "It can see what you share while listening and responding to you in real time."
+      ],
+      "detailed_analysis": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.\n\nIt can see what you share while listening and responding to you in real time.",
+      "audience_impact": {
+        "target": "For developers",
+        "impact": "Expands programmatic API endpoints and tooling integrations available for Openai."
+      },
+      "target_audience": "For developers",
+      "audience_impact_statement": "Expands programmatic API endpoints and tooling integrations available for Openai.",
+      "importance_score": 90,
+      "relevance_score": 95,
+      "freshness_score": 25,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 100,
+      "confidence_score": 100,
+      "pulse_score": 86.8,
+      "overall_score": 86.8,
+      "confidence_label": "high",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
+      "first_published_at": "2026-12-18T08:00:00+00:00",
+      "latest_updated_at": "2026-12-18T08:00:00+00:00",
+      "eligible_for_top_developments": true,
+      "eligible_for_briefing": true,
+      "related_sources": [],
+      "covered_by_sources_count": 1
     },
     {
       "id": "cluster_5",
@@ -1757,7 +1619,7 @@
       "is_official": true,
       "published": "Dec 18, 00:00 UTC",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://openai.com/index/market-beyond-your-means",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
@@ -1874,7 +1736,7 @@
       "is_official": true,
       "published": "Dec 16, 20:03 UTC",
       "published_at": "2026-12-16T20:03:38+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
@@ -2013,7 +1875,7 @@
       "is_official": true,
       "published": "Dec 17, 21:02 UTC",
       "published_at": "2026-12-17T21:02:54+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2128,7 +1990,7 @@
       "is_official": true,
       "published": "Dec 17, 18:31 UTC",
       "published_at": "2026-12-17T18:31:34+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2176,9 +2038,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_53",
-      "article_id": "cluster_53",
-      "article_url": "articles/cluster_53.json",
+      "id": "cluster_52",
+      "article_id": "cluster_52",
+      "article_url": "articles/cluster_52.json",
       "publisher_id": "the_verge",
       "publisher_group_id": "vox_media",
       "article_type": "policy_regulation",
@@ -2243,7 +2105,7 @@
       "is_official": false,
       "published": "Dec 18, 22:37 UTC",
       "published_at": "2026-12-18T22:37:33+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -2359,7 +2221,7 @@
       "is_official": true,
       "published": "Dec 15, 17:53 UTC",
       "published_at": "2026-12-15T17:53:30+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
@@ -2474,7 +2336,7 @@
       "is_official": true,
       "published": "Dec 15, 18:01 UTC",
       "published_at": "2026-12-15T18:01:30+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
@@ -2590,7 +2452,7 @@
       "is_official": true,
       "published": "Dec 17, 16:02 UTC",
       "published_at": "2026-12-17T16:02:12+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2704,7 +2566,7 @@
       "is_official": true,
       "published": "Dec 16, 20:36 UTC",
       "published_at": "2026-12-16T20:36:31+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2825,7 +2687,7 @@
       "is_official": true,
       "published": "Dec 18, 00:00 UTC",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://openai.com/index/faster-inference-with-etched",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
@@ -2942,7 +2804,7 @@
       "is_official": true,
       "published": "Dec 17, 17:00 UTC",
       "published_at": "2026-12-17T17:00:00+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://openai.com/index/global-post-election-report",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
@@ -3059,7 +2921,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3173,7 +3035,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3220,9 +3082,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_64",
-      "article_id": "cluster_64",
-      "article_url": "articles/cluster_64.json",
+      "id": "cluster_63",
+      "article_id": "cluster_63",
+      "article_url": "articles/cluster_63.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
@@ -3287,7 +3149,7 @@
       "is_official": false,
       "published": "Dec 20, 16:38 UTC",
       "published_at": "2026-12-20T16:38:16+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
       "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense",
       "image": "https://images.unsplash.com/photo-1633419461186-7d40a38105ec?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1633419461186-7d40a38105ec?auto=format&fit=crop&w=1200&q=80",
@@ -3333,114 +3195,112 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_48",
-      "article_id": "cluster_48",
-      "article_url": "articles/cluster_48.json",
-      "publisher_id": "huggingface",
-      "publisher_group_id": "huggingface",
-      "article_type": "research_paper",
-      "signal_badge": "Research Paper",
+      "id": "cluster_59",
+      "article_id": "cluster_59",
+      "article_url": "articles/cluster_59.json",
+      "publisher_id": "techcrunch",
+      "publisher_group_id": "techcrunch",
+      "article_type": "opinion_commentary",
+      "signal_badge": "Analysis & Opinion",
       "impact_level": "Notable",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "one_liner": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters.",
-      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters.",
+      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+      "one_liner": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters.",
-      "ai_what_happened": "Hugging Face Blog published verified documentation on Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters.",
+      "ai_overview": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "ai_what_happened": "TechCrunch AI published verified documentation on Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?.",
       "ai_key_details": [
-        "Primary documentation verified from Hugging Face Blog."
+        "Primary documentation verified from TechCrunch AI."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters from Hugging Face Blog.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by Hugging Face Blog for Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors? from TechCrunch AI.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by TechCrunch AI for Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters capabilities from Hugging Face Blog directly into technical workflows.",
+        "Developers": "Enables engineers to integrate Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors? capabilities from TechCrunch AI directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by Hugging Face Blog."
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by TechCrunch AI."
       },
-      "ai_whats_new": "Delivers Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters as documented in verified primary release notes from Hugging Face Blog.",
+      "ai_whats_new": "Delivers Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors? as documented in verified primary release notes from TechCrunch AI.",
       "ai_key_takeaways": [
         "Verified development tracked in Frontier Models.",
-        "Primary documentation available from Hugging Face Blog."
+        "Primary documentation available from TechCrunch AI."
       ],
-      "ai_limitations": "Preprint & open research status: Technical claims and evaluation baselines from Hugging Face Blog have not completed formal peer review or broad independent reproduction.",
-      "original_source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "word_count": 12,
+      "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by TechCrunch AI; awaiting further vendor confirmation or technical documentation.",
+      "original_source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "word_count": 9,
       "extraction_status": "fallback_summary",
       "content_hash": "",
       "extracted_content": {
-        "headline": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "word_count": 12,
+        "headline": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+        "word_count": 9,
         "reading_time": "1 min read",
         "extraction_status": "fallback_summary",
-        "sections_count": 1
+        "sections_count": 0
       },
       "reported_facts": [
-        "Official development released and documented by Hugging Face Blog."
+        "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "Official development released and documented by TechCrunch AI."
       ],
-      "what_changed": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Nvidia.",
+      "what_changed": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Analytical Projection: Developments from Nvidia may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
       "category": "Frontier Models",
-      "category_confidence": 0.9,
-      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
       "topic": "Frontier Models",
-      "source": "Hugging Face Blog",
-      "tier": "Open Research",
-      "trust_tier": 3,
-      "is_official": true,
-      "published": "Dec 18, 05:00 UTC",
-      "published_at": "2026-12-18T05:00:13+00:00",
-      "last_fetched_at": "2026-12-21T02:16:44.958240+00:00",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source": "TechCrunch AI",
+      "tier": "Independent Journalism",
+      "trust_tier": 2,
+      "is_official": false,
+      "published": "Dec 19, 20:05 UTC",
+      "published_at": "2026-12-19T20:05:57+00:00",
+      "last_fetched_at": "2026-12-21T09:16:14.369462+00:00",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
       "image_type": "official_asset",
-      "image_credit": "Nvidia announcement visual",
+      "image_credit": "Anthropic announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "nvidia",
+      "company": "anthropic",
       "reading_time": "1 min read",
       "key_points": [
-        "Strategic development announced in Frontier Models."
+        "Anthropic said, \"We expect this approach to be unpopular.\""
       ],
-      "detailed_analysis": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters.",
+      "detailed_analysis": "Anthropic said, \"We expect this approach to be unpopular.\"",
       "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Nvidia workflows."
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Anthropic."
       },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Nvidia workflows.",
-      "importance_score": 45,
-      "relevance_score": 95,
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Anthropic.",
+      "importance_score": 50,
+      "relevance_score": 70,
       "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 57.9,
-      "overall_score": 57.9,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
+      "source_quality_score": 85,
+      "confidence_score": 85,
+      "pulse_score": 49.0,
+      "overall_score": 49.0,
+      "confidence_label": "medium",
+      "evidence_status": "single_source",
+      "evidence_label": "Single-Source Report",
       "independent_source_count": 1,
       "independent_publisher_count": 1,
       "score_reasons": [
-        "+ Empirical research preprint / benchmark evaluation (+15 impact)",
-        "- Routine uncorroborated preprint without verifiable breakthrough signals (-20 research quality)",
-        "+ Official primary lab source (100 authority)",
-        "- [uncorroborated_arxiv_cap] Single-source routine research preprint capped at 64.0 ceiling"
+        "+ Independent technology journalism desk (85 authority)"
       ],
-      "first_published_at": "2026-12-18T05:00:13+00:00",
-      "latest_updated_at": "2026-12-18T05:00:13+00:00",
+      "first_published_at": "2026-12-19T20:05:57+00:00",
+      "latest_updated_at": "2026-12-19T20:05:57+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -3449,40 +3309,6 @@
   ],
   "trending": [],
   "pulse_items": [
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "topic": "Frontier Models",
-      "category": "Frontier Models",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "company": "openai",
-      "published": "Dec 18, 08:00 UTC",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "first_published_at": "2026-12-18T08:00:00+00:00",
-      "latest_updated_at": "2026-12-18T08:00:00+00:00",
-      "what_happened": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
-      "what_changed": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
-      "one_liner": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.\n\nIt can see what you share while listening and responding to you in real time.",
-      "key_points": [
-        "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
-        "It can see what you share while listening and responding to you in real time."
-      ],
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "audience_impact": {
-        "target": "For developers",
-        "impact": "Expands programmatic API endpoints and tooling integrations available for Openai."
-      },
-      "target_audience": "For developers",
-      "audience_impact_statement": "Expands programmatic API endpoints and tooling integrations available for Openai.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
-    },
     {
       "title": "Introducing GLM 5.4 on Amazon Bedrock",
       "topic": "Developer Tools",
@@ -3583,6 +3409,39 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
+    },
+    {
+      "title": "Risk Report Updates",
+      "topic": "Frontier Models",
+      "category": "Frontier Models",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "company": "anthropic",
+      "published": "Recent",
+      "published_at": null,
+      "first_published_at": "Recent",
+      "latest_updated_at": "Recent",
+      "what_happened": "Official news announcement from Anthropic: Risk Report Updates.",
+      "what_changed": "Official news announcement from Anthropic: Risk Report Updates.",
+      "one_liner": "Official news announcement from Anthropic: Risk Report Updates.",
+      "summary": "Official news announcement from Anthropic: Risk Report Updates.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
+      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
+      "detailed_analysis": "Official news announcement from Anthropic: Risk Report Updates.",
+      "key_points": [
+        "Official news announcement from Anthropic: Risk Report Updates."
+      ],
+      "link": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic Official News",
+      "tier": "Official Lab",
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
+      "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+      "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
     }
   ],
   "developer_trends": [
@@ -3592,8 +3451,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 274909,
-      "forks": 62845,
+      "stars": 275021,
+      "forks": 62878,
       "language": "Python",
       "topics": [
         "ai",
@@ -3604,13 +3463,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 298,
-      "stars_gained_7d": 3017,
+      "stars_gained_24h": 348,
+      "stars_gained_7d": 3129,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+298); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+348); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-21T02:09:37Z",
-      "collected_at": "2026-12-21T02:16:42.467714+00:00"
+      "updated_at": "2026-12-21T09:14:53Z",
+      "collected_at": "2026-12-21T09:16:11.496999+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -3618,8 +3477,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 89704,
-      "forks": 16266,
+      "stars": 89765,
+      "forks": 16273,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -3630,13 +3489,13 @@
         "claude-code"
       ],
       "license": "MIT",
-      "stars_gained_24h": 169,
-      "stars_gained_7d": 1376,
+      "stars_gained_24h": 193,
+      "stars_gained_7d": 1437,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+169); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+193); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
-      "updated_at": "2026-12-21T01:45:39Z",
-      "collected_at": "2026-12-21T02:16:42.467714+00:00"
+      "updated_at": "2026-12-21T09:11:12Z",
+      "collected_at": "2026-12-21T09:16:11.496999+00:00"
     },
     {
       "repository": "ZhuLinsen/daily_stock_analysis",
@@ -3644,8 +3503,8 @@
       "owner": "ZhuLinsen",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 77749,
-      "forks": 60213,
+      "stars": 77780,
+      "forks": 60233,
       "language": "Python",
       "topics": [
         "a-stock",
@@ -3656,13 +3515,13 @@
         "equity-research"
       ],
       "license": "MIT",
-      "stars_gained_24h": 106,
-      "stars_gained_7d": 428,
+      "stars_gained_24h": 103,
+      "stars_gained_7d": 459,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+106); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+103); Active commit activity in the last 24h.",
       "created_at": "2026-01-10T06:43:20Z",
       "updated_at": "2026-12-20T20:35:37Z",
-      "collected_at": "2026-12-21T02:16:42.467714+00:00"
+      "collected_at": "2026-12-21T09:16:11.496999+00:00"
     },
     {
       "repository": "Shubhamsaboo/awesome-llm-apps",
@@ -3670,8 +3529,8 @@
       "owner": "Shubhamsaboo",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 148704,
-      "forks": 21947,
+      "stars": 148735,
+      "forks": 21954,
       "language": "Python",
       "topics": [
         "agents",
@@ -3680,13 +3539,13 @@
         "rag"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 114,
-      "stars_gained_7d": 666,
+      "stars_gained_24h": 117,
+      "stars_gained_7d": 697,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+114); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+117); Active commit activity in the last 24h.",
       "created_at": "2024-04-29T05:30:25Z",
-      "updated_at": "2026-12-20T19:52:46Z",
-      "collected_at": "2026-12-21T02:16:42.467714+00:00"
+      "updated_at": "2026-12-21T08:21:56Z",
+      "collected_at": "2026-12-21T09:16:11.496999+00:00"
     },
     {
       "repository": "morluto/rea",
@@ -3694,8 +3553,8 @@
       "owner": "morluto",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 505717,
-      "forks": 120798,
+      "stars": 506092,
+      "forks": 120847,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -3706,13 +3565,13 @@
         "cpp"
       ],
       "license": "MIT",
-      "stars_gained_24h": 866,
-      "stars_gained_7d": 6914,
+      "stars_gained_24h": 1032,
+      "stars_gained_7d": 7289,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+866); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+1032); Active commit activity in the last 24h.",
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-21T02:15:47Z",
-      "collected_at": "2026-12-21T02:16:42.467714+00:00"
+      "updated_at": "2026-12-21T06:39:09Z",
+      "collected_at": "2026-12-21T09:16:11.496999+00:00"
     },
     {
       "repository": "affaan-m/ECC",
@@ -3720,8 +3579,8 @@
       "owner": "affaan-m",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 325803,
-      "forks": 47618,
+      "stars": 325928,
+      "forks": 47632,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -3732,13 +3591,13 @@
         "llm"
       ],
       "license": "MIT",
-      "stars_gained_24h": 622,
-      "stars_gained_7d": 3221,
+      "stars_gained_24h": 612,
+      "stars_gained_7d": 3346,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+622); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+612); Active commit activity in the last 24h.",
       "created_at": "2026-01-18T00:51:51Z",
-      "updated_at": "2026-12-20T15:03:28Z",
-      "collected_at": "2026-12-21T02:16:42.467714+00:00"
+      "updated_at": "2026-12-21T09:08:21Z",
+      "collected_at": "2026-12-21T09:16:11.496999+00:00"
     },
     {
       "repository": "n8n-io/n8n",
@@ -3746,8 +3605,8 @@
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 214802,
-      "forks": 61907,
+      "stars": 214821,
+      "forks": 61918,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -3758,39 +3617,39 @@
         "development"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 104,
-      "stars_gained_7d": 713,
+      "stars_gained_24h": 102,
+      "stars_gained_7d": 732,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+104); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+102); Active commit activity in the last 24h.",
       "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-21T00:29:40Z",
-      "collected_at": "2026-12-21T02:16:42.467714+00:00"
+      "updated_at": "2026-12-21T09:15:12Z",
+      "collected_at": "2026-12-21T09:16:11.496999+00:00"
     },
     {
-      "repository": "Graphify-Labs/graphify",
-      "name": "graphify",
-      "owner": "Graphify-Labs",
-      "url": "https://github.com/Graphify-Labs/graphify",
-      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 163251,
-      "forks": 15797,
+      "repository": "langgenius/dify",
+      "name": "dify",
+      "owner": "langgenius",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "stars": 163440,
+      "forks": 25913,
       "language": "Python",
       "topics": [
-        "ai-agents",
-        "antigravity",
-        "ast",
-        "claude-code",
-        "code-analysis",
-        "code-search"
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "automation"
       ],
-      "license": "Apache-2.0",
-      "stars_gained_24h": 391,
-      "stars_gained_7d": 2531,
-      "developer_trend_score": 96.0,
-      "score_explanation": "Breakout 24h star growth (+391); Active commit activity in the last 24h.",
-      "created_at": "2026-04-03T15:49:07Z",
-      "updated_at": "2026-12-20T21:13:47Z",
-      "collected_at": "2026-12-21T02:16:42.467714+00:00"
+      "license": "NOASSERTION",
+      "stars_gained_24h": 68,
+      "stars_gained_7d": 414,
+      "developer_trend_score": 96.2,
+      "score_explanation": "Rapid 24h adoption (+68 stars); Active commit activity in the last 24h.",
+      "created_at": "2023-04-12T07:40:24Z",
+      "updated_at": "2026-12-21T09:15:16Z",
+      "collected_at": "2026-12-21T09:16:11.496999+00:00"
     }
   ],
   "source_health_summary": {
@@ -3802,16 +3661,16 @@
     "valid_empty_sources_count": 0,
     "total_articles_received": 1781,
     "rejected_by_relevance_count": 3,
-    "rejected_by_freshness_count": 211,
-    "fresh_articles_accepted_count": 83,
-    "unique_article_count": 83
+    "rejected_by_freshness_count": 212,
+    "fresh_articles_accepted_count": 82,
+    "unique_article_count": 82
   },
   "source_health_details": [
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-21T02:16:19.713162+00:00",
-      "last_success_at": "2026-12-21T02:16:19.713162+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.299019+00:00",
+      "last_success_at": "2026-12-21T09:12:37.299019+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1481,
@@ -3822,8 +3681,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-21T02:16:19.714056+00:00",
-      "last_success_at": "2026-12-21T02:16:19.714056+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.299697+00:00",
+      "last_success_at": "2026-12-21T09:12:37.299697+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 29,
@@ -3834,8 +3693,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-21T02:16:19.714596+00:00",
-      "last_success_at": "2026-12-21T02:16:19.714596+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.300111+00:00",
+      "last_success_at": "2026-12-21T09:12:37.300111+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -3846,8 +3705,8 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-21T02:16:19.715152+00:00",
-      "last_success_at": "2026-12-21T02:16:19.715152+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.300524+00:00",
+      "last_success_at": "2026-12-21T09:12:37.300524+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 1,
@@ -3858,8 +3717,8 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-21T02:16:19.715703+00:00",
-      "last_success_at": "2026-12-21T02:16:19.715703+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.301249+00:00",
+      "last_success_at": "2026-12-21T09:12:37.301249+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 20,
@@ -3870,20 +3729,20 @@
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-21T02:16:19.716542+00:00",
-      "last_success_at": "2026-12-21T02:16:19.716542+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.304014+00:00",
+      "last_success_at": "2026-12-21T09:12:37.304014+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 100,
-      "articles_accepted": 1,
+      "articles_accepted": 0,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-21T02:16:19.721709+00:00",
-      "last_success_at": "2026-12-21T02:16:19.721709+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.306947+00:00",
+      "last_success_at": "2026-12-21T09:12:37.306947+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 10,
@@ -3894,8 +3753,8 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-21T02:16:19.722702+00:00",
-      "last_success_at": "2026-12-21T02:16:19.722702+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.312228+00:00",
+      "last_success_at": "2026-12-21T09:12:37.312228+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -3906,10 +3765,10 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-21T02:16:19.734882+00:00",
-      "last_success_at": "2026-12-21T02:16:19.734882+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.313555+00:00",
+      "last_success_at": "2026-12-21T09:12:37.313555+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 20,
       "articles_accepted": 10,
       "error_type": null,
@@ -3918,8 +3777,8 @@
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-21T02:16:19.735650+00:00",
-      "last_success_at": "2026-12-21T02:16:19.735650+00:00",
+      "last_attempt_at": "2026-12-21T09:12:37.314587+00:00",
+      "last_success_at": "2026-12-21T09:12:37.314587+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 10,
