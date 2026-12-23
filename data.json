@@ -1,16 +1,36 @@
 {
   "schema_version": 2,
   "data_status": "fresh",
-  "generated_at": "2026-12-22T21:33:16.151005+00:00",
-  "last_successful_update": "2026-12-22T21:33:16.151005+00:00",
-  "last_attempt_at": "2026-12-22T21:33:16.151005+00:00",
+  "generated_at": "2026-12-23T01:48:40.098849+00:00",
+  "last_successful_update": "2026-12-23T01:48:40.098849+00:00",
+  "last_attempt_at": "2026-12-23T01:48:40.098849+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
-    "total_developments_today": 77,
-    "last_updated": "2026-12-22T21:33:16.151005+00:00",
-    "briefing_text": "Today's AI developments center on Frontier Models alongside notable updates in AI Agents. Teams are prioritizing benchmark accuracy, automated workflows, and system guardrails.",
+    "total_developments_today": 74,
+    "last_updated": "2026-12-23T01:48:40.098849+00:00",
+    "briefing_text": "Today's AI developments center on AI Agents alongside notable updates in Frontier Models. Teams are prioritizing benchmark accuracy, automated workflows, and system guardrails.",
     "top_developments": [
+      {
+        "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+        "topic": "AI Agents",
+        "category": "AI Agents",
+        "source": "AWS Machine Learning",
+        "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+        "article_type": "open_source_release",
+        "signal_badge": "Open Weights",
+        "what_changed": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+        "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from frontier labs.",
+        "target_audience": "For open-source builders",
+        "impact": "Provides open weights and accessible tools for self-hosted frontier AI implementations.",
+        "score": 92.2,
+        "score_reasons": [
+          "+ Open-weights / open-source capability release (+35 impact)",
+          "+ Demonstrable technical significance: agentic rl (+8 tech)",
+          "+ Official primary lab source (100 authority)",
+          "+ Direct developer actionability / runnable tooling (90 actionability)"
+        ]
+      },
       {
         "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "topic": "Frontier Models",
@@ -23,25 +43,6 @@
         "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from frontier labs.",
         "target_audience": "For everyday users",
         "impact": "Enhances daily workflow speed and conversational assistance powered by frontier AI.",
-        "score": 86.8,
-        "score_reasons": [
-          "+ Frontier foundation model milestone (+40 impact)",
-          "+ Official primary lab source (100 authority)",
-          "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-        ]
-      },
-      {
-        "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
-        "topic": "Frontier Models",
-        "category": "Frontier Models",
-        "source": "AWS Machine Learning",
-        "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
-        "article_type": "frontier_launch",
-        "signal_badge": "Frontier Launch",
-        "what_changed": "Code LLMs do well on languages common in public data and poorly on those that aren't.",
-        "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from frontier labs.",
-        "target_audience": "For enterprise operators",
-        "impact": "Demonstrates practical operational automation and procurement pathways using frontier AI.",
         "score": 86.8,
         "score_reasons": [
           "+ Frontier foundation model milestone (+40 impact)",
@@ -106,6 +107,24 @@
         ]
       },
       {
+        "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+        "topic": "AI Policy",
+        "category": "AI Policy",
+        "source": "The Verge AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "article_type": "policy_regulation",
+        "signal_badge": "Security & Policy",
+        "what_changed": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+        "why_it_matters": "Advances AI Policy capabilities through verified primary disclosures from AWS.",
+        "target_audience": "For businesses & compliance teams",
+        "impact": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing frontier AI deployments.",
+        "score": 70.2,
+        "score_reasons": [
+          "+ Material policy regulation development (+30 impact)",
+          "+ Independent technology journalism desk (85 authority)"
+        ]
+      },
+      {
         "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
         "topic": "AI Policy",
         "category": "AI Policy",
@@ -122,29 +141,30 @@
           "+ Material policy regulation development (+30 impact)",
           "+ Independent technology journalism desk (85 authority)"
         ]
-      },
-      {
-        "title": "How Gemini 4 is helping scientists accelerate their research",
-        "topic": "Frontier Models",
-        "category": "Frontier Models",
-        "source": "Google DeepMind",
-        "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-        "article_type": "frontier_launch",
-        "signal_badge": "Frontier Launch",
-        "what_changed": "How Gemini 4 is helping scientists accelerate their research.",
-        "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from frontier labs.",
-        "target_audience": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by frontier AI.",
-        "score": 89.6,
-        "score_reasons": [
-          "+ Frontier foundation model milestone (+40 impact)",
-          "+ Official primary lab source (100 authority)",
-          "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-        ]
       }
     ]
   },
   "top_developments": [
+    {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "topic": "AI Agents",
+      "category": "AI Agents",
+      "source": "AWS Machine Learning",
+      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "article_type": "open_source_release",
+      "signal_badge": "Open Weights",
+      "what_changed": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from frontier labs.",
+      "target_audience": "For open-source builders",
+      "impact": "Provides open weights and accessible tools for self-hosted frontier AI implementations.",
+      "score": 92.2,
+      "score_reasons": [
+        "+ Open-weights / open-source capability release (+35 impact)",
+        "+ Demonstrable technical significance: agentic rl (+8 tech)",
+        "+ Official primary lab source (100 authority)",
+        "+ Direct developer actionability / runnable tooling (90 actionability)"
+      ]
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "topic": "Frontier Models",
@@ -157,25 +177,6 @@
       "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from frontier labs.",
       "target_audience": "For everyday users",
       "impact": "Enhances daily workflow speed and conversational assistance powered by frontier AI.",
-      "score": 86.8,
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ]
-    },
-    {
-      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
-      "topic": "Frontier Models",
-      "category": "Frontier Models",
-      "source": "AWS Machine Learning",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "what_changed": "Code LLMs do well on languages common in public data and poorly on those that aren't.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from frontier labs.",
-      "target_audience": "For enterprise operators",
-      "impact": "Demonstrates practical operational automation and procurement pathways using frontier AI.",
       "score": 86.8,
       "score_reasons": [
         "+ Frontier foundation model milestone (+40 impact)",
@@ -240,6 +241,24 @@
       ]
     },
     {
+      "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+      "topic": "AI Policy",
+      "category": "AI Policy",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "article_type": "policy_regulation",
+      "signal_badge": "Security & Policy",
+      "what_changed": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+      "why_it_matters": "Advances AI Policy capabilities through verified primary disclosures from AWS.",
+      "target_audience": "For businesses & compliance teams",
+      "impact": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing frontier AI deployments.",
+      "score": 70.2,
+      "score_reasons": [
+        "+ Material policy regulation development (+30 impact)",
+        "+ Independent technology journalism desk (85 authority)"
+      ]
+    },
+    {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "topic": "AI Policy",
       "category": "AI Policy",
@@ -256,40 +275,174 @@
         "+ Material policy regulation development (+30 impact)",
         "+ Independent technology journalism desk (85 authority)"
       ]
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "topic": "Frontier Models",
-      "category": "Frontier Models",
-      "source": "Google DeepMind",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "what_changed": "How Gemini 4 is helping scientists accelerate their research.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from frontier labs.",
-      "target_audience": "For everyday users",
-      "impact": "Enhances daily workflow speed and conversational assistance powered by frontier AI.",
-      "score": 89.6,
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ]
     }
   ],
-  "takeaway": "Leading artificial intelligence developers are expanding frontier model deployments into advanced scientific research while establishing formalized safety frameworks such as mandatory workload safety cases and capability cooldown periods. Simultaneously, pre-release evaluations by frontier labs have surfaced fundamental cryptographic vulnerabilities within existing internet infrastructure, prompting coordinated security disclosures.",
+  "takeaway": "Leading AI laboratories are rapidly expanding agentic models into specialized scientific discovery and high-stakes vertical domains while simultaneously formalizing safety cases and governance oversight. Meanwhile, frontier developers are addressing the practical realities of autonomous agents through hardware co-design, real-time multimodal interaction, and coordinated cryptographic risk disclosure.",
   "trends": [
     {
-      "title": "Anthropic and OpenAI Uncover Pre-existing Cryptographic Weaknesses in Core Internet Infrastructure",
+      "title": "Frontier AI Systems Target Scientific Research and Decades-Old Physics Problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "trend_type": "emerging_theme",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "theme_relationship": "Multiple frontier AI labs are deploying specialized models and agentic platforms to accelerate domain-specific scientific workflows and solve longstanding research problems.",
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "Physicists used OpenAI's GPT-Ada, released via the Voyager program, to make progress on longstanding problems in the field.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_d5a387028136",
+              "canonical_url": "https://openai.com/index/gpt-ada-physics",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
+              "text_verified": false
+            },
+            {
+              "article_id": "art_openai_news_00044eaee0ca",
+              "canonical_url": "https://openai.com/index/voyager",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+              "text_verified": true
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "DeepMind is empowering scientific research through Gemini 4 integrated into the Google Antigravity agent platform.",
+          "evidence": [
+            {
+              "article_id": "art_deepmind_blog_ac918701bf22",
+              "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+              "publisher_id": "google_deepmind",
+              "publisher_group_id": "google",
+              "source_name": "Google DeepMind",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_openai_news_d5a387028136",
+          "canonical_url": "https://openai.com/index/gpt-ada-physics",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_openai_news_00044eaee0ca",
+          "canonical_url": "https://openai.com/index/voyager",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "text_verified": true
+        },
+        {
+          "article_id": "art_deepmind_blog_ac918701bf22",
+          "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+          "publisher_id": "google_deepmind",
+          "publisher_group_id": "google",
+          "source_name": "Google DeepMind",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "OpenAI launched Voyager featuring GPT-Ada to address longstanding physics challenges, while Google DeepMind deployed Gemini 4 via Google Antigravity to support researchers across scientific disciplines.",
+      "what_changed": "OpenAI launched Voyager featuring GPT-Ada to address longstanding physics challenges, while Google DeepMind deployed Gemini 4 via Google Antigravity to support researchers across scientific disciplines.",
+      "why_it_matters": "AI capabilities are transitioning from general-purpose text assistance toward structured research agents capable of tackling complex, specialized mathematical and scientific domains.",
+      "who_affected": "AI Practitioners",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "source": "OpenAI and Google DeepMind Official Announcements",
+      "tier": "Official Lab",
+      "status": "emerging_theme",
+      "evidence_article_ids": [
+        "art_openai_news_d5a387028136",
+        "art_openai_news_00044eaee0ca",
+        "art_deepmind_blog_ac918701bf22"
+      ],
+      "evidence_urls": [
+        "https://openai.com/index/gpt-ada-physics",
+        "https://openai.com/index/voyager",
+        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
+      ],
+      "topic": "Frontier Models",
+      "company": "openai",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Ai Practitioners"
+      ],
+      "audience_impact": {
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
+      },
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 3,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
+      "independent_source_count": 1,
+      "key_points": [
+        "OpenAI launched Voyager featuring GPT-Ada to address longstanding physics challenges, while Google DeepMind deployed Gemini 4 via Google Antigravity to support researchers across scientific disciplines.",
+        "AI capabilities are transitioning from general-purpose text assistance toward structured research agents capable of tackling complex, specialized mathematical and scientific domains."
+      ],
+      "detailed_analysis": "OpenAI launched Voyager featuring GPT-Ada to address longstanding physics challenges, while Google DeepMind deployed Gemini 4 via Google Antigravity to support researchers across scientific disciplines.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Frontier AI Systems Target Scientific Research and Decades-Old Physics Problems",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Anthropic and OpenAI Jointly Report Pre-Existing Cryptographic Weaknesses",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "trend_type": "single_development",
       "article_type": "security_vulnerability",
       "signal_badge": "Security & Policy",
-      "theme_relationship": "None",
+      "theme_relationship": null,
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Anthropic and OpenAI researchers identified vulnerabilities in internet cryptography mathematics while testing unreleased models and reported them.",
+          "text": "Evaluations of unreleased frontier models uncovered pre-existing weaknesses in internet cryptography mathematics without impacting post-quantum standards.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_f33736d5d378",
@@ -300,7 +453,7 @@
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
               "text_verified": false
             }
           ],
@@ -318,14 +471,14 @@
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
           "text_verified": false
         }
       ],
-      "what_happened": "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in standard internet encryption while evaluating unreleased frontier models.",
-      "what_changed": "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in standard internet encryption while evaluating unreleased frontier models.",
-      "why_it_matters": "While the weaknesses pose no immediate threat and do not impact NIST post-quantum standards, they underscore the expanding analytical power of advanced models to discover foundational flaws in critical digital infrastructure.",
-      "who_affected": "Enterprises, Developers, and AI Practitioners",
+      "what_happened": "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in foundational internet cryptography during the evaluation of unreleased models and reported them responsibly.",
+      "what_changed": "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in foundational internet cryptography during the evaluation of unreleased models and reported them responsibly.",
+      "why_it_matters": "Advanced model evaluations are actively detecting structural mathematical flaws in external security infrastructure, reinforcing the necessity of responsible disclosure frameworks.",
+      "who_affected": "Enterprises",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
@@ -347,9 +500,7 @@
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Enterprises",
-        "Developers",
-        "Ai Practitioners"
+        "Enterprises"
       ],
       "audience_impact": {
         "target": "For businesses & compliance teams",
@@ -363,182 +514,28 @@
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in standard internet encryption while evaluating unreleased frontier models.",
-        "While the weaknesses pose no immediate threat and do not impact NIST post-quantum standards, they underscore the expanding analytical power of advanced models to discover foundational flaws in critical digital infrastructure."
+        "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in foundational internet cryptography during the evaluation of unreleased models and reported them responsibly.",
+        "Advanced model evaluations are actively detecting structural mathematical flaws in external security infrastructure, reinforcing the necessity of responsible disclosure frameworks."
       ],
-      "detailed_analysis": "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in standard internet encryption while evaluating unreleased frontier models.",
+      "detailed_analysis": "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in foundational internet cryptography during the evaluation of unreleased models and reported them responsibly.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic and OpenAI Uncover Pre-existing Cryptographic Weaknesses in Core Internet Infrastructure",
+      "image_alt": "Visual representation for Anthropic and OpenAI Jointly Report Pre-Existing Cryptographic Weaknesses",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Frontier AI Deployments Target Decades-Old Problems in Scientific Research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-      "trend_type": "emerging_theme",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "theme_relationship": "Both Google DeepMind and OpenAI are directing next-generation models and agentic platforms toward solving longstanding challenges in empirical science and theoretical physics.",
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Google DeepMind aims to empower scientists through Gemini models deployed within its Antigravity AI agent platform.",
-          "evidence": [
-            {
-              "article_id": "art_deepmind_blog_ac918701bf22",
-              "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-              "publisher_id": "google_deepmind",
-              "publisher_group_id": "google",
-              "source_name": "Google DeepMind",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "OpenAI launched Voyager to give researchers access to frontier models, with physicists leveraging GPT-Ada to make progress on longstanding problems.",
-          "evidence": [
-            {
-              "article_id": "art_openai_news_00044eaee0ca",
-              "canonical_url": "https://openai.com/index/voyager",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-              "text_verified": true
-            },
-            {
-              "article_id": "art_openai_news_d5a387028136",
-              "canonical_url": "https://openai.com/index/gpt-ada-physics",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "art_deepmind_blog_ac918701bf22",
-          "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-          "publisher_id": "google_deepmind",
-          "publisher_group_id": "google",
-          "source_name": "Google DeepMind",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_openai_news_00044eaee0ca",
-          "canonical_url": "https://openai.com/index/voyager",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "text_verified": true
-        },
-        {
-          "article_id": "art_openai_news_d5a387028136",
-          "canonical_url": "https://openai.com/index/gpt-ada-physics",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
-          "text_verified": false
-        }
-      ],
-      "what_happened": "Google DeepMind deployed Gemini 4 on its Antigravity agent platform for scientists, while OpenAI launched the Voyager program featuring GPT-Ada to assist physicists with decades-old problems.",
-      "what_changed": "Google DeepMind deployed Gemini 4 on its Antigravity agent platform for scientists, while OpenAI launched the Voyager program featuring GPT-Ada to assist physicists with decades-old problems.",
-      "why_it_matters": "Agent-mediated workflows and dedicated frontier models are transitioning from general-purpose assistants into specialized tooling capable of accelerating complex scientific breakthroughs.",
-      "who_affected": "AI Practitioners and Enterprises",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Impacts roadmap decisions across AI Agents.",
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "source": "Google DeepMind and OpenAI News",
-      "tier": "Official Lab",
-      "status": "emerging_theme",
-      "evidence_article_ids": [
-        "art_deepmind_blog_ac918701bf22",
-        "art_openai_news_00044eaee0ca",
-        "art_openai_news_d5a387028136"
-      ],
-      "evidence_urls": [
-        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-        "https://openai.com/index/voyager",
-        "https://openai.com/index/gpt-ada-physics"
-      ],
-      "topic": "AI Agents",
-      "company": "openai",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Ai Practitioners",
-        "Enterprises"
-      ],
-      "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
-      },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 3,
-      "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
-      "independent_source_count": 1,
-      "key_points": [
-        "Google DeepMind deployed Gemini 4 on its Antigravity agent platform for scientists, while OpenAI launched the Voyager program featuring GPT-Ada to assist physicists with decades-old problems.",
-        "Agent-mediated workflows and dedicated frontier models are transitioning from general-purpose assistants into specialized tooling capable of accelerating complex scientific breakthroughs."
-      ],
-      "detailed_analysis": "Google DeepMind deployed Gemini 4 on its Antigravity agent platform for scientists, while OpenAI launched the Voyager program featuring GPT-Ada to assist physicists with decades-old problems.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Frontier AI Deployments Target Decades-Old Problems in Scientific Research",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Frontier Labs Implement Formal Operational Guardrails and Development Cooldowns",
+      "title": "Institutional AI Governance Advances Through Mandatory Safety Cases and Updated Constitutions",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "trend_type": "emerging_theme",
       "article_type": "policy_regulation",
       "signal_badge": "Security & Policy",
-      "theme_relationship": "OpenAI and Anthropic are establishing structural self-governance policies to retain human oversight and contain potential risks during the training and deployment of increasingly autonomous models.",
+      "theme_relationship": "Leading developers are formalizing oversight frameworks and behavioral constitutions as agent autonomy increases and research models undergo scaling.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "OpenAI requires an approved safety case for every research job involving inference before execution.",
+          "text": "OpenAI mandates approved safety cases for every research job involving inference before execution.",
           "evidence": [
             {
               "article_id": "art_openai_news_2a888c4b8849",
@@ -558,18 +555,18 @@
         },
         {
           "claim_id": "claim_2",
-          "text": "Anthropic piloted a 14-day waiting period during which new frontier models can only be utilized for safety research rather than capability advances.",
+          "text": "Anthropic updated Claude's constitution to manage risks stemming from increased model autonomy in unforeseen contexts.",
           "evidence": [
             {
-              "article_id": "art_anthropic_news_b6f2d933614f",
-              "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+              "article_id": "art_anthropic_news_95e546991465",
+              "canonical_url": "https://www.anthropic.com/news/updating-claudes-constitution",
               "publisher_id": "anthropic",
               "publisher_group_id": "anthropic",
               "source_name": "Anthropic Official News",
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
+              "supporting_excerpt": "Claude is becoming more capable and working with more autonomy, including in situations we can\u2019t anticipate and on tasks humans may not always check. This makes Claude\u2019s character all the more important.",
               "text_verified": false
             }
           ],
@@ -591,47 +588,46 @@
           "text_verified": false
         },
         {
-          "article_id": "art_anthropic_news_b6f2d933614f",
-          "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "article_id": "art_anthropic_news_95e546991465",
+          "canonical_url": "https://www.anthropic.com/news/updating-claudes-constitution",
           "publisher_id": "anthropic",
           "publisher_group_id": "anthropic",
           "source_name": "Anthropic Official News",
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
+          "supporting_excerpt": "Claude is becoming more capable and working with more autonomy, including in situations we can\u2019t anticipate and on tasks humans may not always check. This makes Claude\u2019s character all the more important.",
           "text_verified": false
         }
       ],
-      "what_happened": "OpenAI instituted mandatory safety cases for all research model reasoning workloads, while Anthropic concluded a pilot testing a 14-day speed limit that pauses capabilities research on new frontier models.",
-      "what_changed": "OpenAI instituted mandatory safety cases for all research model reasoning workloads, while Anthropic concluded a pilot testing a 14-day speed limit that pauses capabilities research on new frontier models.",
-      "why_it_matters": "As models gain greater autonomy and technical capability, operational checkpoints are becoming standard internal requirements to ensure monitoring and safety verifications precede full deployment.",
-      "who_affected": "AI Practitioners and Developers",
+      "what_happened": "OpenAI established mandatory safety cases for model reasoning workloads while Anthropic published an updated constitution to guide increasingly autonomous Claude deployments.",
+      "what_changed": "OpenAI established mandatory safety cases for model reasoning workloads while Anthropic published an updated constitution to guide increasingly autonomous Claude deployments.",
+      "why_it_matters": "As models operate with greater autonomy on tasks humans cannot exhaustively monitor, documented safety cases and behavioral constitutions establish concrete governance baselines.",
+      "who_affected": "AI Practitioners",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
       "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
       "source": "OpenAI News and Anthropic Official News",
       "tier": "Official Lab",
       "status": "emerging_theme",
       "evidence_article_ids": [
         "art_openai_news_2a888c4b8849",
-        "art_anthropic_news_b6f2d933614f"
+        "art_anthropic_news_95e546991465"
       ],
       "evidence_urls": [
         "https://openai.com/index/openai-safety-cases-update",
-        "https://www.anthropic.com/news/piloting-a-speed-limit"
+        "https://www.anthropic.com/news/updating-claudes-constitution"
       ],
       "topic": "Frontier Models",
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Ai Practitioners",
-        "Developers"
+        "Ai Practitioners"
       ],
       "audience_impact": {
         "target": "For businesses & compliance teams",
@@ -645,19 +641,537 @@
       "evidence_label": "Emerging Theme (2 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI instituted mandatory safety cases for all research inference workloads, while Anthropic concluded a pilot testing a 14-day speed limit that pauses capabilities research on new frontier models.",
-        "As models gain greater autonomy and technical capability, operational checkpoints are becoming standard internal requirements to ensure monitoring and safety verifications precede full deployment."
+        "OpenAI established mandatory safety cases for inference workloads while Anthropic published an updated constitution to guide increasingly autonomous Claude deployments.",
+        "As models operate with greater autonomy on tasks humans cannot exhaustively monitor, documented safety cases and behavioral constitutions establish concrete governance baselines."
       ],
-      "detailed_analysis": "OpenAI instituted mandatory safety cases for all research inference workloads, while Anthropic concluded a pilot testing a 14-day speed limit that pauses capabilities research on new frontier models.",
+      "detailed_analysis": "OpenAI established mandatory safety cases for inference workloads while Anthropic published an updated constitution to guide increasingly autonomous Claude deployments.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Frontier Labs Implement Formal Operational Guardrails and Development Cooldowns",
+      "image_alt": "Visual representation for Institutional AI Governance Advances Through Mandatory Safety Cases and Updated Constitutions",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "OpenAI Introduces Full-Duplex Multimodal Interaction with GPT-Live-1.2",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "trend_type": "single_development",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "theme_relationship": null,
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "GPT-Live-1.2 incorporates native support for full-duplex video to allow concurrent viewing, listening, and speaking.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_43aa5d408fd1",
+              "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_openai_news_43aa5d408fd1",
+          "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "OpenAI launched GPT-Live-1.2, introducing full-duplex video and speech processing that enables simultaneous listening, speaking, and visual processing.",
+      "what_changed": "OpenAI launched GPT-Live-1.2, introducing full-duplex video and speech processing that enables simultaneous listening, speaking, and visual processing.",
+      "why_it_matters": "Real-time bidirectional video and audio interaction removes turn-taking latency, opening up dynamic use cases like proactive physical coaching and live visual translation.",
+      "who_affected": "Consumers",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "source": "OpenAI News",
+      "tier": "Official Lab",
+      "status": "official_announcement",
+      "evidence_article_ids": [
+        "art_openai_news_43aa5d408fd1"
+      ],
+      "evidence_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "topic": "Frontier Models",
+      "company": "openai",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Consumers"
+      ],
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "key_points": [
+        "OpenAI launched GPT-Live-1.2, introducing full-duplex video and speech processing that enables simultaneous listening, speaking, and visual processing.",
+        "Real-time bidirectional video and audio interaction removes turn-taking latency, opening up dynamic use cases like proactive physical coaching and live visual translation."
+      ],
+      "detailed_analysis": "OpenAI launched GPT-Live-1.2, introducing full-duplex video and speech processing that enables simultaneous listening, speaking, and visual processing.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for OpenAI Introduces Full-Duplex Multimodal Interaction with GPT-Live-1.2",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "AI Enters Production Workflows with Verticalized Models and Agentic RL Optimization",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "trend_type": "emerging_theme",
+      "article_type": "case_study_pr",
+      "signal_badge": "Case Study",
+      "theme_relationship": "Enterprises are operationalizing models via fine-tuned domain variants and automated reinforcement learning feedback loops based on live traces.",
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "OpenAI released GPT-6.3 Astra specifically designed with enhanced reasoning and judgment for financial workflows.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_ab29ee90efda",
+              "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Earlier this month, we released GPT\u20116.3 Astra, which brings significant improvements in financial reasoning and judgment.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "Zuora deployed Claude Sonnet 4.5 and agentic RL via Amazon Bedrock AgentCore and SageMaker AI to triage tenant telemetry anomalies.",
+          "evidence": [
+            {
+              "article_id": "art_aws_ml_blog_0c249e715b4e",
+              "canonical_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+              "publisher_id": "aws",
+              "publisher_group_id": "amazon",
+              "source_name": "AWS Machine Learning",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Zuora\u2019s on-call engineers rely on an AI agent to help triage telemetry anomalies across thousands of customer tenants, so the agent\u2019s incident recall matters most. Zuora powered this agent with Claude Sonnet 4.5 in production.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_openai_news_ab29ee90efda",
+          "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Earlier this month, we released GPT\u20116.3 Astra, which brings significant improvements in financial reasoning and judgment.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_aws_ml_blog_0c249e715b4e",
+          "canonical_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_name": "AWS Machine Learning",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Zuora\u2019s on-call engineers rely on an AI agent to help triage telemetry anomalies across thousands of customer tenants, so the agent\u2019s incident recall matters most. Zuora powered this agent with Claude Sonnet 4.5 in production.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "OpenAI released GPT-6.3 Astra for financial services and specialized marketing tools, while Zuora implemented action-taking reinforcement learning on Amazon Bedrock and SageMaker AI to improve incident recall.",
+      "what_changed": "OpenAI released GPT-6.3 Astra for financial services and specialized marketing tools, while Zuora implemented action-taking reinforcement learning on Amazon Bedrock and SageMaker AI to improve incident recall.",
+      "why_it_matters": "Organizations are moving past generic prompt engineering by deploying models tailored to industry verticals and continually optimizing production telemetry through RL.",
+      "who_affected": "Enterprises",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across AI Agents.",
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "source": "AWS Machine Learning Blog and OpenAI News",
+      "tier": "Official Lab",
+      "status": "emerging_theme",
+      "evidence_article_ids": [
+        "art_openai_news_ab29ee90efda",
+        "art_aws_ml_blog_0c249e715b4e"
+      ],
+      "evidence_urls": [
+        "https://openai.com/index/chatgpt-financial-services-updates",
+        "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai"
+      ],
+      "topic": "AI Agents",
+      "company": "openai",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Enterprises"
+      ],
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 2,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
+      "independent_source_count": 1,
+      "key_points": [
+        "OpenAI released GPT-6.3 Astra for financial services and specialized marketing tools, while Zuora implemented agentic reinforcement learning on Amazon Bedrock and SageMaker AI to improve incident recall.",
+        "Organizations are moving past generic prompt engineering by deploying models tailored to industry verticals and continually optimizing production telemetry through RL."
+      ],
+      "detailed_analysis": "OpenAI released GPT-6.3 Astra for financial services and specialized marketing tools, while Zuora implemented agentic reinforcement learning on Amazon Bedrock and SageMaker AI to improve incident recall.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for AI Enters Production Workflows with Verticalized Models and Agentic RL Optimization",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Automated Inference Silicon Optimization via Frontier Model Engineering",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "trend_type": "single_development",
+      "article_type": "research_paper",
+      "signal_badge": "Research Paper",
+      "theme_relationship": null,
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "OpenAI models were used to automatically develop and optimize inference software for new chip architecture.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_25eb8411add3",
+              "canonical_url": "https://openai.com/index/faster-inference-with-etched",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent fro",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_openai_news_25eb8411add3",
+          "canonical_url": "https://openai.com/index/faster-inference-with-etched",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent fro",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "OpenAI collaborated with Etched to automatically develop and optimize model reasoning kernels for custom silicon architectures lacking existing toolchains.",
+      "what_changed": "OpenAI collaborated with Etched to automatically develop and optimize model reasoning kernels for custom silicon architectures lacking existing toolchains.",
+      "why_it_matters": "Automating kernel development dramatically lowers the engineering overhead and timeline required to bring new AI hardware architectures into production.",
+      "who_affected": "Developers",
+      "affected_stakeholders": [
+        "Infrastructure Architects",
+        "DevOps Engineers",
+        "Hardware Procurement"
+      ],
+      "potential_impact": "Impacts roadmap decisions across AI Infrastructure.",
+      "category": "AI Infrastructure",
+      "category_confidence": 0.92,
+      "category_rationale": "Matched hardware architecture, silicon accelerators, data center systems, or compute energy grid",
+      "source": "OpenAI News",
+      "tier": "Official Lab",
+      "status": "official_announcement",
+      "evidence_article_ids": [
+        "art_openai_news_25eb8411add3"
+      ],
+      "evidence_urls": [
+        "https://openai.com/index/faster-inference-with-etched"
+      ],
+      "topic": "AI Infrastructure",
+      "company": "openai",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Developers"
+      ],
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "key_points": [
+        "OpenAI collaborated with Etched to automatically develop and optimize inference kernels for custom silicon architectures lacking existing toolchains.",
+        "Automating kernel development dramatically lowers the engineering overhead and timeline required to bring new AI hardware architectures into production."
+      ],
+      "detailed_analysis": "OpenAI collaborated with Etched to automatically develop and optimize inference kernels for custom silicon architectures lacking existing toolchains.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Automated Inference Silicon Optimization via Frontier Model Engineering",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
     }
   ],
   "top_stories": [
+    {
+      "id": "cluster_35",
+      "article_id": "cluster_35",
+      "article_url": "articles/cluster_35.json",
+      "publisher_id": "aws",
+      "publisher_group_id": "amazon",
+      "article_type": "open_source_release",
+      "signal_badge": "Open Weights",
+      "impact_level": "Breakthrough",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "one_liner": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "Artificial Intelligence Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI Zuora\u2019s on-call engineers rely on an AI agent to help triage telemetry anomalies across thousands of customer tenants, so the agent\u2019s incident recall matters most. Zuora powered this agent with Claude Sonnet 4.5 in production.",
+      "ai_what_happened": "Zuora wanted to run the same agent on Qwen3.6-27B, an open-weight model, to fit its requirements for model customization.",
+      "ai_key_details": [
+        "Getting there required improving the model for a multi-turn, tool-using agent without human-labeled data, against a live telemetry database that changed every minute.",
+        "In this post, we show the three steps that Zuora took, starting with a replayable mock environment built from production traces.",
+        "In Zuora\u2019s testing, these steps raised P2 incident recall from 55.6% to 95.7% in offline evaluation and from 45.3% to 93.3% in online production evaluation.",
+        "We measure P2 recall rate: the fraction of the Sonnet 4.5 production agent\u2019s P2 incidents that the shadow agent flags as P2, P3, or P4."
+      ],
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI from AWS Machine Learning.",
+      "ai_technical_breakdown": "Next, we used Amazon Bedrock AgentCore, a platform to build, connect, and optimize agents at scale with any framework or model.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI capabilities from AWS Machine Learning directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
+      },
+      "ai_whats_new": "A real SQL engine runs on this snapshot, so new but valid SQL queries also return valid results.",
+      "ai_key_takeaways": [
+        "With AgentCore optimization recommendations (a capability of Amazon Bedrock AgentCore), we improved the agent\u2019s system prompt from traces in AgentCore observability, without any training.",
+        "Finally, we fine-tuned the Qwen3.6-27B model with multi-turn reinforcement learning (RL) in Amazon SageMaker AI, a service to build, train, and deploy machine learning models.",
+        "Zuora\u2019s data stayed within its AWS data boundary, and we didn\u2019t share it with the model provider or use it to train foundation models."
+      ],
+      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
+      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "word_count": 2073,
+      "extraction_status": "extracted",
+      "content_hash": "4f75ebe0321231c7",
+      "extracted_content": {
+        "headline": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+        "word_count": 2073,
+        "reading_time": "10 min read",
+        "extraction_status": "extracted",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+        "Official development released and documented by AWS Machine Learning."
+      ],
+      "what_changed": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Amazon.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "topic": "AI Agents",
+      "source": "AWS Machine Learning",
+      "tier": "Official Lab",
+      "trust_tier": 1,
+      "is_official": true,
+      "published": "Dec 22, 23:26 UTC",
+      "published_at": "2026-12-22T23:26:22+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
+      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22462-featured-image-1121x630.png",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22462-featured-image-1121x630.png",
+      "image_alt": "Visual representation for Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "company": "amazon",
+      "reading_time": "10 min read",
+      "key_points": [
+        "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces."
+      ],
+      "detailed_analysis": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "audience_impact": {
+        "target": "For open-source builders",
+        "impact": "Provides open weights and accessible tools for self-hosted Amazon implementations."
+      },
+      "target_audience": "For open-source builders",
+      "audience_impact_statement": "Provides open weights and accessible tools for self-hosted Amazon implementations.",
+      "importance_score": 85,
+      "relevance_score": 95,
+      "freshness_score": 100,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 100,
+      "confidence_score": 100,
+      "pulse_score": 92.2,
+      "overall_score": 92.2,
+      "confidence_label": "high",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Open-weights / open-source capability release (+35 impact)",
+        "+ Demonstrable technical significance: agentic rl (+8 tech)",
+        "+ Official primary lab source (100 authority)",
+        "+ Direct developer actionability / runnable tooling (90 actionability)"
+      ],
+      "first_published_at": "2026-12-22T23:26:22+00:00",
+      "latest_updated_at": "2026-12-22T23:03:22+00:00",
+      "eligible_for_top_developments": true,
+      "eligible_for_briefing": true,
+      "related_sources": [
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+          "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+          "article_id": "art_aws_ml_blog_2f4cc2419f53",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
+          "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+          "article_id": "art_aws_ml_blog_343d0733ab2f",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+          "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+          "article_id": "art_aws_ml_blog_687caa2cca73",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "article_id": "art_aws_ml_blog_613b562af714",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
+          "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+          "article_id": "art_aws_ml_blog_99843240e3c9",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
+          "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+          "article_id": "art_aws_ml_blog_2f9477e64e56",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
+          "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+          "article_id": "art_aws_ml_blog_35f0a7d7fa03",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        }
+      ],
+      "covered_by_sources_count": 8
+    },
     {
       "id": "cluster_1",
       "article_id": "cluster_1",
@@ -697,13 +1211,13 @@
       "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
       "original_source_url": "https://openai.com/index/chatgpt-financial-services-updates",
       "word_count": 1252,
-      "extraction_status": "extracted",
+      "extraction_status": "cached",
       "content_hash": "4f30b4c53ab13533",
       "extracted_content": {
         "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "word_count": 1252,
         "reading_time": "6 min read",
-        "extraction_status": "extracted",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
@@ -730,7 +1244,7 @@
       "is_official": true,
       "published": "Dec 22, 19:00 UTC",
       "published_at": "2026-12-22T19:00:00+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
@@ -752,7 +1266,7 @@
       "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -827,13 +1341,13 @@
       "ai_limitations": "Hardware & infrastructure bounds: Realized cluster throughput depends on datacenter thermal limits, memory bandwidth, and interconnect topology.",
       "original_source_url": "https://openai.com/index/openai-safety-cases-update",
       "word_count": 2022,
-      "extraction_status": "extracted",
+      "extraction_status": "cached",
       "content_hash": "ec78b1307da4c07d",
       "extracted_content": {
         "headline": "An update on OpenAI\u2019s approach to safety cases",
         "word_count": 2022,
         "reading_time": "10 min read",
-        "extraction_status": "extracted",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
@@ -860,7 +1374,7 @@
       "is_official": true,
       "published": "Dec 22, 12:00 UTC",
       "published_at": "2026-12-22T12:00:00+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
@@ -908,126 +1422,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_3",
-      "article_id": "cluster_3",
-      "article_url": "articles/cluster_3.json",
-      "publisher_id": "openai",
-      "publisher_group_id": "openai",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "impact_level": "Breakthrough",
-      "title": "Opening an OpenAI Office in Canada",
-      "one_liner": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Opening an OpenAI Office in Canada We\u2019re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy. Toronto\u2019s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow.",
-      "ai_what_happened": "Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity.",
-      "ai_key_details": [
-        "\u201cCanada is one of the go-to places today.",
-        "It has exceptional talent and a long history of playing a leading role in AI on the global stage."
-      ],
-      "ai_why_it_matters": "The office opening also builds on our partnership with Creative Destruction Lab(opens in a new window), which gives founders across its global network access to OpenAI credits and technical expertise to help develop and grow their businesses We also partner with Village Media(opens in a new window), a Canadian local news network, to make trusted local information easier to find and support tools like Open Door, which is designed to help people connect with local services such as food assistance, housing and healthcare.",
-      "ai_technical_breakdown": "With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI's investment is a decisive vote of confidence in Ontario's vibrant tech and AI ecosystem.\u201d \u2014Vic Fedeli, Ontario's Minister of Economic Development, Job Creation, and Trade OpenAI\u2019s business in Canada continues to grow, and the country now ranks among our top 10 markets globally for API developers.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Opening an OpenAI Office in Canada capabilities from OpenAI News directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
-      },
-      "ai_whats_new": "We\u2019re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home.",
-      "ai_key_takeaways": [
-        "OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.\u201d \u2014George Osborne, Head of OpenAI for Countries \u201cOpenAI\u2019s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto\u2019s global importance as a centre of AI research and innovation.",
-        "Bringing OpenAI\u2019s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.\u201d \u2014Sonia Sennik, CEO of Creative Destruction Lab \u201cWe are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a global hub for innovation.",
-        "Loblaw(opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves."
-      ],
-      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
-      "original_source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "word_count": 463,
-      "extraction_status": "extracted",
-      "content_hash": "1ad7c8b75eb8d13a",
-      "extracted_content": {
-        "headline": "Opening an OpenAI Office in Canada",
-        "word_count": 463,
-        "reading_time": "2 min read",
-        "extraction_status": "extracted",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "OpenAI is opening an office in Toronto and hiring locally.",
-        "See how Canadian companies use AI to manage inventory and review financial documents."
-      ],
-      "what_changed": "OpenAI is opening an office in Toronto and hiring locally.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "topic": "Frontier Models",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Dec 22, 00:00 UTC",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
-      "image_alt": "Visual representation for Opening an OpenAI Office in Canada",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "openai",
-      "reading_time": "2 min read",
-      "key_points": [
-        "OpenAI is opening an office in Toronto and hiring locally.",
-        "See how Canadian companies use AI to manage inventory and review financial documents."
-      ],
-      "detailed_analysis": "OpenAI is opening an office in Toronto and hiring locally.\n\nSee how Canadian companies use AI to manage inventory and review financial documents.",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
-      "importance_score": 90,
-      "relevance_score": 95,
-      "freshness_score": 70,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 86.8,
-      "overall_score": 86.8,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "first_published_at": "2026-12-22T00:00:00+00:00",
-      "latest_updated_at": "2026-12-22T00:00:00+00:00",
-      "eligible_for_top_developments": true,
-      "eligible_for_briefing": true,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_35",
-      "article_id": "cluster_35",
-      "article_url": "articles/cluster_35.json",
+      "id": "cluster_36",
+      "article_id": "cluster_36",
+      "article_url": "articles/cluster_36.json",
       "publisher_id": "aws",
       "publisher_group_id": "amazon",
       "article_type": "frontier_launch",
@@ -1092,7 +1489,7 @@
       "is_official": true,
       "published": "Dec 22, 19:42 UTC",
       "published_at": "2026-12-22T19:42:53+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -1114,7 +1511,7 @@
       "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using Amazon.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1139,97 +1536,99 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_37",
-      "article_id": "cluster_37",
-      "article_url": "articles/cluster_37.json",
-      "publisher_id": "aws",
-      "publisher_group_id": "amazon",
+      "id": "cluster_3",
+      "article_id": "cluster_3",
+      "article_url": "articles/cluster_3.json",
+      "publisher_id": "openai",
+      "publisher_group_id": "openai",
       "article_type": "frontier_launch",
       "signal_badge": "Frontier Launch",
       "impact_level": "Breakthrough",
-      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-      "one_liner": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
-      "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+      "title": "Opening an OpenAI Office in Canada",
+      "one_liner": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
-      "ai_what_happened": "AWS Machine Learning published verified documentation on Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore.",
+      "ai_overview": "Opening an OpenAI Office in Canada We\u2019re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy. Toronto\u2019s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow.",
+      "ai_what_happened": "Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity.",
       "ai_key_details": [
-        "Primary documentation verified from AWS Machine Learning."
+        "\u201cCanada is one of the go-to places today.",
+        "It has exceptional talent and a long history of playing a leading role in AI on the global stage."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore from AWS Machine Learning.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by AWS Machine Learning for migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "The office opening also builds on our partnership with Creative Destruction Lab(opens in a new window), which gives founders across its global network access to OpenAI credits and technical expertise to help develop and grow their businesses We also partner with Village Media(opens in a new window), a Canadian local news network, to make trusted local information easier to find and support tools like Open Door, which is designed to help people connect with local services such as food assistance, housing and healthcare.",
+      "ai_technical_breakdown": "With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI's investment is a decisive vote of confidence in Ontario's vibrant tech and AI ecosystem.\u201d \u2014Vic Fedeli, Ontario's Minister of Economic Development, Job Creation, and Trade OpenAI\u2019s business in Canada continues to grow, and the country now ranks among our top 10 markets globally for API developers.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore capabilities from AWS Machine Learning directly into technical workflows.",
+        "Developers": "Enables engineers to integrate Opening an OpenAI Office in Canada capabilities from OpenAI News directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by OpenAI News."
       },
-      "ai_whats_new": "Delivers Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore as documented in verified primary release notes from AWS Machine Learning.",
+      "ai_whats_new": "We\u2019re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home.",
       "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from AWS Machine Learning."
+        "OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.\u201d \u2014George Osborne, Head of OpenAI for Countries \u201cOpenAI\u2019s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto\u2019s global importance as a centre of AI research and innovation.",
+        "Bringing OpenAI\u2019s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.\u201d \u2014Sonia Sennik, CEO of Creative Destruction Lab \u201cWe are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a global hub for innovation.",
+        "Loblaw(opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves."
       ],
-      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
-      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
-      "word_count": 40,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
+      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
+      "original_source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "word_count": 463,
+      "extraction_status": "cached",
+      "content_hash": "1ad7c8b75eb8d13a",
       "extracted_content": {
-        "headline": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-        "word_count": 40,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
+        "headline": "Opening an OpenAI Office in Canada",
+        "word_count": 463,
+        "reading_time": "2 min read",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
-        "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations.",
-        "It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores."
+        "OpenAI is opening an office in Toronto and hiring locally.",
+        "See how Canadian companies use AI to manage inventory and review financial documents."
       ],
-      "what_changed": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations.",
-      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Amazon.",
+      "what_changed": "OpenAI is opening an office in Toronto and hiring locally.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
       "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "topic": "AI Agents",
-      "source": "AWS Machine Learning",
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
+      "source": "OpenAI News",
       "tier": "Official Lab",
       "trust_tier": 1,
       "is_official": true,
-      "published": "Dec 22, 16:48 UTC",
-      "published_at": "2026-12-22T16:48:34+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-      "image_type": "official_asset",
-      "image_credit": "Amazon announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
-      "company": "amazon",
-      "reading_time": "1 min read",
+      "published": "Dec 22, 00:00 UTC",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+      "image_alt": "Visual representation for Opening an OpenAI Office in Canada",
+      "image_type": "source_media",
+      "image_credit": "Source publication",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "openai",
+      "reading_time": "2 min read",
       "key_points": [
-        "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations.",
-        "It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores."
+        "OpenAI is opening an office in Toronto and hiring locally.",
+        "See how Canadian companies use AI to manage inventory and review financial documents."
       ],
-      "detailed_analysis": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations.\n\nIt maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+      "detailed_analysis": "OpenAI is opening an office in Toronto and hiring locally.\n\nSee how Canadian companies use AI to manage inventory and review financial documents.",
       "audience_impact": {
         "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Amazon workflows."
+        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
       },
       "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1246,49 +1645,12 @@
         "+ Official primary lab source (100 authority)",
         "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
       ],
-      "first_published_at": "2026-12-22T16:48:34+00:00",
-      "latest_updated_at": "2026-12-21T19:00:09+00:00",
+      "first_published_at": "2026-12-22T00:00:00+00:00",
+      "latest_updated_at": "2026-12-22T00:00:00+00:00",
       "eligible_for_top_developments": true,
       "eligible_for_briefing": true,
-      "related_sources": [
-        {
-          "source_name": "AWS Machine Learning",
-          "source_url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
-          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-          "article_id": "art_aws_ml_blog_613b562af714",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        },
-        {
-          "source_name": "AWS Machine Learning",
-          "source_url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
-          "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-          "article_id": "art_aws_ml_blog_99843240e3c9",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        },
-        {
-          "source_name": "AWS Machine Learning",
-          "source_url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
-          "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-          "article_id": "art_aws_ml_blog_2f9477e64e56",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        }
-      ],
-      "covered_by_sources_count": 4
+      "related_sources": [],
+      "covered_by_sources_count": 1
     },
     {
       "id": "cluster_38",
@@ -1358,7 +1720,7 @@
       "is_official": true,
       "published": "Dec 21, 19:58 UTC",
       "published_at": "2026-12-21T19:58:28+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -1523,7 +1885,7 @@
       "is_official": true,
       "published": "Dec 22, 14:02 UTC",
       "published_at": "2026-12-22T14:02:46+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -1570,9 +1932,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_74",
-      "article_id": "cluster_74",
-      "article_url": "articles/cluster_74.json",
+      "id": "cluster_71",
+      "article_id": "cluster_71",
+      "article_url": "articles/cluster_71.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "security_vulnerability",
@@ -1637,7 +1999,7 @@
       "is_official": false,
       "published": "Dec 22, 19:11 UTC",
       "published_at": "2026-12-22T19:11:10+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -1660,7 +2022,7 @@
       "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI.",
       "importance_score": 80,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1753,7 +2115,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1869,7 +2231,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -1999,7 +2361,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://www.anthropic.com/news/updating-claudes-constitution",
       "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
       "image_url": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
@@ -2046,9 +2408,122 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_64",
-      "article_id": "cluster_64",
-      "article_url": "articles/cluster_64.json",
+      "id": "cluster_47",
+      "article_id": "cluster_47",
+      "article_url": "articles/cluster_47.json",
+      "publisher_id": "the_verge",
+      "publisher_group_id": "vox_media",
+      "article_type": "policy_regulation",
+      "signal_badge": "Security & Policy",
+      "impact_level": "Notable",
+      "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+      "one_liner": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+      "ai_what_happened": "The Verge AI published verified documentation on Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature.",
+      "ai_key_details": [
+        "Primary documentation verified from The Verge AI."
+      ],
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature from The Verge AI.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Verge AI for Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature capabilities from The Verge AI directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Verge AI."
+      },
+      "ai_whats_new": "Delivers Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature as documented in verified primary release notes from The Verge AI.",
+      "ai_key_takeaways": [
+        "Verified development tracked in Frontier Models.",
+        "Primary documentation available from The Verge AI."
+      ],
+      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
+      "original_source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "word_count": 36,
+      "extraction_status": "fallback_summary",
+      "content_hash": "",
+      "extracted_content": {
+        "headline": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+        "word_count": 36,
+        "reading_time": "1 min read",
+        "extraction_status": "fallback_summary",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+        "Official development released and documented by The Verge AI."
+      ],
+      "what_changed": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+      "why_it_matters": "Advances AI Policy capabilities through verified primary disclosures from Verge.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Verge may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "AI Policy",
+      "category_confidence": 0.95,
+      "category_rationale": "Matched legal proceedings, court ruling, regulatory compliance, environmental impact, or copyright policy",
+      "topic": "AI Policy",
+      "source": "The Verge AI",
+      "tier": "Independent Journalism",
+      "trust_tier": 2,
+      "is_official": false,
+      "published": "Dec 22, 22:54 UTC",
+      "published_at": "2026-12-22T22:54:35+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+      "image_type": "category_fallback",
+      "image_credit": "AI Policy curation",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "verge",
+      "reading_time": "1 min read",
+      "key_points": [
+        "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission."
+      ],
+      "detailed_analysis": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+      "audience_impact": {
+        "target": "For businesses & compliance teams",
+        "impact": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing Verge deployments."
+      },
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing Verge deployments.",
+      "importance_score": 80,
+      "relevance_score": 70,
+      "freshness_score": 100,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 85,
+      "confidence_score": 85,
+      "pulse_score": 70.2,
+      "overall_score": 70.2,
+      "confidence_label": "medium",
+      "evidence_status": "single_source",
+      "evidence_label": "Single-Source Report",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Material policy regulation development (+30 impact)",
+        "+ Independent technology journalism desk (85 authority)"
+      ],
+      "first_published_at": "2026-12-22T22:54:35+00:00",
+      "latest_updated_at": "2026-12-22T22:54:35+00:00",
+      "eligible_for_top_developments": false,
+      "eligible_for_briefing": false,
+      "related_sources": [],
+      "covered_by_sources_count": 1
+    },
+    {
+      "id": "cluster_61",
+      "article_id": "cluster_61",
+      "article_url": "articles/cluster_61.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "policy_regulation",
@@ -2113,7 +2588,7 @@
       "is_official": false,
       "published": "Dec 22, 13:33 UTC",
       "published_at": "2026-12-22T13:33:18+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -2159,9 +2634,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_72",
-      "article_id": "cluster_72",
-      "article_url": "articles/cluster_72.json",
+      "id": "cluster_69",
+      "article_id": "cluster_69",
+      "article_url": "articles/cluster_69.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "policy_regulation",
@@ -2226,7 +2701,7 @@
       "is_official": false,
       "published": "Dec 21, 16:42 UTC",
       "published_at": "2026-12-21T16:42:11+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -2286,37 +2761,33 @@
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 Today, we\u2019re introducing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation. Both models share an upgraded foundation from our Gemini 4 Live model \u2014 with warmer, more natural, expressive voices and real-time video and screen understanding.",
-      "ai_what_happened": "They also adopt the new naming system introduced in our Gemini Transcribe 1 release to mark a new era of audio models.",
+      "ai_overview": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+      "ai_what_happened": "Google DeepMind published verified documentation on Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
       "ai_key_details": [
-        "Each model is designed for a distinct role: - Gemini Live 1: The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task completion and smoother narration while thinking and executing multi-step tool calls.",
-        "- Gemini Live Duplex 1: Our first full-duplex model that can see, listen, and talk at the same time \u2014 built as a real-time collaborator that actively listens, chimes in, and reacts live to what you show it.",
-        "Implicit context caching is now supported on both models with a 95% discount on cached input tokens, helping lower costs for long, multi-turn voice agent sessions.",
-        "This fluidity also shows up in the benchmarks: Gemini Live Duplex 1 leads Full-Duplex-Bench v1.5 \u2014 which measures how models handle interruptions, listening cues, and background chatter\u2014with an 88.4% average."
+        "Primary documentation verified from Google DeepMind."
       ],
-      "ai_why_it_matters": "Multilingual task completion on Sierra Tau-Bench 3.0 Voice, where Gemini Live 1 leads frontier voice models with a major jump over our previous release Getting more done with Gemini Live in the Gemini app Gemini Live 1 also powers a major update to Gemini Live in the Gemini app 1 , helping to enable Gemini Live to have more fluid conversations while handling tasks asynchronously, like acting on what you show it, finishing a job after you hang up, and offloading a few to-dos at once.",
-      "ai_technical_breakdown": "Starting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio and build with them via the Live Interactions API.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 from Google DeepMind.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by Google DeepMind for Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
         "Developers": "Enables engineers to integrate Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 capabilities from Google DeepMind directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
         "Researchers": "Provides reproducible methodology and reference capability disclosures documented by Google DeepMind."
       },
-      "ai_whats_new": "Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy.",
+      "ai_whats_new": "Delivers Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 as documented in verified primary release notes from Google DeepMind.",
       "ai_key_takeaways": [
-        "Primarily optimized for English, it also supports 2000+ voices.",
-        "Gemini Live 1 is available today across Gemini Live on mobile in the Gemini app.",
-        "Frontier-level real-time conversation models On the Artificial Analysis Speech-to-Speech Index, which measures audio dialogue models across task completion, reasoning, and human preference, Gemini Live Duplex 1 debuts at #1 overall while Gemini Live 1 climbs to #3."
+        "Verified development tracked in Frontier Models.",
+        "Primary documentation available from Google DeepMind."
       ],
-      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
+      "ai_limitations": "First-party disclosures: Capability metrics reflect vendor-conducted benchmarks; independent third-party reproduction and long-term production validation remain ongoing.",
       "original_source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "word_count": 1343,
-      "extraction_status": "cached",
-      "content_hash": "0e5b069122bf4b30",
+      "word_count": 15,
+      "extraction_status": "fallback_summary",
+      "content_hash": "",
       "extracted_content": {
         "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "word_count": 1343,
-        "reading_time": "6 min read",
-        "extraction_status": "cached",
+        "word_count": 15,
+        "reading_time": "1 min read",
+        "extraction_status": "fallback_summary",
         "sections_count": 1
       },
       "reported_facts": [
@@ -2342,16 +2813,16 @@
       "is_official": true,
       "published": "Dec 16, 20:03 UTC",
       "published_at": "2026-12-16T20:03:38+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_alt": "Visual representation for Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
+      "image_type": "official_asset",
+      "image_credit": "Google announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "company": "google",
-      "reading_time": "6 min read",
+      "reading_time": "1 min read",
       "key_points": [
         "Strategic development announced in Frontier Models."
       ],
@@ -2484,7 +2955,7 @@
       "is_official": true,
       "published": "Dec 15, 17:53 UTC",
       "published_at": "2026-12-15T17:53:30+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
@@ -2604,7 +3075,7 @@
       "is_official": true,
       "published": "Dec 18, 11:30 UTC",
       "published_at": "2026-12-18T11:30:00+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
@@ -2718,7 +3189,7 @@
       "is_official": true,
       "published": "Dec 18, 19:10 UTC",
       "published_at": "2026-12-18T19:10:24+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2759,24 +3230,11 @@
         "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
       ],
       "first_published_at": "2026-12-18T19:10:24+00:00",
-      "latest_updated_at": "2026-12-18T18:17:12+00:00",
+      "latest_updated_at": "2026-12-18T19:10:24+00:00",
       "eligible_for_top_developments": true,
       "eligible_for_briefing": true,
-      "related_sources": [
-        {
-          "source_name": "AWS Machine Learning",
-          "source_url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
-          "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-          "article_id": "art_aws_ml_blog_deb772055656",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        }
-      ],
-      "covered_by_sources_count": 2
+      "related_sources": [],
+      "covered_by_sources_count": 1
     }
   ],
   "dev_radar": [
@@ -2848,7 +3306,7 @@
       "is_official": true,
       "published": "Dec 21, 19:01 UTC",
       "published_at": "2026-12-21T19:01:49+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2963,7 +3421,7 @@
       "is_official": true,
       "published": "Dec 21, 18:55 UTC",
       "published_at": "2026-12-21T18:55:13+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3080,7 +3538,7 @@
       "is_official": true,
       "published": "Dec 21, 18:57 UTC",
       "published_at": "2026-12-21T18:57:41+00:00",
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3194,7 +3652,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3310,7 +3768,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
       "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
@@ -3424,7 +3882,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-22T21:33:16.151005+00:00",
+      "last_fetched_at": "2026-12-23T01:48:40.098849+00:00",
       "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3473,6 +3931,39 @@
   ],
   "trending": [],
   "pulse_items": [
+    {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "topic": "AI Agents",
+      "category": "AI Agents",
+      "article_type": "open_source_release",
+      "signal_badge": "Open Weights",
+      "company": "amazon",
+      "published": "Dec 22, 23:26 UTC",
+      "published_at": "2026-12-22T23:26:22+00:00",
+      "first_published_at": "2026-12-22T23:26:22+00:00",
+      "latest_updated_at": "2026-12-22T23:03:22+00:00",
+      "what_happened": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "what_changed": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "one_liner": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Amazon.",
+      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
+      "detailed_analysis": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces.",
+      "key_points": [
+        "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces."
+      ],
+      "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "source": "AWS Machine Learning",
+      "tier": "Official Lab",
+      "audience_impact": {
+        "target": "For open-source builders",
+        "impact": "Provides open weights and accessible tools for self-hosted Amazon implementations."
+      },
+      "target_audience": "For open-source builders",
+      "audience_impact_statement": "Provides open weights and accessible tools for self-hosted Amazon implementations.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22462-featured-image-1121x630.png",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22462-featured-image-1121x630.png"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "topic": "Frontier Models",
@@ -3541,40 +4032,6 @@
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Opening an OpenAI Office in Canada",
-      "topic": "Frontier Models",
-      "category": "Frontier Models",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "company": "openai",
-      "published": "Dec 22, 00:00 UTC",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "first_published_at": "2026-12-22T00:00:00+00:00",
-      "latest_updated_at": "2026-12-22T00:00:00+00:00",
-      "what_happened": "OpenAI is opening an office in Toronto and hiring locally.",
-      "what_changed": "OpenAI is opening an office in Toronto and hiring locally.",
-      "one_liner": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "OpenAI is opening an office in Toronto and hiring locally.\n\nSee how Canadian companies use AI to manage inventory and review financial documents.",
-      "key_points": [
-        "OpenAI is opening an office in Toronto and hiring locally.",
-        "See how Canadian companies use AI to manage inventory and review financial documents."
-      ],
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI News",
-      "tier": "Official Lab",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
       "topic": "Frontier Models",
       "category": "Frontier Models",
@@ -3615,8 +4072,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 275477,
-      "forks": 63040,
+      "stars": 275520,
+      "forks": 63048,
       "language": "Python",
       "topics": [
         "ai",
@@ -3627,13 +4084,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 313,
-      "stars_gained_7d": 2433,
+      "stars_gained_24h": 296,
+      "stars_gained_7d": 2476,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+313); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+296); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-22T21:32:00Z",
-      "collected_at": "2026-12-22T21:33:13.336010+00:00"
+      "updated_at": "2026-12-23T01:39:04Z",
+      "collected_at": "2026-12-23T01:48:36.899151+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -3641,8 +4098,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 90098,
-      "forks": 16309,
+      "stars": 90119,
+      "forks": 16313,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -3653,13 +4110,13 @@
         "claude-code"
       ],
       "license": "MIT",
-      "stars_gained_24h": 231,
-      "stars_gained_7d": 1324,
+      "stars_gained_24h": 206,
+      "stars_gained_7d": 1345,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+231); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+206); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
-      "updated_at": "2026-12-22T20:33:23Z",
-      "collected_at": "2026-12-22T21:33:13.336010+00:00"
+      "updated_at": "2026-12-23T01:43:52Z",
+      "collected_at": "2026-12-23T01:48:36.899151+00:00"
     },
     {
       "repository": "ZhuLinsen/daily_stock_analysis",
@@ -3667,8 +4124,8 @@
       "owner": "ZhuLinsen",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 78543,
-      "forks": 60336,
+      "stars": 78550,
+      "forks": 60340,
       "language": "Python",
       "topics": [
         "a-stock",
@@ -3679,13 +4136,13 @@
         "equity-research"
       ],
       "license": "MIT",
-      "stars_gained_24h": 491,
-      "stars_gained_7d": 1163,
+      "stars_gained_24h": 389,
+      "stars_gained_7d": 1170,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+491); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+389); Active commit activity in the last 24h.",
       "created_at": "2026-01-10T06:43:20Z",
       "updated_at": "2026-12-22T14:35:52Z",
-      "collected_at": "2026-12-22T21:33:13.336010+00:00"
+      "collected_at": "2026-12-23T01:48:36.899151+00:00"
     },
     {
       "repository": "Shubhamsaboo/awesome-llm-apps",
@@ -3693,8 +4150,8 @@
       "owner": "Shubhamsaboo",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 148915,
-      "forks": 21982,
+      "stars": 148938,
+      "forks": 21987,
       "language": "Python",
       "topics": [
         "agents",
@@ -3703,13 +4160,13 @@
         "rag"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 128,
-      "stars_gained_7d": 726,
+      "stars_gained_24h": 126,
+      "stars_gained_7d": 749,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+128); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+126); Active commit activity in the last 24h.",
       "created_at": "2024-04-29T05:30:25Z",
-      "updated_at": "2026-12-22T21:07:56Z",
-      "collected_at": "2026-12-22T21:33:13.336010+00:00"
+      "updated_at": "2026-12-22T21:49:26Z",
+      "collected_at": "2026-12-23T01:48:36.899151+00:00"
     },
     {
       "repository": "morluto/rea",
@@ -3717,8 +4174,8 @@
       "owner": "morluto",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 507810,
-      "forks": 121056,
+      "stars": 507936,
+      "forks": 121072,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -3729,13 +4186,13 @@
         "cpp"
       ],
       "license": "MIT",
-      "stars_gained_24h": 1184,
-      "stars_gained_7d": 7182,
+      "stars_gained_24h": 1100,
+      "stars_gained_7d": 7308,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+1184); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+1100); Active commit activity in the last 24h.",
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-22T21:27:58Z",
-      "collected_at": "2026-12-22T21:33:13.336010+00:00"
+      "updated_at": "2026-12-23T01:27:25Z",
+      "collected_at": "2026-12-23T01:48:36.899151+00:00"
     },
     {
       "repository": "affaan-m/ECC",
@@ -3743,8 +4200,8 @@
       "owner": "affaan-m",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 326776,
-      "forks": 47693,
+      "stars": 326904,
+      "forks": 47710,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -3755,13 +4212,13 @@
         "llm"
       ],
       "license": "MIT",
-      "stars_gained_24h": 581,
-      "stars_gained_7d": 3265,
+      "stars_gained_24h": 567,
+      "stars_gained_7d": 3393,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+581); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+567); Active commit activity in the last 24h.",
       "created_at": "2026-01-18T00:51:51Z",
       "updated_at": "2026-12-22T11:17:20Z",
-      "collected_at": "2026-12-22T21:33:13.336010+00:00"
+      "collected_at": "2026-12-23T01:48:36.899151+00:00"
     },
     {
       "repository": "n8n-io/n8n",
@@ -3769,8 +4226,8 @@
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 214990,
-      "forks": 61935,
+      "stars": 215001,
+      "forks": 61938,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -3781,13 +4238,13 @@
         "development"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 129,
-      "stars_gained_7d": 724,
+      "stars_gained_24h": 112,
+      "stars_gained_7d": 735,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+129); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+112); Active commit activity in the last 24h.",
       "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-22T20:38:46Z",
-      "collected_at": "2026-12-22T21:33:13.336010+00:00"
+      "updated_at": "2026-12-23T01:40:18Z",
+      "collected_at": "2026-12-23T01:48:36.899151+00:00"
     },
     {
       "repository": "f/prompts.chat",
@@ -3795,8 +4252,8 @@
       "owner": "f",
       "url": "https://github.com/f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
-      "stars": 180573,
-      "forks": 22890,
+      "stars": 180583,
+      "forks": 22893,
       "language": "MDX",
       "topics": [
         "ai",
@@ -3807,13 +4264,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 97,
-      "stars_gained_7d": 470,
-      "developer_trend_score": 99.6,
-      "score_explanation": "Rapid 24h adoption (+97 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 93,
+      "stars_gained_7d": 480,
+      "developer_trend_score": 99.2,
+      "score_explanation": "Rapid 24h adoption (+93 stars); Active commit activity in the last 24h.",
       "created_at": "2022-12-05T13:54:13Z",
       "updated_at": "2026-12-22T07:02:49Z",
-      "collected_at": "2026-12-22T21:33:13.336010+00:00"
+      "collected_at": "2026-12-23T01:48:36.899151+00:00"
     }
   ],
   "source_health_summary": {
@@ -3833,8 +4290,8 @@
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-22T21:31:38.373429+00:00",
-      "last_success_at": "2026-12-22T21:31:38.373429+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.427182+00:00",
+      "last_success_at": "2026-12-23T01:48:10.427182+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1490,
@@ -3845,8 +4302,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-22T21:31:38.374148+00:00",
-      "last_success_at": "2026-12-22T21:31:38.374148+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.428092+00:00",
+      "last_success_at": "2026-12-23T01:48:10.428092+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 28,
@@ -3857,8 +4314,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-22T21:31:38.374535+00:00",
-      "last_success_at": "2026-12-22T21:31:38.374535+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.428614+00:00",
+      "last_success_at": "2026-12-23T01:48:10.428614+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -3869,10 +4326,10 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-22T21:31:38.374927+00:00",
-      "last_success_at": "2026-12-22T21:31:38.374927+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.429308+00:00",
+      "last_success_at": "2026-12-23T01:48:10.429308+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 1,
       "articles_accepted": 0,
       "error_type": null,
@@ -3881,8 +4338,8 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-22T21:31:38.375597+00:00",
-      "last_success_at": "2026-12-22T21:31:38.375597+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.429824+00:00",
+      "last_success_at": "2026-12-23T01:48:10.429824+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
@@ -3893,8 +4350,8 @@
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-22T21:31:38.377809+00:00",
-      "last_success_at": "2026-12-22T21:31:38.377809+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.430900+00:00",
+      "last_success_at": "2026-12-23T01:48:10.430900+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 100,
@@ -3905,8 +4362,8 @@
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-22T21:31:38.379800+00:00",
-      "last_success_at": "2026-12-22T21:31:38.379800+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.433129+00:00",
+      "last_success_at": "2026-12-23T01:48:10.433129+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -3917,8 +4374,8 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-22T21:31:38.380812+00:00",
-      "last_success_at": "2026-12-22T21:31:38.380812+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.446289+00:00",
+      "last_success_at": "2026-12-23T01:48:10.446289+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -3929,10 +4386,10 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-22T21:31:38.388063+00:00",
-      "last_success_at": "2026-12-22T21:31:38.388063+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.448588+00:00",
+      "last_success_at": "2026-12-23T01:48:10.448588+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 20,
       "articles_accepted": 15,
       "error_type": null,
@@ -3941,10 +4398,10 @@
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-22T21:31:38.388796+00:00",
-      "last_success_at": "2026-12-22T21:31:38.388796+00:00",
+      "last_attempt_at": "2026-12-23T01:48:10.451871+00:00",
+      "last_success_at": "2026-12-23T01:48:10.451871+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 8,
       "error_type": null,
@@ -3952,14 +4409,14 @@
     }
   ],
   "extraction_telemetry": {
-    "extraction_attempts": 15,
+    "extraction_attempts": 16,
     "successful_full_body_extractions": 8,
-    "cached_content": 5,
-    "rss_only_fallbacks": 7,
+    "cached_content": 7,
+    "rss_only_fallbacks": 8,
     "blocked_pages": 0,
     "missing_content": 0,
-    "average_extracted_word_count": 1078.0,
+    "average_extracted_word_count": 1169.2,
     "ai_enhancement_success": 0,
-    "ai_fallback_usage": 15
+    "ai_fallback_usage": 16
   }
 }
