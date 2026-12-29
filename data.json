@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "data_status": "source_linked",
-  "generated_at": "2026-12-28T19:28:31.107918+00:00",
-  "last_successful_update": "2026-12-28T19:28:31.107918+00:00",
-  "last_attempt_at": "2026-12-28T19:28:31.107918+00:00",
+  "data_status": "fresh",
+  "generated_at": "2026-12-29T02:40:16.564620+00:00",
+  "last_successful_update": "2026-12-29T02:40:16.564620+00:00",
+  "last_attempt_at": "2026-12-29T02:40:16.564620+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
-    "total_developments_today": 57,
-    "last_updated": "2026-12-28T19:28:31.107918+00:00",
+    "total_developments_today": 59,
+    "last_updated": "2026-12-29T02:40:16.564620+00:00",
     "briefing_text": "Today's AI developments span AI Agents, AI Safety, and Frontier Models. Research and engineering teams are focusing on verifiable model evaluations, practical agentic workflows, and production reliability.",
     "top_developments": [
       {
@@ -277,352 +277,51 @@
       ]
     }
   ],
-  "takeaway": "Frontier research labs and independent publications report accelerating momentum across reasoning architectures, developer agents, and regulatory compliance standards.",
+  "takeaway": "Frontier AI providers are increasingly shifting focus toward rigorous empirical science, real-time multimodal interaction, and internal safety controls. Concurrently, frontier model evaluations are identifying underlying mathematical vulnerabilities in legacy internet cryptography, driving deeper coordination between leading labs.",
   "trends": [
     {
-      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 1,
-      "independent_publisher_count": 1,
-      "published_at": "2026-12-28T17:08:11+00:00",
-      "first_published_at": "2026-12-28T17:08:11+00:00",
-      "latest_updated_at": "2026-12-28T18:05:17+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
+      "title": "Frontier AI Models Deployed to Advance Scientific Research",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "trend_type": "emerging_theme",
+      "article_type": "case_study_pr",
+      "signal_badge": "Case Study",
+      "theme_relationship": "Leading AI laboratories are launching dedicated programs and agent-based platforms to directly assist scientists with long-standing scientific and computational challenges.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control.",
+          "text": "Physicists used GPT-Ada, released via OpenAI Voyager, to make progress on decades-old problems.",
           "evidence": [
             {
-              "article_id": "cluster_34",
-              "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
-              "publisher_id": "aws",
-              "publisher_group_id": "amazon",
-              "source_name": "AWS Machine Learning",
-              "trust_tier": 1,
-              "is_official": true,
-              "supporting_excerpt": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping model reasoning and session state on Amazon Bedrock and tool execution on compute you control.",
-              "text_verified": true
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "cluster_34",
-          "canonical_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_name": "AWS Machine Learning",
-          "trust_tier": 1,
-          "is_official": true,
-          "supporting_excerpt": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping model reasoning and session state on Amazon Bedrock and tool execution on compute you control.",
-          "text_verified": true
-        }
-      ],
-      "what_happened": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control.",
-      "what_changed": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control.",
-      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Openai.",
-      "reported_facts": [
-        "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control.",
-        "Official development released and documented by AWS Machine Learning."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "who_affected": "Developers, Enterprise Decision Makers",
-      "source": "AWS Machine Learning",
-      "tier": "Official Lab",
-      "status": "official_claim",
-      "evidence_article_ids": [
-        "cluster_34"
-      ],
-      "evidence_urls": [
-        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview"
-      ],
-      "topic": "AI Agents",
-      "company": "openai",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping model reasoning and session state on Amazon Bedrock and tool execution on compute you control."
-      ],
-      "detailed_analysis": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping model reasoning and session state on Amazon Bedrock and tool execution on compute you control.",
-      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-      "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 3,
-      "independent_publisher_count": 3,
-      "published_at": "2026-12-27T14:50:31+00:00",
-      "first_published_at": "2026-12-27T14:50:31+00:00",
-      "latest_updated_at": "2026-12-27T18:35:03+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ Corroborated by 3 independent publishers (+15 evidence)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Dedicated cryptanalysis safeguards for Gemini.",
-          "evidence": [
-            {
-              "article_id": "cluster_29",
-              "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-              "publisher_id": "google_deepmind",
-              "publisher_group_id": "google",
-              "source_name": "Google DeepMind",
-              "trust_tier": 1,
-              "is_official": true,
-              "supporting_excerpt": "Dedicated cryptanalysis safeguards for Gemini.",
-              "text_verified": true
-            }
-          ],
-          "claim_corroboration": 3,
-          "verification_status": "independently_corroborated"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "cluster_29",
-          "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-          "publisher_id": "google_deepmind",
-          "publisher_group_id": "google",
-          "source_name": "Google DeepMind",
-          "trust_tier": 1,
-          "is_official": true,
-          "supporting_excerpt": "Dedicated cryptanalysis safeguards for Gemini.",
-          "text_verified": true
-        }
-      ],
-      "what_happened": "Dedicated cryptanalysis safeguards for Gemini.",
-      "what_changed": "Dedicated cryptanalysis safeguards for Gemini.",
-      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Google.",
-      "reported_facts": [
-        "Official development released and documented by Google DeepMind."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Google may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "category": "AI Safety",
-      "category_confidence": 0.95,
-      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
-      "who_affected": "Developers, Enterprise Decision Makers",
-      "source": "Google DeepMind",
-      "tier": "Official Lab",
-      "status": "official_claim",
-      "evidence_article_ids": [
-        "cluster_29"
-      ],
-      "evidence_urls": [
-        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
-      ],
-      "topic": "AI Safety",
-      "company": "google",
-      "reading_time": "2 min read",
-      "audience_pills": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google."
-      },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google.",
-      "evidence_status": "independently_corroborated",
-      "evidence_label": "Official announcement + 2 independent reports",
-      "independent_source_count": 3,
-      "key_points": [
-        "Strategic development announced in AI Safety."
-      ],
-      "detailed_analysis": "Dedicated cryptanalysis safeguards for Gemini.",
-      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Dedicated cryptanalysis safeguards for Gemini",
-      "image_type": "official_asset",
-      "image_credit": "Google announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Announcements",
-      "link": "https://www.anthropic.com/news/announcements",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 1,
-      "independent_publisher_count": 1,
-      "published_at": null,
-      "first_published_at": "Recent",
-      "latest_updated_at": "Recent",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Official news announcement from Anthropic: Announcements.",
-          "evidence": [
-            {
-              "article_id": "cluster_15",
-              "canonical_url": "https://www.anthropic.com/news/announcements",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "supporting_excerpt": "Official news announcement from Anthropic: Announcements.",
-              "text_verified": true
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "cluster_15",
-          "canonical_url": "https://www.anthropic.com/news/announcements",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "supporting_excerpt": "Official news announcement from Anthropic: Announcements.",
-          "text_verified": true
-        }
-      ],
-      "what_happened": "Official news announcement from Anthropic: Announcements.",
-      "what_changed": "Official news announcement from Anthropic: Announcements.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
-      "reported_facts": [
-        "Official news announcement from Anthropic: Announcements.",
-        "Official development released and documented by Anthropic Official News."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "who_affected": "Developers, Enterprise Decision Makers",
-      "source": "Anthropic Official News",
-      "tier": "Official Lab",
-      "status": "official_claim",
-      "evidence_article_ids": [
-        "cluster_15"
-      ],
-      "evidence_urls": [
-        "https://www.anthropic.com/news/announcements"
-      ],
-      "topic": "Frontier Models",
-      "company": "anthropic",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "Official news announcement from Anthropic: Announcements."
-      ],
-      "detailed_analysis": "Official news announcement from Anthropic: Announcements.",
-      "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-      "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-      "image_alt": "Visual representation for Announcements",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 1,
-      "independent_publisher_count": 1,
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "first_published_at": "2026-12-23T00:00:00+00:00",
-      "latest_updated_at": "2026-12-23T00:00:00+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-          "evidence": [
-            {
-              "article_id": "cluster_1",
-              "canonical_url": "https://openai.com/index/animating-worlds",
+              "article_id": "art_openai_news_d5a387028136",
+              "canonical_url": "https://openai.com/index/gpt-ada-physics",
               "publisher_id": "openai",
               "publisher_group_id": "openai",
               "source_name": "OpenAI News",
               "trust_tier": 1,
               "is_official": true,
-              "supporting_excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-              "text_verified": true
+              "source_type": "official",
+              "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "Google DeepMind is integrating Gemini 4 into the Google Antigravity agent platform to empower computational scientific research.",
+          "evidence": [
+            {
+              "article_id": "art_deepmind_blog_ac918701bf22",
+              "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+              "publisher_id": "google_deepmind",
+              "publisher_group_id": "google",
+              "source_name": "Google DeepMind",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
+              "text_verified": false
             }
           ],
           "claim_corroboration": 1,
@@ -631,49 +330,375 @@
       ],
       "evidence_objects": [
         {
-          "article_id": "cluster_1",
-          "canonical_url": "https://openai.com/index/animating-worlds",
+          "article_id": "art_openai_news_d5a387028136",
+          "canonical_url": "https://openai.com/index/gpt-ada-physics",
           "publisher_id": "openai",
           "publisher_group_id": "openai",
           "source_name": "OpenAI News",
           "trust_tier": 1,
           "is_official": true,
-          "supporting_excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-          "text_verified": true
+          "source_type": "official",
+          "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_deepmind_blog_ac918701bf22",
+          "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+          "publisher_id": "google_deepmind",
+          "publisher_group_id": "google",
+          "source_name": "Google DeepMind",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
+          "text_verified": false
         }
       ],
-      "what_happened": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "what_changed": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
-      "reported_facts": [
-        "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-        "Official development released and documented by OpenAI News."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "what_happened": "OpenAI and Google DeepMind introduced specialized models and agent platforms, including GPT-Ada under the Voyager program and Gemini 4 in Google Antigravity, to assist researchers in tackling decades-old scientific problems.",
+      "what_changed": "OpenAI and Google DeepMind introduced specialized models and agent platforms, including GPT-Ada under the Voyager program and Gemini 4 in Google Antigravity, to assist researchers in tackling decades-old scientific problems.",
+      "why_it_matters": "Targeting agentic workflows and frontier reasoning models at fundamental research enables computational scientists and physicists to accelerate complex discoveries.",
+      "who_affected": "AI Practitioners and Scientists",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
+      "potential_impact": "Impacts roadmap decisions across AI Agents.",
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "source": "OpenAI News and Google DeepMind",
+      "tier": "Official Lab",
+      "status": "emerging_theme",
+      "evidence_article_ids": [
+        "art_openai_news_d5a387028136",
+        "art_deepmind_blog_ac918701bf22"
+      ],
+      "evidence_urls": [
+        "https://openai.com/index/gpt-ada-physics",
+        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
+      ],
+      "topic": "AI Agents",
+      "company": "openai",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Ai Practitioners",
+        "Scientists"
+      ],
+      "audience_impact": {
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
+      },
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 2,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
+      "independent_source_count": 1,
+      "key_points": [
+        "OpenAI and Google DeepMind introduced specialized models and agent platforms, including GPT-Ada under the Voyager program and Gemini 4 in Google Antigravity, to assist researchers in tackling decades-old scientific problems.",
+        "Targeting agentic workflows and frontier reasoning models at fundamental research enables computational scientists and physicists to accelerate complex discoveries."
+      ],
+      "detailed_analysis": "OpenAI and Google DeepMind introduced specialized models and agent platforms, including GPT-Ada under the Voyager program and Gemini 4 in Google Antigravity, to assist researchers in tackling decades-old scientific problems.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Frontier AI Models Deployed to Advance Scientific Research",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Establishment of Strict Internal Safety Cases and Model Speed Limits",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "trend_type": "emerging_theme",
+      "article_type": "policy_regulation",
+      "signal_badge": "Security & Policy",
+      "theme_relationship": "Leading developers are formalizing internal operational controls, including mandatory safety cases and research cooldown periods, to mitigate alignment and security risks during model training and deployment.",
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "OpenAI now requires every research job involving inference to be covered by an approved safety case before execution.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_2a888c4b8849",
+              "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "Anthropic piloted a 14-day speed limit waiting period during which new frontier models could only be used for safety work.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_b6f2d933614f",
+              "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_openai_news_2a888c4b8849",
+          "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_anthropic_news_b6f2d933614f",
+          "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "OpenAI mandated approved safety cases for all model reasoning research jobs, while Anthropic completed a pilot testing a 14-day capability research freeze on new frontier models.",
+      "what_changed": "OpenAI mandated approved safety cases for all model reasoning research jobs, while Anthropic completed a pilot testing a 14-day capability research freeze on new frontier models.",
+      "why_it_matters": "These operational safeguards institutionalize human oversight and limit unchecked automated capabilities scaling before risks are validated.",
+      "who_affected": "AI Practitioners and Developers",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
       "category_confidence": 0.7,
       "category_rationale": "General frontier AI development or ecosystem milestone",
-      "who_affected": "Developers, Enterprise Decision Makers",
-      "source": "OpenAI News",
+      "source": "OpenAI News and Anthropic Official News",
       "tier": "Official Lab",
-      "status": "official_claim",
+      "status": "emerging_theme",
       "evidence_article_ids": [
-        "cluster_1"
+        "art_openai_news_2a888c4b8849",
+        "art_anthropic_news_b6f2d933614f"
       ],
       "evidence_urls": [
-        "https://openai.com/index/animating-worlds"
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
       ],
       "topic": "Frontier Models",
       "company": "openai",
-      "reading_time": "3 min read",
+      "reading_time": "1 min read",
       "audience_pills": [
+        "Ai Practitioners",
+        "Developers"
+      ],
+      "audience_impact": {
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai."
+      },
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 2,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
+      "independent_source_count": 1,
+      "key_points": [
+        "OpenAI mandated approved safety cases for all inference research jobs, while Anthropic completed a pilot testing a 14-day capability research freeze on new frontier models.",
+        "These operational safeguards institutionalize human oversight and limit unchecked automated capabilities scaling before risks are validated."
+      ],
+      "detailed_analysis": "OpenAI mandated approved safety cases for all inference research jobs, while Anthropic completed a pilot testing a 14-day capability research freeze on new frontier models.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Establishment of Strict Internal Safety Cases and Model Speed Limits",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Unreleased Frontier Models Expose Mathematical Flaws in Web Cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "trend_type": "single_development",
+      "article_type": "security_vulnerability",
+      "signal_badge": "Security & Policy",
+      "theme_relationship": null,
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "Anthropic and OpenAI researchers independently identified inherent mathematical weaknesses in internet cryptography during model testing.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_f33736d5d378",
+              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_anthropic_news_f33736d5d378",
+          "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "Researchers at Anthropic and OpenAI independently discovered foundational mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
+      "what_changed": "Researchers at Anthropic and OpenAI independently discovered foundational mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
+      "why_it_matters": "Although post-quantum NIST standards are unimpacted, the discovery indicates that advanced AI evaluation can uncover legacy mathematical flaws in global security infrastructure.",
+      "who_affected": "Enterprises and Cybersecurity Specialists",
+      "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "source": "Anthropic Official News",
+      "tier": "Official Lab",
+      "status": "official_announcement",
+      "evidence_article_ids": [
+        "art_anthropic_news_f33736d5d378"
+      ],
+      "evidence_urls": [
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "topic": "Frontier Models",
+      "company": "anthropic",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Enterprises",
+        "Cybersecurity Specialists"
+      ],
+      "audience_impact": {
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Anthropic."
+      },
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "key_points": [
+        "Researchers at Anthropic and OpenAI independently discovered foundational mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
+        "Although post-quantum NIST standards are unimpacted, the discovery indicates that advanced AI evaluation can uncover legacy mathematical flaws in global security infrastructure."
+      ],
+      "detailed_analysis": "Researchers at Anthropic and OpenAI independently discovered foundational mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Unreleased Frontier Models Expose Mathematical Flaws in Web Cryptography",
+      "image_type": "official_asset",
+      "image_credit": "Anthropic announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Native Full-Duplex Video Integration Introduced with GPT-Live-1.2",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "trend_type": "single_development",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "theme_relationship": null,
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "GPT-Live-1.2 natively supports full-duplex video, enabling real-time visual and auditory interactions in ChatGPT.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_43aa5d408fd1",
+              "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "We\u2019re introducing GPT\u2011Live\u20111.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_openai_news_43aa5d408fd1",
+          "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "We\u2019re introducing GPT\u2011Live\u20111.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "OpenAI launched GPT-Live-1.2, a voice model that incorporates native support for full-duplex video to handle simultaneous listening, speaking, and visual processing.",
+      "what_changed": "OpenAI launched GPT-Live-1.2, a voice model that incorporates native support for full-duplex video to handle simultaneous listening, speaking, and visual processing.",
+      "why_it_matters": "Real-time bidirectional video input enables conversational AI to provide immediate visual guidance and proactive feedback during continuous interaction.",
+      "who_affected": "Developers and Consumers",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "source": "OpenAI News",
+      "tier": "Official Lab",
+      "status": "official_announcement",
+      "evidence_article_ids": [
+        "art_openai_news_43aa5d408fd1"
+      ],
+      "evidence_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "topic": "Frontier Models",
+      "company": "openai",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Developers",
+        "Consumers"
       ],
       "audience_impact": {
         "target": "For practitioners & teams",
@@ -681,18 +706,21 @@
       },
       "target_audience": "For practitioners & teams",
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
       "evidence_status": "official_announcement",
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "A deeper preview of how artists can use AI to create and refine fully editable animations."
+        "OpenAI launched GPT-Live-1.2, a voice model that incorporates native support for full-duplex video to handle simultaneous listening, speaking, and visual processing.",
+        "Real-time bidirectional video input enables conversational AI to provide immediate visual guidance and proactive feedback during continuous interaction."
       ],
-      "detailed_analysis": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
-      "image_alt": "Visual representation for Animating worlds",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
+      "detailed_analysis": "OpenAI launched GPT-Live-1.2, a voice model that incorporates native support for full-duplex video to handle simultaneous listening, speaking, and visual processing.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Native Full-Duplex Video Integration Introduced with GPT-Live-1.2",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     }
   ],
@@ -765,7 +793,7 @@
       "is_official": true,
       "published": "Dec 28, 17:08 UTC",
       "published_at": "2026-12-28T17:08:11+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -787,7 +815,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -905,7 +933,7 @@
       "is_official": true,
       "published": "Dec 27, 14:50 UTC",
       "published_at": "2026-12-27T14:50:31+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -1047,7 +1075,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1163,7 +1191,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -1293,7 +1321,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://www.anthropic.com/news/updating-claudes-constitution",
       "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
       "image_url": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
@@ -1407,7 +1435,7 @@
       "is_official": false,
       "published": "Dec 28, 15:13 UTC",
       "published_at": "2026-12-28T15:13:10+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -1430,7 +1458,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Verge workflows.",
       "importance_score": 80,
       "relevance_score": 70,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1454,9 +1482,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_53",
-      "article_id": "cluster_53",
-      "article_url": "articles/cluster_53.json",
+      "id": "cluster_55",
+      "article_id": "cluster_55",
+      "article_url": "articles/cluster_55.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "policy_regulation",
@@ -1521,7 +1549,7 @@
       "is_official": false,
       "published": "Dec 28, 11:45 UTC",
       "published_at": "2026-12-28T11:45:23+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -1568,9 +1596,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_57",
-      "article_id": "cluster_57",
-      "article_url": "articles/cluster_57.json",
+      "id": "cluster_59",
+      "article_id": "cluster_59",
+      "article_url": "articles/cluster_59.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "security_vulnerability",
@@ -1635,7 +1663,7 @@
       "is_official": false,
       "published": "Dec 27, 14:19 UTC",
       "published_at": "2026-12-27T14:19:17+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -1658,7 +1686,7 @@
       "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by frontier AI.",
       "importance_score": 80,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1682,185 +1710,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_35",
-      "article_id": "cluster_35",
-      "article_url": "articles/cluster_35.json",
-      "publisher_id": "aws",
-      "publisher_group_id": "amazon",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "impact_level": "Breakthrough",
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "one_liner": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
-      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
-      "ai_what_happened": "AWS Machine Learning published verified documentation on Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore.",
-      "ai_key_details": [
-        "Primary documentation verified from AWS Machine Learning."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore from AWS Machine Learning.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by AWS Machine Learning for Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore capabilities from AWS Machine Learning directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
-      },
-      "ai_whats_new": "Delivers Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore as documented in verified primary release notes from AWS Machine Learning.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from AWS Machine Learning."
-      ],
-      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
-      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
-      "word_count": 39,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-        "word_count": 39,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.",
-        "AgentCore policy makes the final allow or deny decision outside the agent's code."
-      ],
-      "what_changed": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.",
-      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Amazon.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "topic": "AI Agents",
-      "source": "AWS Machine Learning",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Dec 24, 01:38 UTC",
-      "published_at": "2026-12-24T01:38:04+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
-      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "image_type": "official_asset",
-      "image_credit": "Amazon announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
-      "company": "amazon",
-      "reading_time": "1 min read",
-      "key_points": [
-        "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.",
-        "AgentCore policy makes the final allow or deny decision outside the agent's code."
-      ],
-      "detailed_analysis": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.\n\nAgentCore policy makes the final allow or deny decision outside the agent's code.",
-      "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Amazon."
-      },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Amazon.",
-      "importance_score": 90,
-      "relevance_score": 95,
-      "freshness_score": 25,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 86.8,
-      "overall_score": 86.8,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "first_published_at": "2026-12-24T01:38:04+00:00",
-      "latest_updated_at": "2026-12-22T23:03:22+00:00",
-      "eligible_for_top_developments": true,
-      "eligible_for_briefing": true,
-      "related_sources": [
-        {
-          "source_name": "AWS Machine Learning",
-          "source_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
-          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-          "article_id": "art_aws_ml_blog_0c249e715b4e",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        },
-        {
-          "source_name": "AWS Machine Learning",
-          "source_url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
-          "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-          "article_id": "art_aws_ml_blog_2f4cc2419f53",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        },
-        {
-          "source_name": "AWS Machine Learning",
-          "source_url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
-          "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
-          "article_id": "art_aws_ml_blog_343d0733ab2f",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        },
-        {
-          "source_name": "AWS Machine Learning",
-          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
-          "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-          "article_id": "art_aws_ml_blog_687caa2cca73",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        },
-        {
-          "source_name": "AWS Machine Learning",
-          "source_url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
-          "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-          "article_id": "art_aws_ml_blog_35f0a7d7fa03",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        }
-      ],
-      "covered_by_sources_count": 6
-    },
-    {
-      "id": "cluster_48",
-      "article_id": "cluster_48",
-      "article_url": "articles/cluster_48.json",
+      "id": "cluster_51",
+      "article_id": "cluster_51",
+      "article_url": "articles/cluster_51.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "policy_regulation",
@@ -1925,7 +1777,7 @@
       "is_official": false,
       "published": "Dec 26, 18:25 UTC",
       "published_at": "2026-12-26T18:25:12+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -1965,119 +1817,6 @@
       ],
       "first_published_at": "2026-12-26T18:25:12+00:00",
       "latest_updated_at": "2026-12-26T18:25:12+00:00",
-      "eligible_for_top_developments": false,
-      "eligible_for_briefing": false,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_49",
-      "article_id": "cluster_49",
-      "article_url": "articles/cluster_49.json",
-      "publisher_id": "techcrunch",
-      "publisher_group_id": "techcrunch",
-      "article_type": "policy_regulation",
-      "signal_badge": "Security & Policy",
-      "impact_level": "Notable",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "one_liner": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "ai_what_happened": "TechCrunch AI published verified documentation on 2026 was the year AI pace-quitting became a thing.",
-      "ai_key_details": [
-        "Primary documentation verified from TechCrunch AI."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for 2026 was the year AI pace-quitting became a thing from TechCrunch AI.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by TechCrunch AI for 2026 was the year AI pace-quitting became a thing; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate 2026 was the year AI pace-quitting became a thing capabilities from TechCrunch AI directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by TechCrunch AI."
-      },
-      "ai_whats_new": "Delivers 2026 was the year AI pace-quitting became a thing as documented in verified primary release notes from TechCrunch AI.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from TechCrunch AI."
-      ],
-      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
-      "original_source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "word_count": 31,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "2026 was the year AI pace-quitting became a thing",
-        "word_count": 31,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-        "Official development released and documented by TechCrunch AI."
-      ],
-      "what_changed": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "why_it_matters": "Advances AI Policy capabilities through verified primary disclosures from Techcrunch.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Techcrunch may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "AI Policy",
-      "category_confidence": 0.95,
-      "category_rationale": "Matched legal proceedings, court ruling, regulatory compliance, environmental impact, or copyright policy",
-      "topic": "AI Policy",
-      "source": "TechCrunch AI",
-      "tier": "Independent Journalism",
-      "trust_tier": 2,
-      "is_official": false,
-      "published": "Dec 25, 23:25 UTC",
-      "published_at": "2026-12-25T23:25:29+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for 2026 was the year AI pace-quitting became a thing",
-      "image_type": "category_fallback",
-      "image_credit": "AI Policy curation",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "techcrunch",
-      "reading_time": "1 min read",
-      "key_points": [
-        "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
-      ],
-      "detailed_analysis": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Techcrunch."
-      },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Techcrunch.",
-      "importance_score": 80,
-      "relevance_score": 70,
-      "freshness_score": 50,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 85,
-      "confidence_score": 85,
-      "pulse_score": 70.2,
-      "overall_score": 70.2,
-      "confidence_label": "medium",
-      "evidence_status": "single_source",
-      "evidence_label": "Single-Source Report",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Material policy regulation development (+30 impact)",
-        "+ Independent technology journalism desk (85 authority)"
-      ],
-      "first_published_at": "2026-12-25T23:25:29+00:00",
-      "latest_updated_at": "2026-12-25T23:25:29+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -2155,7 +1894,7 @@
       "is_official": true,
       "published": "Dec 23, 00:00 UTC",
       "published_at": "2026-12-23T00:00:00+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://openai.com/index/animating-worlds",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
@@ -2273,7 +2012,7 @@
       "is_official": true,
       "published": "Dec 22, 19:00 UTC",
       "published_at": "2026-12-22T19:00:00+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
@@ -2403,7 +2142,7 @@
       "is_official": true,
       "published": "Dec 22, 12:00 UTC",
       "published_at": "2026-12-22T12:00:00+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
@@ -2449,6 +2188,182 @@
       "eligible_for_briefing": true,
       "related_sources": [],
       "covered_by_sources_count": 1
+    },
+    {
+      "id": "cluster_35",
+      "article_id": "cluster_35",
+      "article_url": "articles/cluster_35.json",
+      "publisher_id": "aws",
+      "publisher_group_id": "amazon",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "impact_level": "Breakthrough",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "one_liner": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "ai_what_happened": "AWS Machine Learning published verified documentation on Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore.",
+      "ai_key_details": [
+        "Primary documentation verified from AWS Machine Learning."
+      ],
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore from AWS Machine Learning.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by AWS Machine Learning for Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore capabilities from AWS Machine Learning directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
+      },
+      "ai_whats_new": "Delivers Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore as documented in verified primary release notes from AWS Machine Learning.",
+      "ai_key_takeaways": [
+        "Verified development tracked in Frontier Models.",
+        "Primary documentation available from AWS Machine Learning."
+      ],
+      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
+      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "word_count": 39,
+      "extraction_status": "fallback_summary",
+      "content_hash": "",
+      "extracted_content": {
+        "headline": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+        "word_count": 39,
+        "reading_time": "1 min read",
+        "extraction_status": "fallback_summary",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.",
+        "AgentCore policy makes the final allow or deny decision outside the agent's code."
+      ],
+      "what_changed": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.",
+      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Amazon.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "topic": "AI Agents",
+      "source": "AWS Machine Learning",
+      "tier": "Official Lab",
+      "trust_tier": 1,
+      "is_official": true,
+      "published": "Dec 24, 01:38 UTC",
+      "published_at": "2026-12-24T01:38:04+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "image_type": "official_asset",
+      "image_credit": "Amazon announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "company": "amazon",
+      "reading_time": "1 min read",
+      "key_points": [
+        "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.",
+        "AgentCore policy makes the final allow or deny decision outside the agent's code."
+      ],
+      "detailed_analysis": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions.\n\nAgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "audience_impact": {
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Amazon."
+      },
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Amazon.",
+      "importance_score": 90,
+      "relevance_score": 95,
+      "freshness_score": 25,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 100,
+      "confidence_score": 100,
+      "pulse_score": 86.8,
+      "overall_score": 86.8,
+      "confidence_label": "high",
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Frontier foundation model milestone (+40 impact)",
+        "+ Official primary lab source (100 authority)",
+        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+      ],
+      "first_published_at": "2026-12-24T01:38:04+00:00",
+      "latest_updated_at": "2026-12-22T23:03:22+00:00",
+      "eligible_for_top_developments": true,
+      "eligible_for_briefing": true,
+      "related_sources": [
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "article_id": "art_aws_ml_blog_0c249e715b4e",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+          "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+          "article_id": "art_aws_ml_blog_2f4cc2419f53",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
+          "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+          "article_id": "art_aws_ml_blog_343d0733ab2f",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+          "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+          "article_id": "art_aws_ml_blog_687caa2cca73",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "AWS Machine Learning",
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
+          "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+          "article_id": "art_aws_ml_blog_35f0a7d7fa03",
+          "publisher_id": "aws",
+          "publisher_group_id": "amazon",
+          "source_type": "official",
+          "trust_tier": 1,
+          "is_primary_source": true,
+          "publisher_owns_feed": true
+        }
+      ],
+      "covered_by_sources_count": 6
     },
     {
       "id": "cluster_39",
@@ -2518,7 +2433,7 @@
       "is_official": true,
       "published": "Dec 22, 19:42 UTC",
       "published_at": "2026-12-22T19:42:53+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2632,7 +2547,7 @@
       "is_official": true,
       "published": "Dec 22, 14:02 UTC",
       "published_at": "2026-12-22T14:02:46+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -2749,7 +2664,7 @@
       "is_official": true,
       "published": "Dec 15, 17:53 UTC",
       "published_at": "2026-12-15T17:53:30+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
@@ -2865,7 +2780,7 @@
       "is_official": true,
       "published": "Dec 23, 16:21 UTC",
       "published_at": "2026-12-23T16:21:50+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2912,9 +2827,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_50",
-      "article_id": "cluster_50",
-      "article_url": "articles/cluster_50.json",
+      "id": "cluster_52",
+      "article_id": "cluster_52",
+      "article_url": "articles/cluster_52.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
@@ -2979,7 +2894,7 @@
       "is_official": false,
       "published": "Dec 28, 18:41 UTC",
       "published_at": "2026-12-28T18:41:12+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
       "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
@@ -3002,7 +2917,7 @@
       "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -3096,7 +3011,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
       "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
@@ -3210,7 +3125,7 @@
       "is_official": true,
       "published": "Dec 23, 21:52 UTC",
       "published_at": "2026-12-23T21:52:19+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3326,7 +3241,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3440,7 +3355,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3487,115 +3402,113 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_41",
-      "article_id": "cluster_41",
-      "article_url": "articles/cluster_41.json",
-      "publisher_id": "aws",
-      "publisher_group_id": "amazon",
-      "article_type": "sdk_api_update",
-      "signal_badge": "Developer SDK",
-      "impact_level": "Major",
-      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "one_liner": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
-      "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
+      "id": "cluster_46",
+      "article_id": "cluster_46",
+      "article_url": "articles/cluster_46.json",
+      "publisher_id": "techcrunch",
+      "publisher_group_id": "techcrunch",
+      "article_type": "opinion_commentary",
+      "signal_badge": "Analysis & Opinion",
+      "impact_level": "Notable",
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "one_liner": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
-      "ai_what_happened": "AWS Machine Learning published verified documentation on Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation.",
+      "ai_overview": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "ai_what_happened": "TechCrunch AI published verified documentation on AI\u2019s gift to workers in 2027 could be more security holes to patch.",
       "ai_key_details": [
-        "Primary documentation verified from AWS Machine Learning."
+        "Primary documentation verified from TechCrunch AI."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation from AWS Machine Learning.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by AWS Machine Learning for Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for AI\u2019s gift to workers in 2027 could be more security holes to patch from TechCrunch AI.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by TechCrunch AI for AI\u2019s gift to workers in 2027 could be more security holes to patch; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation capabilities from AWS Machine Learning directly into technical workflows.",
+        "Developers": "Enables engineers to integrate AI\u2019s gift to workers in 2027 could be more security holes to patch capabilities from TechCrunch AI directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by AWS Machine Learning."
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by TechCrunch AI."
       },
-      "ai_whats_new": "Delivers Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation as documented in verified primary release notes from AWS Machine Learning.",
+      "ai_whats_new": "Delivers AI\u2019s gift to workers in 2027 could be more security holes to patch as documented in verified primary release notes from TechCrunch AI.",
       "ai_key_takeaways": [
         "Verified development tracked in Frontier Models.",
-        "Primary documentation available from AWS Machine Learning."
+        "Primary documentation available from TechCrunch AI."
       ],
-      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
-      "original_source_url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
-      "word_count": 15,
+      "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by TechCrunch AI; awaiting further vendor confirmation or technical documentation.",
+      "original_source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "word_count": 27,
       "extraction_status": "fallback_summary",
       "content_hash": "",
       "extracted_content": {
-        "headline": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-        "word_count": 15,
+        "headline": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+        "word_count": 27,
         "reading_time": "1 min read",
         "extraction_status": "fallback_summary",
         "sections_count": 1
       },
       "reported_facts": [
-        "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
-        "Official development released and documented by AWS Machine Learning."
+        "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "Official development released and documented by TechCrunch AI."
       ],
-      "what_changed": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
-      "why_it_matters": "Advances AI Policy capabilities through verified primary disclosures from Amazon.",
+      "what_changed": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Techcrunch.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "potential_impact": "Analytical Projection: Developments from Techcrunch may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
-      "category": "AI Policy",
-      "category_confidence": 0.95,
-      "category_rationale": "Matched legal proceedings, court ruling, regulatory compliance, environmental impact, or copyright policy",
-      "topic": "AI Policy",
-      "source": "AWS Machine Learning",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Dec 21, 21:20 UTC",
-      "published_at": "2026-12-21T21:20:55+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
-      "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "image_type": "official_asset",
-      "image_credit": "Amazon announcement visual",
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
+      "source": "TechCrunch AI",
+      "tier": "Independent Journalism",
+      "trust_tier": 2,
+      "is_official": false,
+      "published": "Dec 28, 22:30 UTC",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "image_type": "category_fallback",
+      "image_credit": "Frontier Models curation",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "amazon",
+      "company": "techcrunch",
       "reading_time": "1 min read",
       "key_points": [
-        "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore."
+        "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
       ],
-      "detailed_analysis": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore.",
+      "detailed_analysis": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing Amazon deployments."
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Techcrunch workflows."
       },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Signals legal exposure, compliance requirements, and regulatory scrutiny facing Amazon deployments.",
-      "importance_score": 75,
-      "relevance_score": 95,
-      "freshness_score": 25,
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Techcrunch workflows.",
+      "importance_score": 50,
+      "relevance_score": 70,
+      "freshness_score": 100,
       "coverage_score": 50,
       "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 79.0,
-      "overall_score": 79.0,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
+      "source_quality_score": 85,
+      "confidence_score": 85,
+      "pulse_score": 49.0,
+      "overall_score": 49.0,
+      "confidence_label": "medium",
+      "evidence_status": "single_source",
+      "evidence_label": "Single-Source Report",
       "independent_source_count": 1,
       "independent_publisher_count": 1,
       "score_reasons": [
-        "+ Actionable developer SDK / runtime tooling (+25 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ Direct developer actionability / runnable tooling (90 actionability)"
+        "+ Independent technology journalism desk (85 authority)"
       ],
-      "first_published_at": "2026-12-21T21:20:55+00:00",
-      "latest_updated_at": "2026-12-21T21:20:55+00:00",
-      "eligible_for_top_developments": true,
+      "first_published_at": "2026-12-28T22:30:28+00:00",
+      "latest_updated_at": "2026-12-28T22:30:28+00:00",
+      "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
       "covered_by_sources_count": 1
@@ -3667,7 +3580,7 @@
       "is_official": true,
       "published": "Dec 16, 20:03 UTC",
       "published_at": "2026-12-16T20:03:38+00:00",
-      "last_fetched_at": "2026-12-28T19:28:31.107918+00:00",
+      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -3741,6 +3654,39 @@
   ],
   "trending": [],
   "pulse_items": [
+    {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "topic": "AI Agents",
+      "category": "AI Agents",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "company": "openai",
+      "published": "Dec 28, 17:08 UTC",
+      "published_at": "2026-12-28T17:08:11+00:00",
+      "first_published_at": "2026-12-28T17:08:11+00:00",
+      "latest_updated_at": "2026-12-28T18:05:17+00:00",
+      "what_happened": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control.",
+      "what_changed": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control.",
+      "one_liner": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping model reasoning and session state on Amazon Bedrock and tool execution on compute you control.",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping model reasoning and session state on Amazon Bedrock and tool execution on compute you control.",
+      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from Openai.",
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
+      "detailed_analysis": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping model reasoning and session state on Amazon Bedrock and tool execution on compute you control.",
+      "key_points": [
+        "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping model reasoning and session state on Amazon Bedrock and tool execution on compute you control."
+      ],
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "source": "AWS Machine Learning",
+      "tier": "Official Lab",
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80"
+    },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "topic": "AI Safety",
@@ -3839,39 +3785,6 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
-    },
-    {
-      "title": "Updating Claudes Constitution",
-      "topic": "Frontier Models",
-      "category": "Frontier Models",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "company": "anthropic",
-      "published": "Recent",
-      "published_at": null,
-      "first_published_at": "Recent",
-      "latest_updated_at": "Recent",
-      "what_happened": "Official news announcement from Anthropic: Updating Claudes Constitution.",
-      "what_changed": "Official news announcement from Anthropic: Updating Claudes Constitution.",
-      "one_liner": "Official news announcement from Anthropic: Updating Claudes Constitution.",
-      "summary": "Official news announcement from Anthropic: Updating Claudes Constitution.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
-      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "Official news announcement from Anthropic: Updating Claudes Constitution.",
-      "key_points": [
-        "Official news announcement from Anthropic: Updating Claudes Constitution."
-      ],
-      "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "source": "Anthropic Official News",
-      "tier": "Official Lab",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
-      "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
-      "image_url": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg"
     }
   ],
   "developer_trends": [
@@ -3881,8 +3794,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 276925,
-      "forks": 63673,
+      "stars": 276996,
+      "forks": 63725,
       "language": "Python",
       "topics": [
         "ai",
@@ -3893,13 +3806,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 258,
-      "stars_gained_7d": 1761,
+      "stars_gained_24h": 293,
+      "stars_gained_7d": 1772,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+258); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+293); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-28T19:26:04Z",
-      "collected_at": "2026-12-28T19:28:27.832972+00:00"
+      "updated_at": "2026-12-29T02:39:50Z",
+      "collected_at": "2026-12-29T02:40:13.612800+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -3907,8 +3820,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 91315,
-      "forks": 16447,
+      "stars": 91375,
+      "forks": 16452,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -3919,13 +3832,13 @@
         "claude-code"
       ],
       "license": "MIT",
-      "stars_gained_24h": 308,
-      "stars_gained_7d": 1448,
+      "stars_gained_24h": 335,
+      "stars_gained_7d": 1462,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+308); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+335); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
       "updated_at": "2026-12-28T18:52:34Z",
-      "collected_at": "2026-12-28T19:28:27.832972+00:00"
+      "collected_at": "2026-12-29T02:40:13.612800+00:00"
     },
     {
       "repository": "open-webui/open-webui",
@@ -3933,8 +3846,8 @@
       "owner": "open-webui",
       "url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 162351,
-      "forks": 23515,
+      "stars": 162383,
+      "forks": 23519,
       "language": "Svelte",
       "topics": [
         "ai",
@@ -3945,13 +3858,13 @@
         "mcp"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 102,
-      "stars_gained_7d": 685,
+      "stars_gained_24h": 117,
+      "stars_gained_7d": 703,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+102); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+117); Active commit activity in the last 24h.",
       "created_at": "2023-10-06T22:08:27Z",
-      "updated_at": "2026-12-28T05:40:37Z",
-      "collected_at": "2026-12-28T19:28:27.832972+00:00"
+      "updated_at": "2026-12-29T02:14:29Z",
+      "collected_at": "2026-12-29T02:40:13.612800+00:00"
     },
     {
       "repository": "Shubhamsaboo/awesome-llm-apps",
@@ -3959,8 +3872,8 @@
       "owner": "Shubhamsaboo",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 149788,
-      "forks": 22139,
+      "stars": 149824,
+      "forks": 22144,
       "language": "Python",
       "topics": [
         "agents",
@@ -3969,13 +3882,13 @@
         "rag"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 150,
-      "stars_gained_7d": 1001,
+      "stars_gained_24h": 163,
+      "stars_gained_7d": 1012,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+150); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+163); Active commit activity in the last 24h.",
       "created_at": "2024-04-29T05:30:25Z",
-      "updated_at": "2026-12-28T09:44:47Z",
-      "collected_at": "2026-12-28T19:28:27.832972+00:00"
+      "updated_at": "2026-12-28T23:34:23Z",
+      "collected_at": "2026-12-29T02:40:13.612800+00:00"
     },
     {
       "repository": "infiniflow/ragflow",
@@ -3983,8 +3896,8 @@
       "owner": "infiniflow",
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 96219,
-      "forks": 11800,
+      "stars": 96290,
+      "forks": 11807,
       "language": "Go",
       "topics": [
         "agent-harness",
@@ -3995,13 +3908,13 @@
         "ai"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 256,
-      "stars_gained_7d": 455,
+      "stars_gained_24h": 327,
+      "stars_gained_7d": 517,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+256); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+327); Active commit activity in the last 24h.",
       "created_at": "2023-12-12T06:13:13Z",
-      "updated_at": "2026-12-28T15:56:21Z",
-      "collected_at": "2026-12-28T19:28:27.832972+00:00"
+      "updated_at": "2026-12-29T02:36:59Z",
+      "collected_at": "2026-12-29T02:40:13.612800+00:00"
     },
     {
       "repository": "morluto/rea",
@@ -4009,8 +3922,8 @@
       "owner": "morluto",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 513913,
-      "forks": 121805,
+      "stars": 514221,
+      "forks": 121844,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -4021,13 +3934,13 @@
         "cli"
       ],
       "license": "MIT",
-      "stars_gained_24h": 1287,
-      "stars_gained_7d": 7287,
+      "stars_gained_24h": 1465,
+      "stars_gained_7d": 7385,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+1287); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+1465); Active commit activity in the last 24h.",
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-28T19:28:13Z",
-      "collected_at": "2026-12-28T19:28:27.832972+00:00"
+      "updated_at": "2026-12-29T02:37:34Z",
+      "collected_at": "2026-12-29T02:40:13.612800+00:00"
     },
     {
       "repository": "affaan-m/ECC",
@@ -4035,8 +3948,8 @@
       "owner": "affaan-m",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 330928,
-      "forks": 48175,
+      "stars": 331123,
+      "forks": 48202,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -4047,13 +3960,13 @@
         "llm"
       ],
       "license": "MIT",
-      "stars_gained_24h": 571,
-      "stars_gained_7d": 4733,
+      "stars_gained_24h": 664,
+      "stars_gained_7d": 4786,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+571); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+664); Active commit activity in the last 24h.",
       "created_at": "2026-01-18T00:51:51Z",
-      "updated_at": "2026-12-28T19:17:36Z",
-      "collected_at": "2026-12-28T19:28:27.832972+00:00"
+      "updated_at": "2026-12-29T00:17:44Z",
+      "collected_at": "2026-12-29T02:40:13.612800+00:00"
     },
     {
       "repository": "n8n-io/n8n",
@@ -4061,8 +3974,8 @@
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 215843,
-      "forks": 62031,
+      "stars": 215875,
+      "forks": 62032,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -4073,13 +3986,13 @@
         "development"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 98,
-      "stars_gained_7d": 982,
-      "developer_trend_score": 99.8,
-      "score_explanation": "Rapid 24h adoption (+98 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 112,
+      "stars_gained_7d": 986,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+112); Active commit activity in the last 24h.",
       "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-28T19:26:02Z",
-      "collected_at": "2026-12-28T19:28:27.832972+00:00"
+      "updated_at": "2026-12-29T00:21:39Z",
+      "collected_at": "2026-12-29T02:40:13.612800+00:00"
     }
   ],
   "source_health_summary": {
@@ -4091,16 +4004,16 @@
     "valid_empty_sources_count": 0,
     "total_articles_received": 1791,
     "rejected_by_relevance_count": 3,
-    "rejected_by_freshness_count": 224,
-    "fresh_articles_accepted_count": 70,
-    "unique_article_count": 70
+    "rejected_by_freshness_count": 222,
+    "fresh_articles_accepted_count": 72,
+    "unique_article_count": 72
   },
   "source_health_details": [
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-28T19:28:22.849946+00:00",
-      "last_success_at": "2026-12-28T19:28:22.849946+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.949573+00:00",
+      "last_success_at": "2026-12-29T02:37:24.949573+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1492,
@@ -4111,8 +4024,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-28T19:28:22.850602+00:00",
-      "last_success_at": "2026-12-28T19:28:22.850602+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.950450+00:00",
+      "last_success_at": "2026-12-29T02:37:24.950450+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 28,
@@ -4123,8 +4036,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-28T19:28:22.851005+00:00",
-      "last_success_at": "2026-12-28T19:28:22.851005+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.951071+00:00",
+      "last_success_at": "2026-12-29T02:37:24.951071+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -4135,8 +4048,8 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-28T19:28:22.851432+00:00",
-      "last_success_at": "2026-12-28T19:28:22.851432+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.951769+00:00",
+      "last_success_at": "2026-12-29T02:37:24.951769+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 1,
@@ -4147,8 +4060,8 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-28T19:28:22.852097+00:00",
-      "last_success_at": "2026-12-28T19:28:22.852097+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.952374+00:00",
+      "last_success_at": "2026-12-29T02:37:24.952374+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
@@ -4159,8 +4072,8 @@
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-28T19:28:22.854528+00:00",
-      "last_success_at": "2026-12-28T19:28:22.854528+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.953568+00:00",
+      "last_success_at": "2026-12-29T02:37:24.953568+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 100,
@@ -4171,10 +4084,10 @@
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-28T19:28:22.855660+00:00",
-      "last_success_at": "2026-12-28T19:28:22.855660+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.957636+00:00",
+      "last_success_at": "2026-12-29T02:37:24.957636+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 0,
       "error_type": null,
@@ -4183,8 +4096,8 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-28T19:28:22.856600+00:00",
-      "last_success_at": "2026-12-28T19:28:22.856600+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.958706+00:00",
+      "last_success_at": "2026-12-29T02:37:24.958706+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -4195,22 +4108,22 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-28T19:28:22.863167+00:00",
-      "last_success_at": "2026-12-28T19:28:22.863167+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.968098+00:00",
+      "last_success_at": "2026-12-29T02:37:24.968098+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
-      "articles_accepted": 5,
+      "articles_accepted": 7,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-28T19:28:22.863655+00:00",
-      "last_success_at": "2026-12-28T19:28:22.863655+00:00",
+      "last_attempt_at": "2026-12-29T02:37:24.970203+00:00",
+      "last_success_at": "2026-12-29T02:37:24.970203+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 9,
       "error_type": null,
@@ -4218,14 +4131,14 @@
     }
   ],
   "extraction_telemetry": {
-    "extraction_attempts": 17,
+    "extraction_attempts": 16,
     "successful_full_body_extractions": 8,
     "cached_content": 8,
-    "rss_only_fallbacks": 9,
+    "rss_only_fallbacks": 8,
     "blocked_pages": 0,
     "missing_content": 0,
     "average_extracted_word_count": 1000.9,
     "ai_enhancement_success": 0,
-    "ai_fallback_usage": 17
+    "ai_fallback_usage": 16
   }
 }
