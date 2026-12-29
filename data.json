@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "data_status": "fresh",
-  "generated_at": "2026-12-29T02:40:16.564620+00:00",
-  "last_successful_update": "2026-12-29T02:40:16.564620+00:00",
-  "last_attempt_at": "2026-12-29T02:40:16.564620+00:00",
+  "generated_at": "2026-12-29T10:07:40.158107+00:00",
+  "last_successful_update": "2026-12-29T10:07:40.158107+00:00",
+  "last_attempt_at": "2026-12-29T10:07:40.158107+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
     "total_developments_today": 59,
-    "last_updated": "2026-12-29T02:40:16.564620+00:00",
+    "last_updated": "2026-12-29T10:07:40.158107+00:00",
     "briefing_text": "Today's AI developments span AI Agents, AI Safety, and Frontier Models. Research and engineering teams are focusing on verifiable model evaluations, practical agentic workflows, and production reliability.",
     "top_developments": [
       {
@@ -277,50 +277,30 @@
       ]
     }
   ],
-  "takeaway": "Frontier AI providers are increasingly shifting focus toward rigorous empirical science, real-time multimodal interaction, and internal safety controls. Concurrently, frontier model evaluations are identifying underlying mathematical vulnerabilities in legacy internet cryptography, driving deeper coordination between leading labs.",
+  "takeaway": "Frontier AI providers are intensifying their focus on scientific discovery, enterprise verticalization, and real-time multimodal interaction. Concurrently, laboratories are adopting formal safety gates and collaborating on cryptographic disclosures to address vulnerabilities identified by advanced systems.",
   "trends": [
     {
-      "title": "Frontier AI Models Deployed to Advance Scientific Research",
-      "link": "https://openai.com/index/gpt-ada-physics",
-      "trend_type": "emerging_theme",
-      "article_type": "case_study_pr",
-      "signal_badge": "Case Study",
-      "theme_relationship": "Leading AI laboratories are launching dedicated programs and agent-based platforms to directly assist scientists with long-standing scientific and computational challenges.",
+      "title": "Frontier Labs Disclose Inherent Mathematical Weaknesses in Internet Cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "trend_type": "single_development",
+      "article_type": "security_vulnerability",
+      "signal_badge": "Security & Policy",
+      "theme_relationship": null,
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Physicists used GPT-Ada, released via OpenAI Voyager, to make progress on decades-old problems.",
+          "text": "Anthropic and OpenAI identified underlying mathematical weaknesses in internet cryptography while evaluating unreleased systems.",
           "evidence": [
             {
-              "article_id": "art_openai_news_d5a387028136",
-              "canonical_url": "https://openai.com/index/gpt-ada-physics",
-              "publisher_id": "openai",
-              "publisher_group_id": "openai",
-              "source_name": "OpenAI News",
+              "article_id": "art_anthropic_news_f33736d5d378",
+              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_2",
-          "text": "Google DeepMind is integrating Gemini 4 into the Google Antigravity agent platform to empower computational scientific research.",
-          "evidence": [
-            {
-              "article_id": "art_deepmind_blog_ac918701bf22",
-              "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-              "publisher_id": "google_deepmind",
-              "publisher_group_id": "google",
-              "source_name": "Google DeepMind",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
+              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
               "text_verified": false
             }
           ],
@@ -330,94 +310,79 @@
       ],
       "evidence_objects": [
         {
-          "article_id": "art_openai_news_d5a387028136",
-          "canonical_url": "https://openai.com/index/gpt-ada-physics",
-          "publisher_id": "openai",
-          "publisher_group_id": "openai",
-          "source_name": "OpenAI News",
+          "article_id": "art_anthropic_news_f33736d5d378",
+          "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
-          "text_verified": false
-        },
-        {
-          "article_id": "art_deepmind_blog_ac918701bf22",
-          "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-          "publisher_id": "google_deepmind",
-          "publisher_group_id": "google",
-          "source_name": "Google DeepMind",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
+          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed.",
           "text_verified": false
         }
       ],
-      "what_happened": "OpenAI and Google DeepMind introduced specialized models and agent platforms, including GPT-Ada under the Voyager program and Gemini 4 in Google Antigravity, to assist researchers in tackling decades-old scientific problems.",
-      "what_changed": "OpenAI and Google DeepMind introduced specialized models and agent platforms, including GPT-Ada under the Voyager program and Gemini 4 in Google Antigravity, to assist researchers in tackling decades-old scientific problems.",
-      "why_it_matters": "Targeting agentic workflows and frontier reasoning models at fundamental research enables computational scientists and physicists to accelerate complex discoveries.",
-      "who_affected": "AI Practitioners and Scientists",
+      "what_happened": "Researchers at Anthropic and OpenAI independently identified latent mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
+      "what_changed": "Researchers at Anthropic and OpenAI independently identified latent mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
+      "why_it_matters": "Although current standards from NIST remain unaffected and present no immediate danger, the finding demonstrates the capability of advanced models to expose foundational mathematical vulnerabilities.",
+      "who_affected": "Enterprises",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across AI Agents.",
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "source": "OpenAI News and Google DeepMind",
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "source": "Anthropic Official News",
       "tier": "Official Lab",
-      "status": "emerging_theme",
+      "status": "official_announcement",
       "evidence_article_ids": [
-        "art_openai_news_d5a387028136",
-        "art_deepmind_blog_ac918701bf22"
+        "art_anthropic_news_f33736d5d378"
       ],
       "evidence_urls": [
-        "https://openai.com/index/gpt-ada-physics",
-        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
+        "https://www.anthropic.com/news/joint-statement-cryptography"
       ],
-      "topic": "AI Agents",
-      "company": "openai",
+      "topic": "Frontier Models",
+      "company": "anthropic",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Ai Practitioners",
-        "Scientists"
+        "Enterprises"
       ],
       "audience_impact": {
         "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Anthropic."
       },
       "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
       "claim_corroboration": 1,
-      "trend_signal_diversity": 2,
-      "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI and Google DeepMind introduced specialized models and agent platforms, including GPT-Ada under the Voyager program and Gemini 4 in Google Antigravity, to assist researchers in tackling decades-old scientific problems.",
-        "Targeting agentic workflows and frontier reasoning models at fundamental research enables computational scientists and physicists to accelerate complex discoveries."
+        "Researchers at Anthropic and OpenAI independently identified latent mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
+        "Although current standards from NIST remain unaffected and present no immediate danger, the finding demonstrates the capability of advanced models to expose foundational mathematical vulnerabilities."
       ],
-      "detailed_analysis": "OpenAI and Google DeepMind introduced specialized models and agent platforms, including GPT-Ada under the Voyager program and Gemini 4 in Google Antigravity, to assist researchers in tackling decades-old scientific problems.",
+      "detailed_analysis": "Researchers at Anthropic and OpenAI independently identified latent mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Frontier AI Models Deployed to Advance Scientific Research",
+      "image_alt": "Visual representation for Frontier Labs Disclose Inherent Mathematical Weaknesses in Internet Cryptography",
       "image_type": "official_asset",
-      "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
+      "image_credit": "Anthropic announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Establishment of Strict Internal Safety Cases and Model Speed Limits",
+      "title": "AI Laboratories Implement Procedural Speed Limits and Internal Safety Cases",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "trend_type": "emerging_theme",
       "article_type": "policy_regulation",
       "signal_badge": "Security & Policy",
-      "theme_relationship": "Leading developers are formalizing internal operational controls, including mandatory safety cases and research cooldown periods, to mitigate alignment and security risks during model training and deployment.",
+      "theme_relationship": "Both OpenAI and Anthropic are establishing internal operational buffers and mandatory compliance cases to prevent unmonitored model capabilities from outrunning oversight.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "OpenAI now requires every research job involving inference to be covered by an approved safety case before execution.",
+          "text": "OpenAI now requires an approved safety case for every research job involving inference before it runs.",
           "evidence": [
             {
               "article_id": "art_openai_news_2a888c4b8849",
@@ -437,7 +402,7 @@
         },
         {
           "claim_id": "claim_2",
-          "text": "Anthropic piloted a 14-day speed limit waiting period during which new frontier models could only be used for safety work.",
+          "text": "Anthropic completed a pilot implementing a 14-day waiting period dedicated solely to safety work before capabilities research can commence.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_b6f2d933614f",
@@ -449,6 +414,26 @@
               "is_official": true,
               "source_type": "official",
               "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_3",
+          "text": "OpenAI is researching methods to measure human oversight to avoid offloading core AI development decisions to autonomous agents.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_68066f198ad4",
+              "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading(opens in a new window) the key decisions shaping AI to AI itself.",
               "text_verified": false
             }
           ],
@@ -480,12 +465,24 @@
           "source_type": "official",
           "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
           "text_verified": false
+        },
+        {
+          "article_id": "art_openai_news_68066f198ad4",
+          "canonical_url": "https://openai.com/index/human-oversight-of-ai-research",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading(opens in a new window) the key decisions shaping AI to AI itself.",
+          "text_verified": false
         }
       ],
-      "what_happened": "OpenAI mandated approved safety cases for all model reasoning research jobs, while Anthropic completed a pilot testing a 14-day capability research freeze on new frontier models.",
-      "what_changed": "OpenAI mandated approved safety cases for all model reasoning research jobs, while Anthropic completed a pilot testing a 14-day capability research freeze on new frontier models.",
-      "why_it_matters": "These operational safeguards institutionalize human oversight and limit unchecked automated capabilities scaling before risks are validated.",
-      "who_affected": "AI Practitioners and Developers",
+      "what_happened": "OpenAI established mandatory safety cases for all model reasoning research jobs, while Anthropic instituted a 14-day pause on capabilities research for new frontier systems.",
+      "what_changed": "OpenAI established mandatory safety cases for all model reasoning research jobs, while Anthropic instituted a 14-day pause on capabilities research for new frontier systems.",
+      "why_it_matters": "These formal protocols establish operational barriers designed to keep humans in control of model deployment and prevent automated research loops from bypassing oversight.",
+      "who_affected": "AI Practitioners",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
@@ -494,23 +491,24 @@
       "category": "Frontier Models",
       "category_confidence": 0.7,
       "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "OpenAI News and Anthropic Official News",
+      "source": "OpenAI News & Anthropic Official News",
       "tier": "Official Lab",
       "status": "emerging_theme",
       "evidence_article_ids": [
         "art_openai_news_2a888c4b8849",
-        "art_anthropic_news_b6f2d933614f"
+        "art_anthropic_news_b6f2d933614f",
+        "art_openai_news_68066f198ad4"
       ],
       "evidence_urls": [
         "https://openai.com/index/openai-safety-cases-update",
-        "https://www.anthropic.com/news/piloting-a-speed-limit"
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://openai.com/index/human-oversight-of-ai-research"
       ],
       "topic": "Frontier Models",
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Ai Practitioners",
-        "Developers"
+        "Ai Practitioners"
       ],
       "audience_impact": {
         "target": "For businesses & compliance teams",
@@ -519,44 +517,84 @@
       "target_audience": "For businesses & compliance teams",
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
       "claim_corroboration": 1,
-      "trend_signal_diversity": 2,
+      "trend_signal_diversity": 3,
       "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
+      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI mandated approved safety cases for all inference research jobs, while Anthropic completed a pilot testing a 14-day capability research freeze on new frontier models.",
-        "These operational safeguards institutionalize human oversight and limit unchecked automated capabilities scaling before risks are validated."
+        "OpenAI established mandatory safety cases for all inference research jobs, while Anthropic instituted a 14-day pause on capabilities research for new frontier systems.",
+        "These formal protocols establish operational barriers designed to keep humans in control of model deployment and prevent automated research loops from bypassing oversight."
       ],
-      "detailed_analysis": "OpenAI mandated approved safety cases for all inference research jobs, while Anthropic completed a pilot testing a 14-day capability research freeze on new frontier models.",
+      "detailed_analysis": "OpenAI established mandatory safety cases for all inference research jobs, while Anthropic instituted a 14-day pause on capabilities research for new frontier systems.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Establishment of Strict Internal Safety Cases and Model Speed Limits",
+      "image_alt": "Visual representation for AI Laboratories Implement Procedural Speed Limits and Internal Safety Cases",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Unreleased Frontier Models Expose Mathematical Flaws in Web Cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "trend_type": "single_development",
-      "article_type": "security_vulnerability",
-      "signal_badge": "Security & Policy",
-      "theme_relationship": null,
+      "title": "Frontier Model Providers Direct Specialized Architectures Toward Scientific Discovery",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "trend_type": "emerging_theme",
+      "article_type": "case_study_pr",
+      "signal_badge": "Case Study",
+      "theme_relationship": "Google DeepMind and OpenAI are deploying specialized models and agentic platforms to assist researchers in solving longstanding physical and computational problems.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Anthropic and OpenAI researchers independently identified inherent mathematical weaknesses in internet cryptography during model testing.",
+          "text": "Google DeepMind is deploying Gemini 4 via the Google Antigravity platform to support agentic scientific research workflows.",
           "evidence": [
             {
-              "article_id": "art_anthropic_news_f33736d5d378",
-              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
+              "article_id": "art_deepmind_blog_ac918701bf22",
+              "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+              "publisher_id": "google_deepmind",
+              "publisher_group_id": "google",
+              "source_name": "Google DeepMind",
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+              "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "OpenAI launched OpenAI Voyager, an access program granting select organizations early use of major model advancements.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_00044eaee0ca",
+              "canonical_url": "https://openai.com/index/voyager",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+              "text_verified": true
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_3",
+          "text": "Physicists used OpenAI's GPT-Ada model to produce preprints addressing long-standing physics challenges.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_d5a387028136",
+              "canonical_url": "https://openai.com/index/gpt-ada-physics",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
               "text_verified": false
             }
           ],
@@ -566,80 +604,107 @@
       ],
       "evidence_objects": [
         {
-          "article_id": "art_anthropic_news_f33736d5d378",
-          "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
+          "article_id": "art_deepmind_blog_ac918701bf22",
+          "canonical_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+          "publisher_id": "google_deepmind",
+          "publisher_group_id": "google",
+          "source_name": "Google DeepMind",
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+          "supporting_excerpt": "Our goal is simple: empower scientists through Gemini models in Google Antigravity, our AI agent platform, to tackle the world\u2019s most important scientific challenges and benefit humanity.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_openai_news_00044eaee0ca",
+          "canonical_url": "https://openai.com/index/voyager",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "text_verified": true
+        },
+        {
+          "article_id": "art_openai_news_d5a387028136",
+          "canonical_url": "https://openai.com/index/gpt-ada-physics",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
           "text_verified": false
         }
       ],
-      "what_happened": "Researchers at Anthropic and OpenAI independently discovered foundational mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
-      "what_changed": "Researchers at Anthropic and OpenAI independently discovered foundational mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
-      "why_it_matters": "Although post-quantum NIST standards are unimpacted, the discovery indicates that advanced AI evaluation can uncover legacy mathematical flaws in global security infrastructure.",
-      "who_affected": "Enterprises and Cybersecurity Specialists",
+      "what_happened": "Google DeepMind incorporated Gemini 4 into its Antigravity agent platform for scientists, while OpenAI launched its Voyager program with GPT-Ada to assist physicists.",
+      "what_changed": "Google DeepMind incorporated Gemini 4 into its Antigravity agent platform for scientists, while OpenAI launched its Voyager program with GPT-Ada to assist physicists.",
+      "why_it_matters": "Frontier AI providers are actively shifting focus from broad conversational assistants toward structured research agents capable of making measurable headway on complex scientific challenges.",
+      "who_affected": "AI Practitioners",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "source": "Anthropic Official News",
+      "potential_impact": "Impacts roadmap decisions across AI Agents.",
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "source": "Google DeepMind & OpenAI News",
       "tier": "Official Lab",
-      "status": "official_announcement",
+      "status": "emerging_theme",
       "evidence_article_ids": [
-        "art_anthropic_news_f33736d5d378"
+        "art_deepmind_blog_ac918701bf22",
+        "art_openai_news_00044eaee0ca",
+        "art_openai_news_d5a387028136"
       ],
       "evidence_urls": [
-        "https://www.anthropic.com/news/joint-statement-cryptography"
+        "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/gpt-ada-physics"
       ],
-      "topic": "Frontier Models",
-      "company": "anthropic",
+      "topic": "AI Agents",
+      "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Enterprises",
-        "Cybersecurity Specialists"
+        "Ai Practitioners"
       ],
       "audience_impact": {
         "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Anthropic."
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
       },
       "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
       "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
+      "trend_signal_diversity": 3,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "Researchers at Anthropic and OpenAI independently discovered foundational mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
-        "Although post-quantum NIST standards are unimpacted, the discovery indicates that advanced AI evaluation can uncover legacy mathematical flaws in global security infrastructure."
+        "Google DeepMind incorporated Gemini 4 into its Antigravity agent platform for scientists, while OpenAI launched its Voyager program with GPT-Ada to assist physicists.",
+        "Frontier AI providers are actively shifting focus from broad conversational assistants toward structured research agents capable of making measurable headway on complex scientific challenges."
       ],
-      "detailed_analysis": "Researchers at Anthropic and OpenAI independently discovered foundational mathematical weaknesses in existing internet cryptography while evaluating unreleased models.",
+      "detailed_analysis": "Google DeepMind incorporated Gemini 4 into its Antigravity agent platform for scientists, while OpenAI launched its Voyager program with GPT-Ada to assist physicists.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Unreleased Frontier Models Expose Mathematical Flaws in Web Cryptography",
+      "image_alt": "Visual representation for Frontier Model Providers Direct Specialized Architectures Toward Scientific Discovery",
       "image_type": "official_asset",
-      "image_credit": "Anthropic announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Native Full-Duplex Video Integration Introduced with GPT-Live-1.2",
+      "title": "OpenAI Releases Full-Duplex Multimodal Models and Domain-Specific Commercial Tools",
       "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "trend_type": "single_development",
+      "trend_type": "emerging_theme",
       "article_type": "frontier_launch",
       "signal_badge": "Frontier Launch",
-      "theme_relationship": null,
+      "theme_relationship": "OpenAI is pairing real-time interactive audio-visual models with tailored enterprise solutions designed for specialized sector tasks.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "GPT-Live-1.2 natively supports full-duplex video, enabling real-time visual and auditory interactions in ChatGPT.",
+          "text": "GPT-Live-1.2 offers native full-duplex video processing allowing concurrent listening, speaking, and viewing.",
           "evidence": [
             {
               "article_id": "art_openai_news_43aa5d408fd1",
@@ -651,6 +716,46 @@
               "is_official": true,
               "source_type": "official",
               "supporting_excerpt": "We\u2019re introducing GPT\u2011Live\u20111.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "OpenAI released GPT-6.3 Astra to enhance reasoning and judgment within ChatGPT for Financial Services.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_ab29ee90efda",
+              "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Earlier this month, we released GPT\u20116.3 Astra, which brings significant improvements in financial reasoning and judgment.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_3",
+          "text": "OpenAI introduced ChatGPT for Marketing to assist corporate teams in building complete marketing campaigns.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_30003ca773b8",
+              "canonical_url": "https://openai.com/index/market-beyond-your-means",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Today we\u2019re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have.",
               "text_verified": false
             }
           ],
@@ -670,12 +775,36 @@
           "source_type": "official",
           "supporting_excerpt": "We\u2019re introducing GPT\u2011Live\u20111.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
           "text_verified": false
+        },
+        {
+          "article_id": "art_openai_news_ab29ee90efda",
+          "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Earlier this month, we released GPT\u20116.3 Astra, which brings significant improvements in financial reasoning and judgment.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_openai_news_30003ca773b8",
+          "canonical_url": "https://openai.com/index/market-beyond-your-means",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Today we\u2019re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have.",
+          "text_verified": false
         }
       ],
-      "what_happened": "OpenAI launched GPT-Live-1.2, a voice model that incorporates native support for full-duplex video to handle simultaneous listening, speaking, and visual processing.",
-      "what_changed": "OpenAI launched GPT-Live-1.2, a voice model that incorporates native support for full-duplex video to handle simultaneous listening, speaking, and visual processing.",
-      "why_it_matters": "Real-time bidirectional video input enables conversational AI to provide immediate visual guidance and proactive feedback during continuous interaction.",
-      "who_affected": "Developers and Consumers",
+      "what_happened": "OpenAI announced GPT-Live-1.2 with full-duplex video support alongside tailored products for financial services and marketing.",
+      "what_changed": "OpenAI announced GPT-Live-1.2 with full-duplex video support alongside tailored products for financial services and marketing.",
+      "why_it_matters": "Real-time audiovisual grounding combined with specialized domain logic enables deeper vertical application integration for enterprise operations.",
+      "who_affected": "Enterprises",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
@@ -686,19 +815,22 @@
       "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
       "source": "OpenAI News",
       "tier": "Official Lab",
-      "status": "official_announcement",
+      "status": "emerging_theme",
       "evidence_article_ids": [
-        "art_openai_news_43aa5d408fd1"
+        "art_openai_news_43aa5d408fd1",
+        "art_openai_news_ab29ee90efda",
+        "art_openai_news_30003ca773b8"
       ],
       "evidence_urls": [
-        "https://openai.com/index/introducing-gpt-live-1-2"
+        "https://openai.com/index/introducing-gpt-live-1-2",
+        "https://openai.com/index/chatgpt-financial-services-updates",
+        "https://openai.com/index/market-beyond-your-means"
       ],
       "topic": "Frontier Models",
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Developers",
-        "Consumers"
+        "Enterprises"
       ],
       "audience_impact": {
         "target": "For practitioners & teams",
@@ -707,18 +839,18 @@
       "target_audience": "For practitioners & teams",
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
       "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
+      "trend_signal_diversity": 3,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI launched GPT-Live-1.2, a voice model that incorporates native support for full-duplex video to handle simultaneous listening, speaking, and visual processing.",
-        "Real-time bidirectional video input enables conversational AI to provide immediate visual guidance and proactive feedback during continuous interaction."
+        "OpenAI announced GPT-Live-1.2 with full-duplex video support alongside tailored products for financial services and marketing.",
+        "Real-time audiovisual grounding combined with specialized domain logic enables deeper vertical application integration for enterprise operations."
       ],
-      "detailed_analysis": "OpenAI launched GPT-Live-1.2, a voice model that incorporates native support for full-duplex video to handle simultaneous listening, speaking, and visual processing.",
+      "detailed_analysis": "OpenAI announced GPT-Live-1.2 with full-duplex video support alongside tailored products for financial services and marketing.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Native Full-Duplex Video Integration Introduced with GPT-Live-1.2",
+      "image_alt": "Visual representation for OpenAI Releases Full-Duplex Multimodal Models and Domain-Specific Commercial Tools",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
@@ -793,7 +925,7 @@
       "is_official": true,
       "published": "Dec 28, 17:08 UTC",
       "published_at": "2026-12-28T17:08:11+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -933,7 +1065,7 @@
       "is_official": true,
       "published": "Dec 27, 14:50 UTC",
       "published_at": "2026-12-27T14:50:31+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -955,7 +1087,7 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 85,
       "popularity_score": 85,
       "source_quality_score": 100,
@@ -1075,7 +1207,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1191,7 +1323,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -1321,7 +1453,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://www.anthropic.com/news/updating-claudes-constitution",
       "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
       "image_url": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
@@ -1435,7 +1567,7 @@
       "is_official": false,
       "published": "Dec 28, 15:13 UTC",
       "published_at": "2026-12-28T15:13:10+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -1458,7 +1590,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Verge workflows.",
       "importance_score": 80,
       "relevance_score": 70,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1482,9 +1614,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_55",
-      "article_id": "cluster_55",
-      "article_url": "articles/cluster_55.json",
+      "id": "cluster_56",
+      "article_id": "cluster_56",
+      "article_url": "articles/cluster_56.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "policy_regulation",
@@ -1549,7 +1681,7 @@
       "is_official": false,
       "published": "Dec 28, 11:45 UTC",
       "published_at": "2026-12-28T11:45:23+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -1572,7 +1704,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Google workflows.",
       "importance_score": 80,
       "relevance_score": 70,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1591,120 +1723,6 @@
       "first_published_at": "2026-12-28T11:45:23+00:00",
       "latest_updated_at": "2026-12-28T11:45:23+00:00",
       "eligible_for_top_developments": false,
-      "eligible_for_briefing": false,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_59",
-      "article_id": "cluster_59",
-      "article_url": "articles/cluster_59.json",
-      "publisher_id": "the_decoder",
-      "publisher_group_id": "the_decoder",
-      "article_type": "security_vulnerability",
-      "signal_badge": "Security & Policy",
-      "impact_level": "Major",
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "one_liner": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor.",
-      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor.",
-      "ai_what_happened": "The Decoder published verified documentation on \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts.",
-      "ai_key_details": [
-        "Primary documentation verified from The Decoder."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts from The Decoder.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts capabilities from The Decoder directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
-      },
-      "ai_whats_new": "Delivers \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts as documented in verified primary release notes from The Decoder.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from The Decoder."
-      ],
-      "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by The Decoder; awaiting further vendor confirmation or technical documentation.",
-      "original_source_url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
-      "word_count": 50,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-        "word_count": 50,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data.",
-        "Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor."
-      ],
-      "what_changed": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from frontier labs.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.9,
-      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
-      "topic": "Frontier Models",
-      "source": "The Decoder",
-      "tier": "Independent Journalism",
-      "trust_tier": 2,
-      "is_official": false,
-      "published": "Dec 27, 14:19 UTC",
-      "published_at": "2026-12-27T14:19:17+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
-      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "image_type": "category_fallback",
-      "image_credit": "Frontier Models curation",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "default",
-      "reading_time": "1 min read",
-      "key_points": [
-        "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data.",
-        "Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor."
-      ],
-      "detailed_analysis": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data.\n\nOnce they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor.",
-      "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by frontier AI."
-      },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by frontier AI.",
-      "importance_score": 80,
-      "relevance_score": 95,
-      "freshness_score": 50,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 85,
-      "confidence_score": 85,
-      "pulse_score": 74.8,
-      "overall_score": 74.8,
-      "confidence_label": "medium",
-      "evidence_status": "single_source",
-      "evidence_label": "Single-Source Report",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Material security vulnerability development (+30 impact)",
-        "+ Independent technology journalism desk (85 authority)"
-      ],
-      "first_published_at": "2026-12-27T14:19:17+00:00",
-      "latest_updated_at": "2026-12-27T14:19:17+00:00",
-      "eligible_for_top_developments": true,
       "eligible_for_briefing": false,
       "related_sources": [],
       "covered_by_sources_count": 1
@@ -1777,7 +1795,7 @@
       "is_official": false,
       "published": "Dec 26, 18:25 UTC",
       "published_at": "2026-12-26T18:25:12+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -1894,7 +1912,7 @@
       "is_official": true,
       "published": "Dec 23, 00:00 UTC",
       "published_at": "2026-12-23T00:00:00+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://openai.com/index/animating-worlds",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
@@ -2012,7 +2030,7 @@
       "is_official": true,
       "published": "Dec 22, 19:00 UTC",
       "published_at": "2026-12-22T19:00:00+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
@@ -2142,7 +2160,7 @@
       "is_official": true,
       "published": "Dec 22, 12:00 UTC",
       "published_at": "2026-12-22T12:00:00+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
@@ -2257,7 +2275,7 @@
       "is_official": true,
       "published": "Dec 24, 01:38 UTC",
       "published_at": "2026-12-24T01:38:04+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2433,7 +2451,7 @@
       "is_official": true,
       "published": "Dec 22, 19:42 UTC",
       "published_at": "2026-12-22T19:42:53+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2547,7 +2565,7 @@
       "is_official": true,
       "published": "Dec 22, 14:02 UTC",
       "published_at": "2026-12-22T14:02:46+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -2664,7 +2682,7 @@
       "is_official": true,
       "published": "Dec 15, 17:53 UTC",
       "published_at": "2026-12-15T17:53:30+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
@@ -2780,7 +2798,7 @@
       "is_official": true,
       "published": "Dec 23, 16:21 UTC",
       "published_at": "2026-12-23T16:21:50+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2835,89 +2853,89 @@
       "article_type": "opinion_commentary",
       "signal_badge": "Analysis & Opinion",
       "impact_level": "Notable",
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "one_liner": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
-      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "one_liner": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required.",
+      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required.",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
-      "ai_what_happened": "The Decoder published verified documentation on Vague prompts are holding your AI coding agent back, new benchmark shows.",
+      "ai_overview": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required.",
+      "ai_what_happened": "There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app.",
       "ai_key_details": [
         "Primary documentation verified from The Decoder."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Vague prompts are holding your AI coding agent back, new benchmark shows from The Decoder.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for Vague prompts are holding your AI coding agent back, new benchmark shows; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser from The Decoder.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Vague prompts are holding your AI coding agent back, new benchmark shows capabilities from The Decoder directly into technical workflows.",
+        "Developers": "Enables engineers to integrate OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser capabilities from The Decoder directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
         "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
       },
-      "ai_whats_new": "Delivers Vague prompts are holding your AI coding agent back, new benchmark shows as documented in verified primary release notes from The Decoder.",
+      "ai_whats_new": "Delivers OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser as documented in verified primary release notes from The Decoder.",
       "ai_key_takeaways": [
         "Verified development tracked in Frontier Models.",
         "Primary documentation available from The Decoder."
       ],
-      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
-      "original_source_url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
-      "word_count": 37,
+      "ai_limitations": "Developer preview constraints: Implementation remains subject to rate limits, evolving API contracts, and preliminary production stability.",
+      "original_source_url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+      "word_count": 33,
       "extraction_status": "fallback_summary",
       "content_hash": "",
       "extracted_content": {
-        "headline": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-        "word_count": 37,
+        "headline": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+        "word_count": 33,
         "reading_time": "1 min read",
         "extraction_status": "fallback_summary",
         "sections_count": 1
       },
       "reported_facts": [
-        "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints.",
-        "Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count."
+        "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud.",
+        "Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required."
       ],
-      "what_changed": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints.",
-      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from frontier labs.",
+      "what_changed": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
+      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
       "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
-      "category": "AI Agents",
-      "category_confidence": 0.94,
-      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
-      "topic": "AI Agents",
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
       "source": "The Decoder",
       "tier": "Independent Journalism",
       "trust_tier": 2,
       "is_official": false,
-      "published": "Dec 28, 18:41 UTC",
-      "published_at": "2026-12-28T18:41:12+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
-      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
-      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "image_type": "category_fallback",
-      "image_credit": "AI Agents curation",
-      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
-      "company": "default",
+      "published": "Dec 29, 09:35 UTC",
+      "published_at": "2026-12-29T09:35:14+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
+      "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "openai",
       "reading_time": "1 min read",
       "key_points": [
-        "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints.",
-        "Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count."
+        "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud.",
+        "Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required."
       ],
-      "detailed_analysis": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints.\n\nEven the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
+      "detailed_analysis": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud.\n\nInteractive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required.",
       "audience_impact": {
-        "target": "For developers",
-        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI."
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
       },
-      "target_audience": "For developers",
-      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI.",
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 85,
+      "freshness_score": 100,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -2932,8 +2950,8 @@
       "score_reasons": [
         "+ Independent technology journalism desk (85 authority)"
       ],
-      "first_published_at": "2026-12-28T18:41:12+00:00",
-      "latest_updated_at": "2026-12-28T18:41:12+00:00",
+      "first_published_at": "2026-12-29T09:35:14+00:00",
+      "latest_updated_at": "2026-12-29T09:35:14+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -3011,7 +3029,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
       "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
@@ -3125,7 +3143,7 @@
       "is_official": true,
       "published": "Dec 23, 21:52 UTC",
       "published_at": "2026-12-23T21:52:19+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3241,7 +3259,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3355,7 +3373,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3469,7 +3487,7 @@
       "is_official": false,
       "published": "Dec 28, 22:30 UTC",
       "published_at": "2026-12-28T22:30:28+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -3491,7 +3509,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Techcrunch workflows.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -3514,142 +3532,117 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_31",
-      "article_id": "cluster_31",
-      "article_url": "articles/cluster_31.json",
-      "publisher_id": "google_deepmind",
-      "publisher_group_id": "google",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "impact_level": "Breakthrough",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "one_liner": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
-      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+      "id": "cluster_53",
+      "article_id": "cluster_53",
+      "article_url": "articles/cluster_53.json",
+      "publisher_id": "the_decoder",
+      "publisher_group_id": "the_decoder",
+      "article_type": "opinion_commentary",
+      "signal_badge": "Analysis & Opinion",
+      "impact_level": "Notable",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "one_liner": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
+      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
-      "ai_what_happened": "Google DeepMind published verified documentation on Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+      "ai_overview": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
+      "ai_what_happened": "The Decoder published verified documentation on Vague prompts are holding your AI coding agent back, new benchmark shows.",
       "ai_key_details": [
-        "Primary documentation verified from Google DeepMind."
+        "Primary documentation verified from The Decoder."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 from Google DeepMind.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by Google DeepMind for Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Vague prompts are holding your AI coding agent back, new benchmark shows from The Decoder.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for Vague prompts are holding your AI coding agent back, new benchmark shows; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 capabilities from Google DeepMind directly into technical workflows.",
+        "Developers": "Enables engineers to integrate Vague prompts are holding your AI coding agent back, new benchmark shows capabilities from The Decoder directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by Google DeepMind."
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
       },
-      "ai_whats_new": "Delivers Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 as documented in verified primary release notes from Google DeepMind.",
+      "ai_whats_new": "Delivers Vague prompts are holding your AI coding agent back, new benchmark shows as documented in verified primary release notes from The Decoder.",
       "ai_key_takeaways": [
         "Verified development tracked in Frontier Models.",
-        "Primary documentation available from Google DeepMind."
+        "Primary documentation available from The Decoder."
       ],
-      "ai_limitations": "First-party disclosures: Capability metrics reflect vendor-conducted benchmarks; independent third-party reproduction and long-term production validation remain ongoing.",
-      "original_source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "word_count": 15,
+      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
+      "original_source_url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+      "word_count": 37,
       "extraction_status": "fallback_summary",
       "content_hash": "",
       "extracted_content": {
-        "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "word_count": 15,
+        "headline": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+        "word_count": 37,
         "reading_time": "1 min read",
         "extraction_status": "fallback_summary",
         "sections_count": 1
       },
       "reported_facts": [
-        "Official development released and documented by Google DeepMind."
+        "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints.",
+        "Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count."
       ],
-      "what_changed": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Google.",
+      "what_changed": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints.",
+      "why_it_matters": "Advances AI Agents capabilities through verified primary disclosures from frontier labs.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Analytical Projection: Developments from Google may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.9,
-      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
-      "topic": "Frontier Models",
-      "source": "Google DeepMind",
-      "tier": "Official Lab",
-      "trust_tier": 1,
-      "is_official": true,
-      "published": "Dec 16, 20:03 UTC",
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "last_fetched_at": "2026-12-29T02:40:16.564620+00:00",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "image_type": "official_asset",
-      "image_credit": "Google announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "google",
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "topic": "AI Agents",
+      "source": "The Decoder",
+      "tier": "Independent Journalism",
+      "trust_tier": 2,
+      "is_official": false,
+      "published": "Dec 28, 18:41 UTC",
+      "published_at": "2026-12-28T18:41:12+00:00",
+      "last_fetched_at": "2026-12-29T10:07:40.158107+00:00",
+      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "image_type": "category_fallback",
+      "image_credit": "AI Agents curation",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "company": "default",
       "reading_time": "1 min read",
       "key_points": [
-        "Strategic development announced in Frontier Models."
+        "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints.",
+        "Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count."
       ],
-      "detailed_analysis": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1.",
+      "detailed_analysis": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints.\n\nEven the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
       "audience_impact": {
-        "target": "For everyday users",
-        "impact": "Enhances daily workflow speed and conversational assistance powered by Google."
+        "target": "For developers",
+        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI."
       },
-      "target_audience": "For everyday users",
-      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Google.",
-      "importance_score": 90,
-      "relevance_score": 95,
-      "freshness_score": 25,
+      "target_audience": "For developers",
+      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with frontier AI.",
+      "importance_score": 50,
+      "relevance_score": 70,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
-      "source_quality_score": 100,
-      "confidence_score": 100,
-      "pulse_score": 86.8,
-      "overall_score": 86.8,
-      "confidence_label": "high",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
+      "source_quality_score": 85,
+      "confidence_score": 85,
+      "pulse_score": 49.0,
+      "overall_score": 49.0,
+      "confidence_label": "medium",
+      "evidence_status": "single_source",
+      "evidence_label": "Single-Source Report",
       "independent_source_count": 1,
       "independent_publisher_count": 1,
       "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
+        "+ Independent technology journalism desk (85 authority)"
       ],
-      "first_published_at": "2026-12-16T20:03:38+00:00",
-      "latest_updated_at": "2026-12-15T09:55:26+00:00",
-      "eligible_for_top_developments": true,
-      "eligible_for_briefing": true,
-      "related_sources": [
-        {
-          "source_name": "Google DeepMind",
-          "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "article_id": "art_deepmind_blog_ed24d55ab0d5",
-          "publisher_id": "google_deepmind",
-          "publisher_group_id": "google",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        },
-        {
-          "source_name": "Google DeepMind",
-          "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "article_id": "art_deepmind_blog_9a7d97dbcee0",
-          "publisher_id": "google_deepmind",
-          "publisher_group_id": "google",
-          "source_type": "official",
-          "trust_tier": 1,
-          "is_primary_source": true,
-          "publisher_owns_feed": true
-        }
-      ],
-      "covered_by_sources_count": 3
+      "first_published_at": "2026-12-28T18:41:12+00:00",
+      "latest_updated_at": "2026-12-28T18:41:12+00:00",
+      "eligible_for_top_developments": false,
+      "eligible_for_briefing": false,
+      "related_sources": [],
+      "covered_by_sources_count": 1
     }
   ],
   "trending": [],
@@ -3754,7 +3747,7 @@
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
     },
     {
-      "title": "Joint Statement Cryptography",
+      "title": "Updating Claudes Constitution",
       "topic": "Frontier Models",
       "category": "Frontier Models",
       "article_type": "frontier_launch",
@@ -3764,17 +3757,17 @@
       "published_at": null,
       "first_published_at": "Recent",
       "latest_updated_at": "Recent",
-      "what_happened": "Official news announcement from Anthropic: Joint Statement Cryptography.",
-      "what_changed": "Official news announcement from Anthropic: Joint Statement Cryptography.",
-      "one_liner": "Official news announcement from Anthropic: Joint Statement Cryptography.",
-      "summary": "Official news announcement from Anthropic: Joint Statement Cryptography.",
+      "what_happened": "Official news announcement from Anthropic: Updating Claudes Constitution.",
+      "what_changed": "Official news announcement from Anthropic: Updating Claudes Constitution.",
+      "one_liner": "Official news announcement from Anthropic: Updating Claudes Constitution.",
+      "summary": "Official news announcement from Anthropic: Updating Claudes Constitution.",
       "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
       "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "Official news announcement from Anthropic: Joint Statement Cryptography.",
+      "detailed_analysis": "Official news announcement from Anthropic: Updating Claudes Constitution.",
       "key_points": [
-        "Official news announcement from Anthropic: Joint Statement Cryptography."
+        "Official news announcement from Anthropic: Updating Claudes Constitution."
       ],
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "link": "https://www.anthropic.com/news/updating-claudes-constitution",
       "source": "Anthropic Official News",
       "tier": "Official Lab",
       "audience_impact": {
@@ -3783,8 +3776,8 @@
       },
       "target_audience": "For practitioners & teams",
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
-      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+      "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+      "image_url": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg"
     }
   ],
   "developer_trends": [
@@ -3794,8 +3787,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 276996,
-      "forks": 63725,
+      "stars": 277105,
+      "forks": 63738,
       "language": "Python",
       "topics": [
         "ai",
@@ -3806,13 +3799,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 293,
-      "stars_gained_7d": 1772,
+      "stars_gained_24h": 335,
+      "stars_gained_7d": 1789,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+293); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+335); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-29T02:39:50Z",
-      "collected_at": "2026-12-29T02:40:13.612800+00:00"
+      "updated_at": "2026-12-29T10:07:07Z",
+      "collected_at": "2026-12-29T10:07:37.653478+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -3820,8 +3813,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 91375,
-      "forks": 16452,
+      "stars": 91460,
+      "forks": 16468,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -3832,13 +3825,13 @@
         "claude-code"
       ],
       "license": "MIT",
-      "stars_gained_24h": 335,
-      "stars_gained_7d": 1462,
+      "stars_gained_24h": 281,
+      "stars_gained_7d": 1485,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+335); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+281); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
-      "updated_at": "2026-12-28T18:52:34Z",
-      "collected_at": "2026-12-29T02:40:13.612800+00:00"
+      "updated_at": "2026-12-29T10:03:29Z",
+      "collected_at": "2026-12-29T10:07:37.653478+00:00"
     },
     {
       "repository": "open-webui/open-webui",
@@ -3846,8 +3839,8 @@
       "owner": "open-webui",
       "url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 162383,
-      "forks": 23519,
+      "stars": 162414,
+      "forks": 23520,
       "language": "Svelte",
       "topics": [
         "ai",
@@ -3858,13 +3851,13 @@
         "mcp"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 117,
-      "stars_gained_7d": 703,
+      "stars_gained_24h": 114,
+      "stars_gained_7d": 713,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+117); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+114); Active commit activity in the last 24h.",
       "created_at": "2023-10-06T22:08:27Z",
-      "updated_at": "2026-12-29T02:14:29Z",
-      "collected_at": "2026-12-29T02:40:13.612800+00:00"
+      "updated_at": "2026-12-29T05:13:00Z",
+      "collected_at": "2026-12-29T10:07:37.653478+00:00"
     },
     {
       "repository": "Shubhamsaboo/awesome-llm-apps",
@@ -3872,8 +3865,8 @@
       "owner": "Shubhamsaboo",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 149824,
-      "forks": 22144,
+      "stars": 149866,
+      "forks": 22149,
       "language": "Python",
       "topics": [
         "agents",
@@ -3882,13 +3875,13 @@
         "rag"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 163,
-      "stars_gained_7d": 1012,
+      "stars_gained_24h": 147,
+      "stars_gained_7d": 1024,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+163); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+147); Active commit activity in the last 24h.",
       "created_at": "2024-04-29T05:30:25Z",
       "updated_at": "2026-12-28T23:34:23Z",
-      "collected_at": "2026-12-29T02:40:13.612800+00:00"
+      "collected_at": "2026-12-29T10:07:37.653478+00:00"
     },
     {
       "repository": "infiniflow/ragflow",
@@ -3896,8 +3889,8 @@
       "owner": "infiniflow",
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 96290,
-      "forks": 11807,
+      "stars": 96350,
+      "forks": 11819,
       "language": "Go",
       "topics": [
         "agent-harness",
@@ -3908,13 +3901,13 @@
         "ai"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 327,
-      "stars_gained_7d": 517,
+      "stars_gained_24h": 296,
+      "stars_gained_7d": 568,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+327); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+296); Active commit activity in the last 24h.",
       "created_at": "2023-12-12T06:13:13Z",
-      "updated_at": "2026-12-29T02:36:59Z",
-      "collected_at": "2026-12-29T02:40:13.612800+00:00"
+      "updated_at": "2026-12-29T09:50:47Z",
+      "collected_at": "2026-12-29T10:07:37.653478+00:00"
     },
     {
       "repository": "morluto/rea",
@@ -3922,8 +3915,8 @@
       "owner": "morluto",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 514221,
-      "forks": 121844,
+      "stars": 514840,
+      "forks": 121927,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -3934,13 +3927,13 @@
         "cli"
       ],
       "license": "MIT",
-      "stars_gained_24h": 1465,
-      "stars_gained_7d": 7385,
+      "stars_gained_24h": 1661,
+      "stars_gained_7d": 7726,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+1465); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+1661); Active commit activity in the last 24h.",
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-29T02:37:34Z",
-      "collected_at": "2026-12-29T02:40:13.612800+00:00"
+      "updated_at": "2026-12-29T10:07:22Z",
+      "collected_at": "2026-12-29T10:07:37.653478+00:00"
     },
     {
       "repository": "affaan-m/ECC",
@@ -3948,8 +3941,8 @@
       "owner": "affaan-m",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 331123,
-      "forks": 48202,
+      "stars": 331348,
+      "forks": 48217,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -3960,13 +3953,13 @@
         "llm"
       ],
       "license": "MIT",
-      "stars_gained_24h": 664,
-      "stars_gained_7d": 4786,
+      "stars_gained_24h": 725,
+      "stars_gained_7d": 4872,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+664); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+725); Active commit activity in the last 24h.",
       "created_at": "2026-01-18T00:51:51Z",
       "updated_at": "2026-12-29T00:17:44Z",
-      "collected_at": "2026-12-29T02:40:13.612800+00:00"
+      "collected_at": "2026-12-29T10:07:37.653478+00:00"
     },
     {
       "repository": "n8n-io/n8n",
@@ -3974,8 +3967,8 @@
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 215875,
-      "forks": 62032,
+      "stars": 215914,
+      "forks": 62039,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -3986,13 +3979,13 @@
         "development"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 112,
-      "stars_gained_7d": 986,
+      "stars_gained_24h": 120,
+      "stars_gained_7d": 988,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+112); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+120); Active commit activity in the last 24h.",
       "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-29T00:21:39Z",
-      "collected_at": "2026-12-29T02:40:13.612800+00:00"
+      "updated_at": "2026-12-29T10:07:34Z",
+      "collected_at": "2026-12-29T10:07:37.653478+00:00"
     }
   ],
   "source_health_summary": {
@@ -4004,16 +3997,16 @@
     "valid_empty_sources_count": 0,
     "total_articles_received": 1791,
     "rejected_by_relevance_count": 3,
-    "rejected_by_freshness_count": 222,
-    "fresh_articles_accepted_count": 72,
-    "unique_article_count": 72
+    "rejected_by_freshness_count": 223,
+    "fresh_articles_accepted_count": 71,
+    "unique_article_count": 71
   },
   "source_health_details": [
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-29T02:37:24.949573+00:00",
-      "last_success_at": "2026-12-29T02:37:24.949573+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.052932+00:00",
+      "last_success_at": "2026-12-29T10:05:53.052932+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1492,
@@ -4024,8 +4017,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-29T02:37:24.950450+00:00",
-      "last_success_at": "2026-12-29T02:37:24.950450+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.053688+00:00",
+      "last_success_at": "2026-12-29T10:05:53.053688+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 28,
@@ -4036,20 +4029,20 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-29T02:37:24.951071+00:00",
-      "last_success_at": "2026-12-29T02:37:24.951071+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.054203+00:00",
+      "last_success_at": "2026-12-29T10:05:53.054203+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
-      "articles_accepted": 7,
+      "articles_accepted": 6,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-29T02:37:24.951769+00:00",
-      "last_success_at": "2026-12-29T02:37:24.951769+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.054874+00:00",
+      "last_success_at": "2026-12-29T10:05:53.054874+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 1,
@@ -4060,8 +4053,8 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-29T02:37:24.952374+00:00",
-      "last_success_at": "2026-12-29T02:37:24.952374+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.055282+00:00",
+      "last_success_at": "2026-12-29T10:05:53.055282+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
@@ -4072,8 +4065,8 @@
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-29T02:37:24.953568+00:00",
-      "last_success_at": "2026-12-29T02:37:24.953568+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.056416+00:00",
+      "last_success_at": "2026-12-29T10:05:53.056416+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 100,
@@ -4084,8 +4077,8 @@
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-29T02:37:24.957636+00:00",
-      "last_success_at": "2026-12-29T02:37:24.957636+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.059689+00:00",
+      "last_success_at": "2026-12-29T10:05:53.059689+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 10,
@@ -4096,8 +4089,8 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-29T02:37:24.958706+00:00",
-      "last_success_at": "2026-12-29T02:37:24.958706+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.060693+00:00",
+      "last_success_at": "2026-12-29T10:05:53.060693+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -4108,10 +4101,10 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-29T02:37:24.968098+00:00",
-      "last_success_at": "2026-12-29T02:37:24.968098+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.069125+00:00",
+      "last_success_at": "2026-12-29T10:05:53.069125+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 20,
       "articles_accepted": 7,
       "error_type": null,
@@ -4120,10 +4113,10 @@
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-29T02:37:24.970203+00:00",
-      "last_success_at": "2026-12-29T02:37:24.970203+00:00",
+      "last_attempt_at": "2026-12-29T10:05:53.071855+00:00",
+      "last_success_at": "2026-12-29T10:05:53.071855+00:00",
       "fetch_status": "success",
-      "http_status": 304,
+      "http_status": 200,
       "articles_received": 10,
       "articles_accepted": 9,
       "error_type": null,
@@ -4131,14 +4124,14 @@
     }
   ],
   "extraction_telemetry": {
-    "extraction_attempts": 16,
+    "extraction_attempts": 15,
     "successful_full_body_extractions": 8,
     "cached_content": 8,
-    "rss_only_fallbacks": 8,
+    "rss_only_fallbacks": 7,
     "blocked_pages": 0,
     "missing_content": 0,
     "average_extracted_word_count": 1000.9,
     "ai_enhancement_success": 0,
-    "ai_fallback_usage": 16
+    "ai_fallback_usage": 15
   }
 }
