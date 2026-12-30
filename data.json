@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
   "data_status": "fresh",
-  "generated_at": "2026-12-30T03:52:50.798745+00:00",
-  "last_successful_update": "2026-12-30T03:52:50.798745+00:00",
-  "last_attempt_at": "2026-12-30T03:52:50.798745+00:00",
+  "generated_at": "2026-12-30T12:00:18.397284+00:00",
+  "last_successful_update": "2026-12-30T12:00:18.397284+00:00",
+  "last_attempt_at": "2026-12-30T12:00:18.397284+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
-    "total_developments_today": 65,
-    "last_updated": "2026-12-30T03:52:50.798745+00:00",
+    "total_developments_today": 66,
+    "last_updated": "2026-12-30T12:00:18.397284+00:00",
     "briefing_text": "Today's AI developments span Frontier Models, AI Agents, and AI Safety. Research and engineering teams are focusing on verifiable model evaluations, practical agentic workflows, and production reliability.",
     "top_developments": [
       {
@@ -31,21 +31,23 @@
         ]
       },
       {
-        "title": "Hacker steals code from two of Google's Gemini AI models",
-        "topic": "AI Safety",
-        "category": "AI Safety",
+        "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+        "topic": "Frontier Models",
+        "category": "Frontier Models",
         "source": "The Decoder",
-        "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+        "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
         "article_type": "security_vulnerability",
         "signal_badge": "Security & Policy",
-        "what_changed": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
-        "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Google.",
-        "target_audience": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for frontier AI.",
-        "score": 77.4,
+        "what_changed": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.",
+        "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
+        "target_audience": "For AI researchers & safety teams",
+        "impact": "Exposes conversational vulnerability, alignment limits, and unintended persona behaviors in frontier AI models.",
+        "score": 81.2,
         "score_reasons": [
           "+ Material security vulnerability development (+30 impact)",
-          "+ Independent technology journalism desk (85 authority)"
+          "+ Demonstrable technical significance: jailbreak (+8 tech)",
+          "+ Independent technology journalism desk (85 authority)",
+          "+ Corroborated by 2 independent publishers (+10 evidence)"
         ]
       },
       {
@@ -147,21 +149,23 @@
       ]
     },
     {
-      "title": "Hacker steals code from two of Google's Gemini AI models",
-      "topic": "AI Safety",
-      "category": "AI Safety",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "topic": "Frontier Models",
+      "category": "Frontier Models",
       "source": "The Decoder",
-      "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
       "article_type": "security_vulnerability",
       "signal_badge": "Security & Policy",
-      "what_changed": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
-      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Google.",
-      "target_audience": "For businesses & compliance teams",
-      "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for frontier AI.",
-      "score": 77.4,
+      "what_changed": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
+      "target_audience": "For AI researchers & safety teams",
+      "impact": "Exposes conversational vulnerability, alignment limits, and unintended persona behaviors in frontier AI models.",
+      "score": 81.2,
       "score_reasons": [
         "+ Material security vulnerability development (+30 impact)",
-        "+ Independent technology journalism desk (85 authority)"
+        "+ Demonstrable technical significance: jailbreak (+8 tech)",
+        "+ Independent technology journalism desk (85 authority)",
+        "+ Corroborated by 2 independent publishers (+10 evidence)"
       ]
     },
     {
@@ -241,19 +245,19 @@
       ]
     }
   ],
-  "takeaway": "Leading AI laboratories are imposing operational constraints and safety cases on their internal frontier research workloads while expanding tailored capabilities for enterprise workflows like finance and game development. Concurrently, collaborative evaluations have uncovered legacy cryptographic weaknesses, prompting heightened caution regarding autonomous model self-improvement.",
+  "takeaway": "Leading AI laboratories are imposing operational constraints and formalized safety processes on their internal development workflows while selectively rolling out high-capability models to specialized domain partners. Concurrently, collaborative threat discoveries and self-regulated research limits highlight an industry-wide focus on maintaining human oversight over recursive capability growth.",
   "trends": [
     {
-      "title": "Frontier Labs Implement Guardrails on AI-Assisted Model Research and Deployment",
+      "title": "Frontier AI Labs Implement Operational Speed Limits and Workload Approvals for Research",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "trend_type": "emerging_theme",
       "article_type": "policy_regulation",
       "signal_badge": "Security & Policy",
-      "theme_relationship": "Both OpenAI and Anthropic are establishing formalized oversight protocols\u2014such as mandatory safety cases, capability research waiting periods, and pretraining restrictions\u2014to prevent unconstrained recursive model improvement.",
+      "theme_relationship": "Both OpenAI and Anthropic are introducing formal institutional controls\u2014mandatory safety cases and research waiting periods\u2014to govern how new capabilities are developed and deployed internally.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Every research workload at OpenAI involving inference must now have an approved safety case prior to execution.",
+          "text": "OpenAI mandates an approved safety case for every research job involving inference before execution.",
           "evidence": [
             {
               "article_id": "art_openai_news_2a888c4b8849",
@@ -273,7 +277,7 @@
         },
         {
           "claim_id": "claim_2",
-          "text": "Anthropic tested a 14-day waiting period where new frontier models can only be used for safety research rather than capability expansion.",
+          "text": "Anthropic piloted a 14-day waiting period where new frontier models can be used exclusively for safety work rather than capabilities research.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_b6f2d933614f",
@@ -285,26 +289,6 @@
               "is_official": true,
               "source_type": "official",
               "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
-              "text_verified": false
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        },
-        {
-          "claim_id": "claim_3",
-          "text": "Anthropic plans to block the use of its upcoming Opus model for pretraining research in LLM development.",
-          "evidence": [
-            {
-              "article_id": "art_anthropic_news_ca97b56ca639",
-              "canonical_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "source_type": "official",
-              "supporting_excerpt": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
               "text_verified": false
             }
           ],
@@ -336,46 +320,32 @@
           "source_type": "official",
           "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
           "text_verified": false
-        },
-        {
-          "article_id": "art_anthropic_news_ca97b56ca639",
-          "canonical_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "source_type": "official",
-          "supporting_excerpt": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
-          "text_verified": false
         }
       ],
-      "what_happened": "OpenAI instituted required safety cases for all research jobs involving model reasoning following the Hugging Face incident, while Anthropic piloted a 14-day capability research waiting period and plans to restrict Claude from pretraining research.",
-      "what_changed": "OpenAI instituted required safety cases for all research jobs involving model reasoning following the Hugging Face incident, while Anthropic piloted a 14-day capability research waiting period and plans to restrict Claude from pretraining research.",
-      "why_it_matters": "Formalized safeguards ensure humans retain oversight over automated research loops and prevent models from unsupervised capability acceleration.",
+      "what_happened": "OpenAI established a requirement that all model reasoning research workloads have approved safety cases, while Anthropic completed a 14-day waiting period pilot that pauses capabilities research on new frontier models.",
+      "what_changed": "OpenAI established a requirement that all model reasoning research workloads have approved safety cases, while Anthropic completed a 14-day waiting period pilot that pauses capabilities research on new frontier models.",
+      "why_it_matters": "Instituting operational delays and verification gates restricts unmonitored development cycles and mitigates the risks of uncontrolled recursive model capabilities.",
       "who_affected": "AI Practitioners",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across Open Source AI.",
-      "category": "Open Source AI",
-      "category_confidence": 0.93,
-      "category_rationale": "Matched open weights release, open-source model repository, or self-hosted runtime tooling",
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
       "source": "OpenAI News, Anthropic Official News",
       "tier": "Official Lab",
       "status": "emerging_theme",
       "evidence_article_ids": [
         "art_openai_news_2a888c4b8849",
-        "art_anthropic_news_b6f2d933614f",
-        "art_anthropic_news_ca97b56ca639"
+        "art_anthropic_news_b6f2d933614f"
       ],
       "evidence_urls": [
         "https://openai.com/index/openai-safety-cases-update",
-        "https://www.anthropic.com/news/piloting-a-speed-limit",
-        "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
       ],
-      "topic": "Open Source AI",
+      "topic": "Frontier Models",
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
@@ -388,24 +358,24 @@
       "target_audience": "For businesses & compliance teams",
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
       "claim_corroboration": 1,
-      "trend_signal_diversity": 3,
+      "trend_signal_diversity": 2,
       "evidence_status": "emerging_theme",
-      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
+      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI instituted required safety cases for all research jobs involving inference following the Hugging Face incident, while Anthropic piloted a 14-day capability research waiting period and plans to restrict Claude from pretraining research.",
-        "Formalized safeguards ensure humans retain oversight over automated research loops and prevent models from unsupervised capability acceleration."
+        "OpenAI established a requirement that all inference research workloads have approved safety cases, while Anthropic completed a 14-day waiting period pilot that pauses capabilities research on new frontier models.",
+        "Instituting operational delays and verification gates restricts unmonitored development cycles and mitigates the risks of uncontrolled recursive model capabilities."
       ],
-      "detailed_analysis": "OpenAI instituted required safety cases for all research jobs involving inference following the Hugging Face incident, while Anthropic piloted a 14-day capability research waiting period and plans to restrict Claude from pretraining research.",
+      "detailed_analysis": "OpenAI established a requirement that all inference research workloads have approved safety cases, while Anthropic completed a 14-day waiting period pilot that pauses capabilities research on new frontier models.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Frontier Labs Implement Guardrails on AI-Assisted Model Research and Deployment",
+      "image_alt": "Visual representation for Frontier AI Labs Implement Operational Speed Limits and Workload Approvals for Research",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Anthropic and OpenAI Jointly Discover Mathematical Vulnerabilities in Existing Cryptography",
+      "title": "Anthropic and OpenAI Independently Detect Fundamental Flaws in Internet Cryptography",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "trend_type": "single_development",
       "article_type": "security_vulnerability",
@@ -414,7 +384,7 @@
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Anthropic and OpenAI researchers independently identified pre-existing mathematical weaknesses in foundational internet cryptographic protocols.",
+          "text": "Anthropic and OpenAI researchers independently identified underlying mathematical weaknesses in internet cryptography that do not impact NIST post-quantum standards.",
           "evidence": [
             {
               "article_id": "art_anthropic_news_f33736d5d378",
@@ -425,7 +395,7 @@
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
               "text_verified": false
             }
           ],
@@ -443,22 +413,22 @@
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
           "text_verified": false
         }
       ],
-      "what_happened": "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in legacy internet cryptography during testing of unreleased models.",
-      "what_changed": "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in legacy internet cryptography during testing of unreleased models.",
-      "why_it_matters": "While posing no immediate public danger or impact on NIST post-quantum standards, the findings demonstrate AI's capacity to audit foundational mathematical security frameworks.",
-      "who_affected": "Developers",
+      "what_happened": "Researchers at Anthropic and OpenAI independently identified mathematical weaknesses in internet cryptography while evaluating unreleased models.",
+      "what_changed": "Researchers at Anthropic and OpenAI independently identified mathematical weaknesses in internet cryptography while evaluating unreleased models.",
+      "why_it_matters": "The discoveries expose foundational vulnerabilities in legacy mathematical assumptions without compromising NIST's post-quantum encryption standards.",
+      "who_affected": "Enterprises",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Impacts roadmap decisions across AI Safety.",
-      "category": "AI Safety",
-      "category_confidence": 0.95,
-      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
       "source": "Anthropic Official News",
       "tier": "Official Lab",
       "status": "official_announcement",
@@ -468,46 +438,46 @@
       "evidence_urls": [
         "https://www.anthropic.com/news/joint-statement-cryptography"
       ],
-      "topic": "AI Safety",
+      "topic": "Frontier Models",
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Developers"
+        "Enterprises"
       ],
       "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai."
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
       },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
       "evidence_status": "official_announcement",
       "evidence_label": "Official Announcement",
       "independent_source_count": 1,
       "key_points": [
-        "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in legacy internet cryptography during testing of unreleased models.",
-        "While posing no immediate public danger or impact on NIST post-quantum standards, the findings demonstrate AI's capacity to audit foundational mathematical security frameworks."
+        "Researchers at Anthropic and OpenAI independently identified mathematical weaknesses in internet cryptography while evaluating unreleased models.",
+        "The discoveries expose foundational vulnerabilities in legacy mathematical assumptions without compromising NIST's post-quantum encryption standards."
       ],
-      "detailed_analysis": "Researchers at Anthropic and OpenAI independently identified mathematical vulnerabilities in legacy internet cryptography during testing of unreleased models.",
+      "detailed_analysis": "Researchers at Anthropic and OpenAI independently identified mathematical weaknesses in internet cryptography while evaluating unreleased models.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Anthropic and OpenAI Jointly Discover Mathematical Vulnerabilities in Existing Cryptography",
+      "image_alt": "Visual representation for Anthropic and OpenAI Independently Detect Fundamental Flaws in Internet Cryptography",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "OpenAI Launches OpenAI Voyager Program to Advance Scientific and Technical Discovery",
+      "title": "OpenAI Launches Voyager Early-Access Program for Scientific and Domain Applications",
       "link": "https://openai.com/index/voyager",
       "trend_type": "emerging_theme",
       "article_type": "frontier_launch",
       "signal_badge": "Frontier Launch",
-      "theme_relationship": "OpenAI has grouped specialized capability deployments, including scientific acceleration through GPT-Ada and game development tools, under the unified OpenAI Voyager initiative.",
+      "theme_relationship": "OpenAI's introduction of the Voyager initiative serves as a shared deployment vehicle for specialized models across scientific research and game development.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "OpenAI Voyager provides select organizations access to advanced AI models to solve longstanding technical problems.",
+          "text": "OpenAI created the Voyager program to grant organizations and researchers access to advanced capability leaps.",
           "evidence": [
             {
               "article_id": "art_openai_news_00044eaee0ca",
@@ -527,7 +497,7 @@
         },
         {
           "claim_id": "claim_2",
-          "text": "Physicists utilized GPT-Ada, the initial model released under Voyager, to make progress on decade-old scientific problems.",
+          "text": "GPT-Ada is the first model distributed through OpenAI Voyager and has been utilized by physicists on decades-old problems.",
           "evidence": [
             {
               "article_id": "art_openai_news_d5a387028136",
@@ -547,7 +517,7 @@
         },
         {
           "claim_id": "claim_3",
-          "text": "OpenAI Voyager is granting game development organizations access to AI models to accelerate prototyping and feature testing.",
+          "text": "OpenAI is extending Voyager access to select studios to reduce iteration times in game development.",
           "evidence": [
             {
               "article_id": "art_openai_news_e65dac97d0c8",
@@ -604,10 +574,10 @@
           "text_verified": false
         }
       ],
-      "what_happened": "OpenAI unveiled the Voyager program, offering enterprises and researchers access to advanced models such as GPT-Ada to address complex problems in physics and game engineering.",
-      "what_changed": "OpenAI unveiled the Voyager program, offering enterprises and researchers access to advanced models such as GPT-Ada to address complex problems in physics and game engineering.",
-      "why_it_matters": "The program provides external institutions with domain-adapted frontier models to accelerate complex research iterations and development cycles.",
-      "who_affected": "Enterprises",
+      "what_happened": "OpenAI introduced the Voyager program, offering specialized models such as GPT-Ada to advance long-standing physics challenges and game development workflows.",
+      "what_changed": "OpenAI introduced the Voyager program, offering specialized models such as GPT-Ada to advance long-standing physics challenges and game development workflows.",
+      "why_it_matters": "Providing curated early access to advanced frontier models helps validate domain-specific computational capabilities in scientific research and complex creative industries.",
+      "who_affected": "Developers",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
@@ -633,34 +603,34 @@
       "company": "openai",
       "reading_time": "1 min read",
       "audience_pills": [
-        "Enterprises"
+        "Developers"
       ],
       "audience_impact": {
-        "target": "For enterprise operators",
-        "impact": "Demonstrates practical operational automation and procurement pathways using Openai."
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
       },
-      "target_audience": "For enterprise operators",
-      "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using Openai.",
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 3,
       "evidence_status": "emerging_theme",
       "evidence_label": "Emerging Theme (3 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI unveiled the Voyager program, offering enterprises and researchers access to advanced models such as GPT-Ada to address complex problems in physics and game engineering.",
-        "The program provides external institutions with domain-adapted frontier models to accelerate complex research iterations and development cycles."
+        "OpenAI introduced the Voyager program, offering specialized models such as GPT-Ada to advance long-standing physics challenges and game development workflows.",
+        "Providing curated early access to advanced frontier models helps validate domain-specific computational capabilities in scientific research and complex creative industries."
       ],
-      "detailed_analysis": "OpenAI unveiled the Voyager program, offering enterprises and researchers access to advanced models such as GPT-Ada to address complex problems in physics and game engineering.",
+      "detailed_analysis": "OpenAI introduced the Voyager program, offering specialized models such as GPT-Ada to advance long-standing physics challenges and game development workflows.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI Launches OpenAI Voyager Program to Advance Scientific and Technical Discovery",
+      "image_alt": "Visual representation for OpenAI Launches Voyager Early-Access Program for Scientific and Domain Applications",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "OpenAI Ships Domain-Specific Tooling with GPT-6.3 Astra and Full-Duplex Multimodal Models",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "OpenAI Releases GPT-Live-1.2 Featuring Full-Duplex Video and Voice Integration",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "trend_type": "single_development",
       "article_type": "frontier_launch",
       "signal_badge": "Frontier Launch",
@@ -668,7 +638,100 @@
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "GPT-6.3 Astra introduces upgraded financial reasoning, judgment, and search tools within ChatGPT for Financial Services.",
+          "text": "GPT-Live-1.2 enables simultaneous listening, speaking, and visual processing in a continuous back-and-forth interaction.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_43aa5d408fd1",
+              "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_openai_news_43aa5d408fd1",
+          "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "OpenAI launched GPT-Live-1.2, integrating simultaneous voice interaction with native support for full-duplex live video feeds.",
+      "what_changed": "OpenAI launched GPT-Live-1.2, integrating simultaneous voice interaction with native support for full-duplex live video feeds.",
+      "why_it_matters": "Real-time, multimodal full-duplex input expands the utility of conversational assistants into continuous visual feedback and live instruction scenarios.",
+      "who_affected": "Consumers",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "source": "OpenAI News",
+      "tier": "Official Lab",
+      "status": "official_announcement",
+      "evidence_article_ids": [
+        "art_openai_news_43aa5d408fd1"
+      ],
+      "evidence_urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "topic": "Frontier Models",
+      "company": "openai",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Consumers"
+      ],
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "evidence_status": "official_announcement",
+      "evidence_label": "Official Announcement",
+      "independent_source_count": 1,
+      "key_points": [
+        "OpenAI launched GPT-Live-1.2, integrating simultaneous voice interaction with native support for full-duplex live video feeds.",
+        "Real-time, multimodal full-duplex input expands the utility of conversational assistants into continuous visual feedback and live instruction scenarios."
+      ],
+      "detailed_analysis": "OpenAI launched GPT-Live-1.2, integrating simultaneous voice interaction with native support for full-duplex live video feeds.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for OpenAI Releases GPT-Live-1.2 Featuring Full-Duplex Video and Voice Integration",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "OpenAI Broadens Domain-Specific Offerings with GPT-6.3 Astra in Financial Services and Marketing",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "trend_type": "emerging_theme",
+      "article_type": "sdk_api_update",
+      "signal_badge": "Developer SDK",
+      "theme_relationship": "OpenAI is structuring tailored vertical solutions by pairing specialized model releases like GPT-6.3 Astra with dedicated industry workflows.",
+      "claims": [
+        {
+          "claim_id": "claim_1",
+          "text": "ChatGPT for Financial Services incorporates GPT-6.3 Astra to provide upgraded financial reasoning, judgment, and search capabilities.",
           "evidence": [
             {
               "article_id": "art_openai_news_ab29ee90efda",
@@ -688,18 +751,18 @@
         },
         {
           "claim_id": "claim_2",
-          "text": "GPT-Live-1.2 enables ChatGPT to process full-duplex video, voice, and listening simultaneously in real time.",
+          "text": "OpenAI launched ChatGPT for Marketing with a dedicated plugin to build complete campaigns from single prompts.",
           "evidence": [
             {
-              "article_id": "art_openai_news_43aa5d408fd1",
-              "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+              "article_id": "art_openai_news_30003ca773b8",
+              "canonical_url": "https://openai.com/index/market-beyond-your-means",
               "publisher_id": "openai",
               "publisher_group_id": "openai",
               "source_name": "OpenAI News",
               "trust_tier": 1,
               "is_official": true,
               "source_type": "official",
-              "supporting_excerpt": "With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
+              "supporting_excerpt": "Today we\u2019re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have.",
               "text_verified": false
             }
           ],
@@ -721,21 +784,21 @@
           "text_verified": false
         },
         {
-          "article_id": "art_openai_news_43aa5d408fd1",
-          "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "article_id": "art_openai_news_30003ca773b8",
+          "canonical_url": "https://openai.com/index/market-beyond-your-means",
           "publisher_id": "openai",
           "publisher_group_id": "openai",
           "source_name": "OpenAI News",
           "trust_tier": 1,
           "is_official": true,
           "source_type": "official",
-          "supporting_excerpt": "With GPT\u2011Live\u20111.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you\u2019re used to with earlier GPT\u2011Live models.",
+          "supporting_excerpt": "Today we\u2019re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have.",
           "text_verified": false
         }
       ],
-      "what_happened": "OpenAI rolled out GPT-6.3 Astra to enhance ChatGPT for Financial Services and introduced GPT-Live-1.2 with native full-duplex video support.",
-      "what_changed": "OpenAI rolled out GPT-6.3 Astra to enhance ChatGPT for Financial Services and introduced GPT-Live-1.2 with native full-duplex video support.",
-      "why_it_matters": "These releases improve vertical financial reasoning workflows and enable simultaneous real-time visual and conversational interactions for end users.",
+      "what_happened": "OpenAI upgraded ChatGPT for Financial Services using the GPT-6.3 Astra model and unveiled a specialized ChatGPT for Marketing tool.",
+      "what_changed": "OpenAI upgraded ChatGPT for Financial Services using the GPT-6.3 Astra model and unveiled a specialized ChatGPT for Marketing tool.",
+      "why_it_matters": "Tailoring foundation models directly to regulated domains and corporate marketing functions reduces the friction of enterprise deployment.",
       "who_affected": "Enterprises",
       "affected_stakeholders": [
         "Developers",
@@ -747,14 +810,14 @@
       "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
       "source": "OpenAI News",
       "tier": "Official Lab",
-      "status": "official_announcement",
+      "status": "emerging_theme",
       "evidence_article_ids": [
         "art_openai_news_ab29ee90efda",
-        "art_openai_news_43aa5d408fd1"
+        "art_openai_news_30003ca773b8"
       ],
       "evidence_urls": [
         "https://openai.com/index/chatgpt-financial-services-updates",
-        "https://openai.com/index/introducing-gpt-live-1-2"
+        "https://openai.com/index/market-beyond-your-means"
       ],
       "topic": "Frontier Models",
       "company": "openai",
@@ -770,17 +833,17 @@
       "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 2,
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "OpenAI rolled out GPT-6.3 Astra to enhance ChatGPT for Financial Services and introduced GPT-Live-1.2 with native full-duplex video support.",
-        "These releases improve vertical financial reasoning workflows and enable simultaneous real-time visual and conversational interactions for end users."
+        "OpenAI upgraded ChatGPT for Financial Services using the GPT-6.3 Astra model and unveiled a specialized ChatGPT for Marketing tool.",
+        "Tailoring foundation models directly to regulated domains and corporate marketing functions reduces the friction of enterprise deployment."
       ],
-      "detailed_analysis": "OpenAI rolled out GPT-6.3 Astra to enhance ChatGPT for Financial Services and introduced GPT-Live-1.2 with native full-duplex video support.",
+      "detailed_analysis": "OpenAI upgraded ChatGPT for Financial Services using the GPT-6.3 Astra model and unveiled a specialized ChatGPT for Marketing tool.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for OpenAI Ships Domain-Specific Tooling with GPT-6.3 Astra and Full-Duplex Multimodal Models",
+      "image_alt": "Visual representation for OpenAI Broadens Domain-Specific Offerings with GPT-6.3 Astra in Financial Services and Marketing",
       "image_type": "official_asset",
       "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
@@ -855,7 +918,7 @@
       "is_official": true,
       "published": "Dec 29, 16:52 UTC",
       "published_at": "2026-12-29T16:52:04+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -877,7 +940,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -969,7 +1032,7 @@
       "is_official": true,
       "published": "Dec 29, 16:50 UTC",
       "published_at": "2026-12-29T16:50:05+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -992,7 +1055,7 @@
       "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Amazon.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 100,
@@ -1054,6 +1117,147 @@
       "covered_by_sources_count": 4
     },
     {
+      "id": "cluster_45",
+      "article_id": "cluster_45",
+      "article_url": "articles/cluster_45.json",
+      "publisher_id": "the_decoder",
+      "publisher_group_id": "the_decoder",
+      "article_type": "security_vulnerability",
+      "signal_badge": "Security & Policy",
+      "impact_level": "Major",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "one_liner": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+      "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+      "ai_what_happened": "The Decoder published verified documentation on Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6.",
+      "ai_key_details": [
+        "Primary documentation verified from The Decoder."
+      ],
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 from The Decoder.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 capabilities from The Decoder directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
+      },
+      "ai_whats_new": "Delivers Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 as documented in verified primary release notes from The Decoder.",
+      "ai_key_takeaways": [
+        "Verified development tracked in Frontier Models.",
+        "Primary documentation available from The Decoder."
+      ],
+      "ai_limitations": "Multi-source reporting: Findings corroborated across multiple journalism desks; operational performance will vary by enterprise deployment scale.",
+      "original_source_url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+      "word_count": 40,
+      "extraction_status": "fallback_summary",
+      "content_hash": "",
+      "extracted_content": {
+        "headline": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+        "word_count": 40,
+        "reading_time": "1 min read",
+        "extraction_status": "fallback_summary",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.",
+        "The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion."
+      ],
+      "what_changed": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Independently corroborated across multiple reporting outlets; production performance will vary depending on deployed infrastructure and workload characteristics.",
+      "claim_corroboration": 2,
+      "trend_signal_diversity": 1,
+      "category": "Frontier Models",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "topic": "Frontier Models",
+      "source": "The Decoder",
+      "tier": "Independent Journalism",
+      "trust_tier": 2,
+      "is_official": false,
+      "published": "Dec 30, 11:21 UTC",
+      "published_at": "2026-12-30T11:21:33+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
+      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "image_type": "official_asset",
+      "image_credit": "Anthropic announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "anthropic",
+      "reading_time": "1 min read",
+      "key_points": [
+        "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.",
+        "The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion."
+      ],
+      "detailed_analysis": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.\n\nThe company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+      "audience_impact": {
+        "target": "For AI researchers & safety teams",
+        "impact": "Exposes conversational vulnerability, alignment limits, and unintended persona behaviors in Anthropic models."
+      },
+      "target_audience": "For AI researchers & safety teams",
+      "audience_impact_statement": "Exposes conversational vulnerability, alignment limits, and unintended persona behaviors in Anthropic models.",
+      "importance_score": 80,
+      "relevance_score": 95,
+      "freshness_score": 100,
+      "coverage_score": 75,
+      "popularity_score": 75,
+      "source_quality_score": 95,
+      "confidence_score": 95,
+      "pulse_score": 81.2,
+      "overall_score": 81.2,
+      "confidence_label": "high",
+      "evidence_status": "independently_corroborated",
+      "evidence_label": "Covered by 2 independent sources",
+      "independent_source_count": 2,
+      "independent_publisher_count": 2,
+      "score_reasons": [
+        "+ Material security vulnerability development (+30 impact)",
+        "+ Demonstrable technical significance: jailbreak (+8 tech)",
+        "+ Independent technology journalism desk (85 authority)",
+        "+ Corroborated by 2 independent publishers (+10 evidence)"
+      ],
+      "first_published_at": "2026-12-30T11:21:33+00:00",
+      "latest_updated_at": "2026-12-29T14:02:07+00:00",
+      "eligible_for_top_developments": true,
+      "eligible_for_briefing": true,
+      "related_sources": [
+        {
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "article_id": "art_the_verge_ai_c369623c3c12",
+          "publisher_id": "the_verge",
+          "publisher_group_id": "vox_media",
+          "source_type": "publication",
+          "trust_tier": 2,
+          "is_primary_source": false,
+          "publisher_owns_feed": true
+        },
+        {
+          "source_name": "The Decoder",
+          "source_url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+          "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "article_id": "art_the_decoder_c8628062e919",
+          "publisher_id": "the_decoder",
+          "publisher_group_id": "the_decoder",
+          "source_type": "publication",
+          "trust_tier": 2,
+          "is_primary_source": false,
+          "publisher_owns_feed": true
+        }
+      ],
+      "covered_by_sources_count": 3
+    },
+    {
       "id": "cluster_59",
       "article_id": "cluster_59",
       "article_url": "articles/cluster_59.json",
@@ -1062,36 +1266,36 @@
       "article_type": "security_vulnerability",
       "signal_badge": "Security & Policy",
       "impact_level": "Major",
-      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
       "one_liner": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
       "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
       "ai_overview": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
-      "ai_what_happened": "The Decoder published verified documentation on Hacker steals code from two of Google's Gemini AI models.",
+      "ai_what_happened": "The Decoder published verified documentation on Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too.",
       "ai_key_details": [
         "Primary documentation verified from The Decoder."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Hacker steals code from two of Google's Gemini AI models from The Decoder.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for Hacker steals code from two of Google's Gemini AI models; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too from The Decoder.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Hacker steals code from two of Google's Gemini AI models capabilities from The Decoder directly into technical workflows.",
+        "Developers": "Enables engineers to integrate Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too capabilities from The Decoder directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
         "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
       },
-      "ai_whats_new": "Delivers Hacker steals code from two of Google's Gemini AI models as documented in verified primary release notes from The Decoder.",
+      "ai_whats_new": "Delivers Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too as documented in verified primary release notes from The Decoder.",
       "ai_key_takeaways": [
         "Verified development tracked in Frontier Models.",
         "Primary documentation available from The Decoder."
       ],
       "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by The Decoder; awaiting further vendor confirmation or technical documentation.",
-      "original_source_url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+      "original_source_url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
       "word_count": 45,
       "extraction_status": "fallback_summary",
       "content_hash": "",
       "extracted_content": {
-        "headline": "Hacker steals code from two of Google's Gemini AI models",
+        "headline": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
         "word_count": 45,
         "reading_time": "1 min read",
         "extraction_status": "fallback_summary",
@@ -1102,12 +1306,12 @@
         "The company found no signs that the attacker accessed user data."
       ],
       "what_changed": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
-      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Google.",
+      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from frontier labs.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Analytical Projection: Developments from Google may influence engineering roadmaps and ecosystem integration standards.",
+      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
       "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
@@ -1119,17 +1323,17 @@
       "tier": "Independent Journalism",
       "trust_tier": 2,
       "is_official": false,
-      "published": "Dec 29, 17:35 UTC",
-      "published_at": "2026-12-29T17:35:23+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
-      "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
-      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Hacker steals code from two of Google's Gemini AI models",
-      "image_type": "official_asset",
-      "image_credit": "Google announcement visual",
+      "published": "Dec 30, 10:08 UTC",
+      "published_at": "2026-12-30T10:08:23+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
+      "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "image_type": "category_fallback",
+      "image_credit": "AI Safety curation",
       "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
-      "company": "google",
+      "company": "default",
       "reading_time": "1 min read",
       "key_points": [
         "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
@@ -1138,13 +1342,13 @@
       "detailed_analysis": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nThe company found no signs that the attacker accessed user data.",
       "audience_impact": {
         "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google."
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for frontier AI."
       },
       "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google.",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for frontier AI.",
       "importance_score": 90,
       "relevance_score": 95,
-      "freshness_score": 85,
+      "freshness_score": 100,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1160,8 +1364,8 @@
         "+ Material security vulnerability development (+30 impact)",
         "+ Independent technology journalism desk (85 authority)"
       ],
-      "first_published_at": "2026-12-29T17:35:23+00:00",
-      "latest_updated_at": "2026-12-29T17:35:23+00:00",
+      "first_published_at": "2026-12-30T10:08:23+00:00",
+      "latest_updated_at": "2026-12-30T10:08:23+00:00",
       "eligible_for_top_developments": true,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -1236,7 +1440,7 @@
       "is_official": true,
       "published": "Dec 27, 14:50 UTC",
       "published_at": "2026-12-27T14:50:31+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -1366,7 +1570,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1482,7 +1686,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -1612,7 +1816,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://www.anthropic.com/news/updating-claudes-constitution",
       "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
       "image_url": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
@@ -1659,9 +1863,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_43",
-      "article_id": "cluster_43",
-      "article_url": "articles/cluster_43.json",
+      "id": "cluster_44",
+      "article_id": "cluster_44",
+      "article_url": "articles/cluster_44.json",
       "publisher_id": "the_verge",
       "publisher_group_id": "vox_media",
       "article_type": "policy_regulation",
@@ -1726,7 +1930,7 @@
       "is_official": false,
       "published": "Dec 29, 13:00 UTC",
       "published_at": "2026-12-29T13:00:00+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -1749,7 +1953,7 @@
       "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Verge.",
       "importance_score": 80,
       "relevance_score": 70,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1773,9 +1977,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_45",
-      "article_id": "cluster_45",
-      "article_url": "articles/cluster_45.json",
+      "id": "cluster_46",
+      "article_id": "cluster_46",
+      "article_url": "articles/cluster_46.json",
       "publisher_id": "the_verge",
       "publisher_group_id": "vox_media",
       "article_type": "policy_regulation",
@@ -1840,7 +2044,7 @@
       "is_official": false,
       "published": "Dec 28, 15:13 UTC",
       "published_at": "2026-12-28T15:13:10+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -1954,7 +2158,7 @@
       "is_official": true,
       "published": "Dec 24, 01:38 UTC",
       "published_at": "2026-12-24T01:38:04+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2051,9 +2255,9 @@
       "covered_by_sources_count": 5
     },
     {
-      "id": "cluster_49",
-      "article_id": "cluster_49",
-      "article_url": "articles/cluster_49.json",
+      "id": "cluster_50",
+      "article_id": "cluster_50",
+      "article_url": "articles/cluster_50.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "opinion_commentary",
@@ -2118,7 +2322,7 @@
       "is_official": false,
       "published": "Dec 30, 00:02 UTC",
       "published_at": "2026-12-30T00:02:26+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
       "image": "https://images.unsplash.com/photo-1618172193763-c511deb635ca?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618172193763-c511deb635ca?auto=format&fit=crop&w=1200&q=80",
@@ -2140,7 +2344,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Meta workflows.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -2157,118 +2361,6 @@
       ],
       "first_published_at": "2026-12-30T00:02:26+00:00",
       "latest_updated_at": "2026-12-30T00:02:26+00:00",
-      "eligible_for_top_developments": false,
-      "eligible_for_briefing": false,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_50",
-      "article_id": "cluster_50",
-      "article_url": "articles/cluster_50.json",
-      "publisher_id": "techcrunch",
-      "publisher_group_id": "techcrunch",
-      "article_type": "opinion_commentary",
-      "signal_badge": "Analysis & Opinion",
-      "impact_level": "Notable",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "one_liner": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "ai_what_happened": "TechCrunch AI published verified documentation on We dug, we pestered, we published: our favorite scoops of 2026.",
-      "ai_key_details": [
-        "Primary documentation verified from TechCrunch AI."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for We dug, we pestered, we published: our favorite scoops of 2026 from TechCrunch AI.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by TechCrunch AI for We dug, we pestered, we published: our favorite scoops of 2026; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate We dug, we pestered, we published: our favorite scoops of 2026 capabilities from TechCrunch AI directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by TechCrunch AI."
-      },
-      "ai_whats_new": "Delivers We dug, we pestered, we published: our favorite scoops of 2026 as documented in verified primary release notes from TechCrunch AI.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from TechCrunch AI."
-      ],
-      "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by TechCrunch AI; awaiting further vendor confirmation or technical documentation.",
-      "original_source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "word_count": 24,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "word_count": 24,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-        "Official development released and documented by TechCrunch AI."
-      ],
-      "what_changed": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Techcrunch.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Techcrunch may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "AI Safety",
-      "category_confidence": 0.95,
-      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
-      "topic": "AI Safety",
-      "source": "TechCrunch AI",
-      "tier": "Independent Journalism",
-      "trust_tier": 2,
-      "is_official": false,
-      "published": "Dec 29, 23:23 UTC",
-      "published_at": "2026-12-29T23:23:56+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for We dug, we pestered, we published: our favorite scoops of 2026",
-      "image_type": "category_fallback",
-      "image_credit": "AI Safety curation",
-      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
-      "company": "techcrunch",
-      "reading_time": "1 min read",
-      "key_points": [
-        "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
-      ],
-      "detailed_analysis": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Techcrunch."
-      },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Techcrunch.",
-      "importance_score": 50,
-      "relevance_score": 70,
-      "freshness_score": 100,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 85,
-      "confidence_score": 85,
-      "pulse_score": 49.0,
-      "overall_score": 49.0,
-      "confidence_label": "medium",
-      "evidence_status": "single_source",
-      "evidence_label": "Single-Source Report",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Independent technology journalism desk (85 authority)"
-      ],
-      "first_published_at": "2026-12-29T23:23:56+00:00",
-      "latest_updated_at": "2026-12-29T23:23:56+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -2346,7 +2438,7 @@
       "is_official": true,
       "published": "Dec 23, 00:00 UTC",
       "published_at": "2026-12-23T00:00:00+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://openai.com/index/animating-worlds",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
@@ -2464,7 +2556,7 @@
       "is_official": true,
       "published": "Dec 22, 19:00 UTC",
       "published_at": "2026-12-22T19:00:00+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
@@ -2594,7 +2686,7 @@
       "is_official": true,
       "published": "Dec 22, 12:00 UTC",
       "published_at": "2026-12-22T12:00:00+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
@@ -2712,7 +2804,7 @@
       "is_official": true,
       "published": "Dec 16, 20:03 UTC",
       "published_at": "2026-12-16T20:03:38+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
@@ -2841,7 +2933,7 @@
       "is_official": true,
       "published": "Dec 23, 16:21 UTC",
       "published_at": "2026-12-23T16:21:50+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -2888,9 +2980,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_61",
-      "article_id": "cluster_61",
-      "article_url": "articles/cluster_61.json",
+      "id": "cluster_63",
+      "article_id": "cluster_63",
+      "article_url": "articles/cluster_63.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
@@ -2956,7 +3048,7 @@
       "is_official": false,
       "published": "Dec 29, 10:16 UTC",
       "published_at": "2026-12-29T10:16:13+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
       "image": "https://images.unsplash.com/photo-1633419461186-7d40a38105ec?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1633419461186-7d40a38105ec?auto=format&fit=crop&w=1200&q=80",
@@ -2979,7 +3071,7 @@
       "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Microsoft.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 85,
+      "freshness_score": 70,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -3073,7 +3165,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
       "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
@@ -3187,7 +3279,7 @@
       "is_official": true,
       "published": "Dec 23, 21:52 UTC",
       "published_at": "2026-12-23T21:52:19+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3303,7 +3395,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3417,7 +3509,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3464,122 +3556,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_62",
-      "article_id": "cluster_62",
-      "article_url": "articles/cluster_62.json",
-      "publisher_id": "the_decoder",
-      "publisher_group_id": "the_decoder",
-      "article_type": "opinion_commentary",
-      "signal_badge": "Analysis & Opinion",
-      "impact_level": "Notable",
-      "title": "Amazon's Health AI points out potential security flaws in its own code",
-      "one_liner": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.",
-      "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.",
-      "ai_what_happened": "The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
-      "ai_key_details": [
-        "Primary documentation verified from The Decoder."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Amazon's Health AI points out potential security flaws in its own code from The Decoder.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for Amazon's Health AI points out potential security flaws in its own code; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Amazon's Health AI points out potential security flaws in its own code capabilities from The Decoder directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
-      },
-      "ai_whats_new": "Delivers Amazon's Health AI points out potential security flaws in its own code as documented in verified primary release notes from The Decoder.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from The Decoder."
-      ],
-      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
-      "original_source_url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
-      "word_count": 31,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "Amazon's Health AI points out potential security flaws in its own code",
-        "word_count": 31,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data.",
-        "Amazon says the researchers overstated the danger."
-      ],
-      "what_changed": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Amazon.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "topic": "Frontier Models",
-      "source": "The Decoder",
-      "tier": "Independent Journalism",
-      "trust_tier": 2,
-      "is_official": false,
-      "published": "Dec 29, 10:01 UTC",
-      "published_at": "2026-12-29T10:01:39+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
-      "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
-      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Amazon's Health AI points out potential security flaws in its own code",
-      "image_type": "official_asset",
-      "image_credit": "Amazon announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "amazon",
-      "reading_time": "1 min read",
-      "key_points": [
-        "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data.",
-        "Amazon says the researchers overstated the danger."
-      ],
-      "detailed_analysis": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data.\n\nAmazon says the researchers overstated the danger.",
-      "audience_impact": {
-        "target": "For developers",
-        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with Amazon."
-      },
-      "target_audience": "For developers",
-      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Amazon.",
-      "importance_score": 50,
-      "relevance_score": 70,
-      "freshness_score": 85,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 85,
-      "confidence_score": 85,
-      "pulse_score": 49.0,
-      "overall_score": 49.0,
-      "confidence_label": "medium",
-      "evidence_status": "single_source",
-      "evidence_label": "Single-Source Report",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Independent technology journalism desk (85 authority)"
-      ],
-      "first_published_at": "2026-12-29T10:01:39+00:00",
-      "latest_updated_at": "2026-12-29T10:01:39+00:00",
-      "eligible_for_top_developments": false,
-      "eligible_for_briefing": false,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_54",
-      "article_id": "cluster_54",
-      "article_url": "articles/cluster_54.json",
+      "id": "cluster_55",
+      "article_id": "cluster_55",
+      "article_url": "articles/cluster_55.json",
       "publisher_id": "techcrunch",
       "publisher_group_id": "techcrunch",
       "article_type": "opinion_commentary",
@@ -3644,7 +3623,7 @@
       "is_official": false,
       "published": "Dec 28, 22:30 UTC",
       "published_at": "2026-12-28T22:30:28+00:00",
-      "last_fetched_at": "2026-12-30T03:52:50.798745+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -3666,7 +3645,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Techcrunch workflows.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -3683,6 +3662,119 @@
       ],
       "first_published_at": "2026-12-28T22:30:28+00:00",
       "latest_updated_at": "2026-12-28T22:30:28+00:00",
+      "eligible_for_top_developments": false,
+      "eligible_for_briefing": false,
+      "related_sources": [],
+      "covered_by_sources_count": 1
+    },
+    {
+      "id": "cluster_64",
+      "article_id": "cluster_64",
+      "article_url": "articles/cluster_64.json",
+      "publisher_id": "the_decoder",
+      "publisher_group_id": "the_decoder",
+      "article_type": "opinion_commentary",
+      "signal_badge": "Analysis & Opinion",
+      "impact_level": "Notable",
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "one_liner": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.",
+      "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.",
+      "ai_what_happened": "The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
+      "ai_key_details": [
+        "Primary documentation verified from The Decoder."
+      ],
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Amazon's Health AI points out potential security flaws in its own code from The Decoder.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for Amazon's Health AI points out potential security flaws in its own code; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate Amazon's Health AI points out potential security flaws in its own code capabilities from The Decoder directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
+      },
+      "ai_whats_new": "Delivers Amazon's Health AI points out potential security flaws in its own code as documented in verified primary release notes from The Decoder.",
+      "ai_key_takeaways": [
+        "Verified development tracked in Frontier Models.",
+        "Primary documentation available from The Decoder."
+      ],
+      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
+      "original_source_url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+      "word_count": 31,
+      "extraction_status": "fallback_summary",
+      "content_hash": "",
+      "extracted_content": {
+        "headline": "Amazon's Health AI points out potential security flaws in its own code",
+        "word_count": 31,
+        "reading_time": "1 min read",
+        "extraction_status": "fallback_summary",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data.",
+        "Amazon says the researchers overstated the danger."
+      ],
+      "what_changed": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Amazon.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
+      "source": "The Decoder",
+      "tier": "Independent Journalism",
+      "trust_tier": 2,
+      "is_official": false,
+      "published": "Dec 29, 10:01 UTC",
+      "published_at": "2026-12-29T10:01:39+00:00",
+      "last_fetched_at": "2026-12-30T12:00:18.397284+00:00",
+      "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Amazon's Health AI points out potential security flaws in its own code",
+      "image_type": "official_asset",
+      "image_credit": "Amazon announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "amazon",
+      "reading_time": "1 min read",
+      "key_points": [
+        "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data.",
+        "Amazon says the researchers overstated the danger."
+      ],
+      "detailed_analysis": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data.\n\nAmazon says the researchers overstated the danger.",
+      "audience_impact": {
+        "target": "For developers",
+        "impact": "Directly impacts developer workflows, IDE efficiency, and code generation with Amazon."
+      },
+      "target_audience": "For developers",
+      "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Amazon.",
+      "importance_score": 50,
+      "relevance_score": 70,
+      "freshness_score": 70,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 85,
+      "confidence_score": 85,
+      "pulse_score": 49.0,
+      "overall_score": 49.0,
+      "confidence_label": "medium",
+      "evidence_status": "single_source",
+      "evidence_label": "Single-Source Report",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Independent technology journalism desk (85 authority)"
+      ],
+      "first_published_at": "2026-12-29T10:01:39+00:00",
+      "latest_updated_at": "2026-12-29T10:01:39+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -3759,71 +3851,72 @@
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "topic": "Frontier Models",
+      "category": "Frontier Models",
+      "article_type": "security_vulnerability",
+      "signal_badge": "Security & Policy",
+      "company": "anthropic",
+      "published": "Dec 30, 11:21 UTC",
+      "published_at": "2026-12-30T11:21:33+00:00",
+      "first_published_at": "2026-12-30T11:21:33+00:00",
+      "latest_updated_at": "2026-12-29T14:02:07+00:00",
+      "what_happened": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.",
+      "what_changed": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.",
+      "one_liner": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+      "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
+      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
+      "detailed_analysis": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.\n\nThe company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+      "key_points": [
+        "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.",
+        "The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion."
+      ],
+      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+      "source": "The Decoder",
+      "tier": "Independent Journalism",
+      "audience_impact": {
+        "target": "For AI researchers & safety teams",
+        "impact": "Exposes conversational vulnerability, alignment limits, and unintended persona behaviors in Anthropic models."
+      },
+      "target_audience": "For AI researchers & safety teams",
+      "audience_impact_statement": "Exposes conversational vulnerability, alignment limits, and unintended persona behaviors in Anthropic models.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
       "topic": "AI Safety",
       "category": "AI Safety",
       "article_type": "security_vulnerability",
       "signal_badge": "Security & Policy",
-      "company": "google",
-      "published": "Dec 29, 17:35 UTC",
-      "published_at": "2026-12-29T17:35:23+00:00",
-      "first_published_at": "2026-12-29T17:35:23+00:00",
-      "latest_updated_at": "2026-12-29T17:35:23+00:00",
+      "company": "default",
+      "published": "Dec 30, 10:08 UTC",
+      "published_at": "2026-12-30T10:08:23+00:00",
+      "first_published_at": "2026-12-30T10:08:23+00:00",
+      "latest_updated_at": "2026-12-30T10:08:23+00:00",
       "what_happened": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
       "what_changed": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
       "one_liner": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
       "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
-      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Google.",
-      "potential_impact": "Analytical Projection: Developments from Google may influence engineering roadmaps and ecosystem integration standards.",
+      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from frontier labs.",
+      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
       "detailed_analysis": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.\n\nThe company found no signs that the attacker accessed user data.",
       "key_points": [
         "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
         "The company found no signs that the attacker accessed user data."
       ],
-      "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+      "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
       "source": "The Decoder",
       "tier": "Independent Journalism",
       "audience_impact": {
         "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google."
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for frontier AI."
       },
       "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google.",
-      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "topic": "AI Safety",
-      "category": "AI Safety",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "company": "google",
-      "published": "Dec 27, 14:50 UTC",
-      "published_at": "2026-12-27T14:50:31+00:00",
-      "first_published_at": "2026-12-27T14:50:31+00:00",
-      "latest_updated_at": "2026-12-27T19:32:22+00:00",
-      "what_happened": "Dedicated cryptanalysis safeguards for Gemini.",
-      "what_changed": "Dedicated cryptanalysis safeguards for Gemini.",
-      "one_liner": "Dedicated cryptanalysis safeguards for Gemini.",
-      "summary": "Dedicated cryptanalysis safeguards for Gemini.",
-      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Google.",
-      "potential_impact": "Analytical Projection: Developments from Google may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "Dedicated cryptanalysis safeguards for Gemini.",
-      "key_points": [
-        "Strategic development announced in AI Safety."
-      ],
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "source": "Google DeepMind",
-      "tier": "Official Lab",
-      "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google."
-      },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google.",
-      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80"
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for frontier AI.",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
     }
   ],
   "developer_trends": [
@@ -3833,8 +3926,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 277613,
-      "forks": 63846,
+      "stars": 277867,
+      "forks": 63887,
       "language": "Python",
       "topics": [
         "ai",
@@ -3845,13 +3938,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 617,
-      "stars_gained_7d": 2093,
+      "stars_gained_24h": 762,
+      "stars_gained_7d": 2276,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+617); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+762); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2026-12-30T03:52:22Z",
-      "collected_at": "2026-12-30T03:52:48.268574+00:00"
+      "updated_at": "2026-12-30T11:56:25Z",
+      "collected_at": "2026-12-30T12:00:15.850514+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -3859,8 +3952,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 91614,
-      "forks": 16499,
+      "stars": 91678,
+      "forks": 16505,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -3871,13 +3964,13 @@
         "claude-code"
       ],
       "license": "MIT",
-      "stars_gained_24h": 239,
-      "stars_gained_7d": 1495,
+      "stars_gained_24h": 218,
+      "stars_gained_7d": 1505,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+239); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+218); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
-      "updated_at": "2026-12-30T03:40:55Z",
-      "collected_at": "2026-12-30T03:52:48.268574+00:00"
+      "updated_at": "2026-12-30T11:46:00Z",
+      "collected_at": "2026-12-30T12:00:15.850514+00:00"
     },
     {
       "repository": "open-webui/open-webui",
@@ -3885,8 +3978,8 @@
       "owner": "open-webui",
       "url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 162489,
-      "forks": 23524,
+      "stars": 162515,
+      "forks": 23526,
       "language": "Svelte",
       "topics": [
         "ai",
@@ -3897,13 +3990,13 @@
         "mcp"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 106,
-      "stars_gained_7d": 717,
+      "stars_gained_24h": 101,
+      "stars_gained_7d": 710,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+106); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+101); Active commit activity in the last 24h.",
       "created_at": "2023-10-06T22:08:27Z",
-      "updated_at": "2026-12-30T02:24:06Z",
-      "collected_at": "2026-12-30T03:52:48.268574+00:00"
+      "updated_at": "2026-12-30T07:57:37Z",
+      "collected_at": "2026-12-30T12:00:15.850514+00:00"
     },
     {
       "repository": "Shubhamsaboo/awesome-llm-apps",
@@ -3911,8 +4004,8 @@
       "owner": "Shubhamsaboo",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 149942,
-      "forks": 22168,
+      "stars": 150017,
+      "forks": 22186,
       "language": "Python",
       "topics": [
         "agents",
@@ -3921,13 +4014,13 @@
         "rag"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 118,
-      "stars_gained_7d": 1004,
+      "stars_gained_24h": 151,
+      "stars_gained_7d": 1000,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+118); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+151); Active commit activity in the last 24h.",
       "created_at": "2024-04-29T05:30:25Z",
-      "updated_at": "2026-12-30T03:34:46Z",
-      "collected_at": "2026-12-30T03:52:48.268574+00:00"
+      "updated_at": "2026-12-30T04:50:47Z",
+      "collected_at": "2026-12-30T12:00:15.850514+00:00"
     },
     {
       "repository": "infiniflow/ragflow",
@@ -3935,8 +4028,8 @@
       "owner": "infiniflow",
       "url": "https://github.com/infiniflow/ragflow",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 96778,
-      "forks": 11866,
+      "stars": 96995,
+      "forks": 11889,
       "language": "Go",
       "topics": [
         "agent-harness",
@@ -3947,13 +4040,13 @@
         "ai"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 488,
-      "stars_gained_7d": 975,
+      "stars_gained_24h": 645,
+      "stars_gained_7d": 1182,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+488); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+645); Active commit activity in the last 24h.",
       "created_at": "2023-12-12T06:13:13Z",
-      "updated_at": "2026-12-30T03:09:10Z",
-      "collected_at": "2026-12-30T03:52:48.268574+00:00"
+      "updated_at": "2026-12-30T11:56:04Z",
+      "collected_at": "2026-12-30T12:00:15.850514+00:00"
     },
     {
       "repository": "morluto/rea",
@@ -3961,8 +4054,8 @@
       "owner": "morluto",
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 515879,
-      "forks": 122066,
+      "stars": 516514,
+      "forks": 122151,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -3973,13 +4066,39 @@
         "cli"
       ],
       "license": "MIT",
-      "stars_gained_24h": 1658,
-      "stars_gained_7d": 7943,
+      "stars_gained_24h": 1674,
+      "stars_gained_7d": 8214,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+1658); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+1674); Active commit activity in the last 24h.",
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-30T03:47:56Z",
-      "collected_at": "2026-12-30T03:52:48.268574+00:00"
+      "updated_at": "2026-12-30T12:00:16Z",
+      "collected_at": "2026-12-30T12:00:15.850514+00:00"
+    },
+    {
+      "repository": "affaan-m/ECC",
+      "name": "ECC",
+      "owner": "affaan-m",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 331960,
+      "forks": 48288,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm"
+      ],
+      "license": "MIT",
+      "stars_gained_24h": 612,
+      "stars_gained_7d": 4877,
+      "developer_trend_score": 100.0,
+      "score_explanation": "Breakout 24h star growth (+612); Active commit activity in the last 24h.",
+      "created_at": "2026-01-18T00:51:51Z",
+      "updated_at": "2026-12-30T11:56:29Z",
+      "collected_at": "2026-12-30T12:00:15.850514+00:00"
     },
     {
       "repository": "n8n-io/n8n",
@@ -3987,8 +4106,8 @@
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 215999,
-      "forks": 62040,
+      "stars": 216029,
+      "forks": 62047,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -3999,39 +4118,13 @@
         "development"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 124,
-      "stars_gained_7d": 998,
+      "stars_gained_24h": 115,
+      "stars_gained_7d": 1006,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+124); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+115); Active commit activity in the last 24h.",
       "created_at": "2019-06-22T09:24:21Z",
-      "updated_at": "2026-12-30T03:42:22Z",
-      "collected_at": "2026-12-30T03:52:48.268574+00:00"
-    },
-    {
-      "repository": "langgenius/dify",
-      "name": "dify",
-      "owner": "langgenius",
-      "url": "https://github.com/langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 163964,
-      "forks": 26057,
-      "language": "Python",
-      "topics": [
-        "agent",
-        "agentic-ai",
-        "agentic-framework",
-        "agentic-workflow",
-        "ai",
-        "automation"
-      ],
-      "license": "Apache-2.0",
-      "stars_gained_24h": 79,
-      "stars_gained_7d": 405,
-      "developer_trend_score": 97.5,
-      "score_explanation": "Rapid 24h adoption (+79 stars); Active commit activity in the last 24h.",
-      "created_at": "2023-04-12T07:40:24Z",
-      "updated_at": "2026-12-30T03:31:43Z",
-      "collected_at": "2026-12-30T03:52:48.268574+00:00"
+      "updated_at": "2026-12-30T12:00:03Z",
+      "collected_at": "2026-12-30T12:00:15.850514+00:00"
     }
   ],
   "source_health_summary": {
@@ -4043,16 +4136,16 @@
     "valid_empty_sources_count": 0,
     "total_articles_received": 1791,
     "rejected_by_relevance_count": 2,
-    "rejected_by_freshness_count": 217,
-    "fresh_articles_accepted_count": 78,
-    "unique_article_count": 78
+    "rejected_by_freshness_count": 216,
+    "fresh_articles_accepted_count": 79,
+    "unique_article_count": 79
   },
   "source_health_details": [
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2026-12-30T03:48:12.021175+00:00",
-      "last_success_at": "2026-12-30T03:48:12.021175+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.760099+00:00",
+      "last_success_at": "2026-12-30T11:57:34.760099+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1492,
@@ -4063,8 +4156,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2026-12-30T03:48:12.021892+00:00",
-      "last_success_at": "2026-12-30T03:48:12.021892+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.761158+00:00",
+      "last_success_at": "2026-12-30T11:57:34.761158+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 28,
@@ -4075,8 +4168,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2026-12-30T03:48:12.022290+00:00",
-      "last_success_at": "2026-12-30T03:48:12.022290+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.761745+00:00",
+      "last_success_at": "2026-12-30T11:57:34.761745+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -4087,8 +4180,8 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2026-12-30T03:48:12.022677+00:00",
-      "last_success_at": "2026-12-30T03:48:12.022677+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.762463+00:00",
+      "last_success_at": "2026-12-30T11:57:34.762463+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 1,
@@ -4099,10 +4192,10 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2026-12-30T03:48:12.023149+00:00",
-      "last_success_at": "2026-12-30T03:48:12.023149+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.763467+00:00",
+      "last_success_at": "2026-12-30T11:57:34.763467+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 20,
       "articles_accepted": 15,
       "error_type": null,
@@ -4111,8 +4204,8 @@
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2026-12-30T03:48:12.023887+00:00",
-      "last_success_at": "2026-12-30T03:48:12.023887+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.765894+00:00",
+      "last_success_at": "2026-12-30T11:57:34.765894+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 100,
@@ -4123,10 +4216,10 @@
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2026-12-30T03:48:12.028369+00:00",
-      "last_success_at": "2026-12-30T03:48:12.028369+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.766834+00:00",
+      "last_success_at": "2026-12-30T11:57:34.766834+00:00",
       "fetch_status": "success",
-      "http_status": 304,
+      "http_status": 200,
       "articles_received": 10,
       "articles_accepted": 0,
       "error_type": null,
@@ -4135,20 +4228,20 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2026-12-30T03:48:12.034078+00:00",
-      "last_success_at": "2026-12-30T03:48:12.034078+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.768777+00:00",
+      "last_success_at": "2026-12-30T11:57:34.768777+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
-      "articles_accepted": 9,
+      "articles_accepted": 10,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2026-12-30T03:48:12.035253+00:00",
-      "last_success_at": "2026-12-30T03:48:12.035253+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.780823+00:00",
+      "last_success_at": "2026-12-30T11:57:34.780823+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 20,
@@ -4159,10 +4252,10 @@
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2026-12-30T03:48:12.038076+00:00",
-      "last_success_at": "2026-12-30T03:48:12.038076+00:00",
+      "last_attempt_at": "2026-12-30T11:57:34.782848+00:00",
+      "last_success_at": "2026-12-30T11:57:34.782848+00:00",
       "fetch_status": "success",
-      "http_status": 304,
+      "http_status": 200,
       "articles_received": 10,
       "articles_accepted": 10,
       "error_type": null,
