@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "data_status": "source_linked",
-  "generated_at": "2027-01-01T19:04:50.996858+00:00",
-  "last_successful_update": "2027-01-01T19:04:50.996858+00:00",
-  "last_attempt_at": "2027-01-01T19:04:50.996858+00:00",
+  "data_status": "fresh",
+  "generated_at": "2027-01-02T00:51:04.120194+00:00",
+  "last_successful_update": "2027-01-02T00:51:04.120194+00:00",
+  "last_attempt_at": "2027-01-02T00:51:04.120194+00:00",
   "update_status": "fresh",
   "timezone": "UTC",
   "daily_overview": {
-    "total_developments_today": 60,
-    "last_updated": "2027-01-01T19:04:50.996858+00:00",
+    "total_developments_today": 57,
+    "last_updated": "2027-01-02T00:51:04.120194+00:00",
     "briefing_text": "Today's AI updates focus primarily on Frontier Models with verified releases and technical evaluations from primary industry sources.",
     "top_developments": [
       {
@@ -239,351 +239,71 @@
       ]
     }
   ],
-  "takeaway": "Frontier research labs and independent publications report accelerating momentum across reasoning architectures, developer agents, and regulatory compliance standards.",
+  "takeaway": "Leading AI laboratories are imposing operational constraints and safety requirements on internal frontier model development while expanding joint efforts to address national security and cybersecurity threats. Concurrently, new access programs are channeling frontier capabilities into targeted research domains including theoretical physics, gaming, and finance.",
   "trends": [
     {
-      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
-      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 1,
-      "independent_publisher_count": 1,
-      "published_at": "2026-12-31T17:56:15+00:00",
-      "first_published_at": "2026-12-31T17:56:15+00:00",
-      "latest_updated_at": "2026-12-31T17:56:15+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
+      "title": "Frontier AI Labs Impose Mandatory Safety Cases and Research Throttles",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "trend_type": "emerging_theme",
+      "article_type": "policy_regulation",
+      "signal_badge": "Security & Policy",
+      "theme_relationship": "OpenAI and Anthropic are both enacting strict procedural barriers and operational waiting periods on running novel research workloads and using frontier models to train subsequent models.",
       "claims": [
         {
           "claim_id": "claim_1",
-          "text": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
+          "text": "OpenAI requires approved safety cases for novel research workloads and all inference research jobs.",
           "evidence": [
             {
-              "article_id": "cluster_26",
-              "canonical_url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
-              "publisher_id": "aws",
-              "publisher_group_id": "amazon",
-              "source_name": "AWS Machine Learning",
-              "trust_tier": 1,
-              "is_official": true,
-              "supporting_excerpt": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
-              "text_verified": true
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "cluster_26",
-          "canonical_url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
-          "publisher_id": "aws",
-          "publisher_group_id": "amazon",
-          "source_name": "AWS Machine Learning",
-          "trust_tier": 1,
-          "is_official": true,
-          "supporting_excerpt": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
-          "text_verified": true
-        }
-      ],
-      "what_happened": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
-      "what_changed": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Amazon.",
-      "reported_facts": [
-        "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
-        "Official development released and documented by AWS Machine Learning."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "who_affected": "Developers, Enterprise Decision Makers",
-      "source": "AWS Machine Learning",
-      "tier": "Official Lab",
-      "status": "official_claim",
-      "evidence_article_ids": [
-        "cluster_26"
-      ],
-      "evidence_urls": [
-        "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform"
-      ],
-      "topic": "Frontier Models",
-      "company": "amazon",
-      "reading_time": "13 min read",
-      "audience_pills": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Amazon workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space."
-      ],
-      "detailed_analysis": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-featured-image-1121x630.png",
-      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-featured-image-1121x630.png",
-      "image_alt": "Visual representation for Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Announcements",
-      "link": "https://www.anthropic.com/news/announcements",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 1,
-      "independent_publisher_count": 1,
-      "published_at": null,
-      "first_published_at": "Recent",
-      "latest_updated_at": "Recent",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Official news announcement from Anthropic: Announcements.",
-          "evidence": [
-            {
-              "article_id": "cluster_10",
-              "canonical_url": "https://www.anthropic.com/news/announcements",
-              "publisher_id": "anthropic",
-              "publisher_group_id": "anthropic",
-              "source_name": "Anthropic Official News",
-              "trust_tier": 1,
-              "is_official": true,
-              "supporting_excerpt": "Official news announcement from Anthropic: Announcements.",
-              "text_verified": true
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "cluster_10",
-          "canonical_url": "https://www.anthropic.com/news/announcements",
-          "publisher_id": "anthropic",
-          "publisher_group_id": "anthropic",
-          "source_name": "Anthropic Official News",
-          "trust_tier": 1,
-          "is_official": true,
-          "supporting_excerpt": "Official news announcement from Anthropic: Announcements.",
-          "text_verified": true
-        }
-      ],
-      "what_happened": "Official news announcement from Anthropic: Announcements.",
-      "what_changed": "Official news announcement from Anthropic: Announcements.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
-      "reported_facts": [
-        "Official news announcement from Anthropic: Announcements.",
-        "Official development released and documented by Anthropic Official News."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "who_affected": "Developers, Enterprise Decision Makers",
-      "source": "Anthropic Official News",
-      "tier": "Official Lab",
-      "status": "official_claim",
-      "evidence_article_ids": [
-        "cluster_10"
-      ],
-      "evidence_urls": [
-        "https://www.anthropic.com/news/announcements"
-      ],
-      "topic": "Frontier Models",
-      "company": "anthropic",
-      "reading_time": "1 min read",
-      "audience_pills": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "Official news announcement from Anthropic: Announcements."
-      ],
-      "detailed_analysis": "Official news announcement from Anthropic: Announcements.",
-      "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-      "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-      "image_alt": "Visual representation for Announcements",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 1,
-      "independent_publisher_count": 1,
-      "published_at": "2026-12-27T14:50:31+00:00",
-      "first_published_at": "2026-12-27T14:50:31+00:00",
-      "latest_updated_at": "2026-12-27T14:50:31+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "Dedicated cryptanalysis safeguards for Gemini.",
-          "evidence": [
-            {
-              "article_id": "cluster_24",
-              "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-              "publisher_id": "google_deepmind",
-              "publisher_group_id": "google",
-              "source_name": "Google DeepMind",
-              "trust_tier": 1,
-              "is_official": true,
-              "supporting_excerpt": "Dedicated cryptanalysis safeguards for Gemini.",
-              "text_verified": true
-            }
-          ],
-          "claim_corroboration": 1,
-          "verification_status": "official_announcement"
-        }
-      ],
-      "evidence_objects": [
-        {
-          "article_id": "cluster_24",
-          "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-          "publisher_id": "google_deepmind",
-          "publisher_group_id": "google",
-          "source_name": "Google DeepMind",
-          "trust_tier": 1,
-          "is_official": true,
-          "supporting_excerpt": "Dedicated cryptanalysis safeguards for Gemini.",
-          "text_verified": true
-        }
-      ],
-      "what_happened": "Dedicated cryptanalysis safeguards for Gemini.",
-      "what_changed": "Dedicated cryptanalysis safeguards for Gemini.",
-      "why_it_matters": "Advances AI Safety capabilities through verified primary disclosures from Google.",
-      "reported_facts": [
-        "Official development released and documented by Google DeepMind."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Google may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "category": "AI Safety",
-      "category_confidence": 0.95,
-      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
-      "who_affected": "Developers, Enterprise Decision Makers",
-      "source": "Google DeepMind",
-      "tier": "Official Lab",
-      "status": "official_claim",
-      "evidence_article_ids": [
-        "cluster_24"
-      ],
-      "evidence_urls": [
-        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
-      ],
-      "topic": "AI Safety",
-      "company": "google",
-      "reading_time": "2 min read",
-      "audience_pills": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "audience_impact": {
-        "target": "For businesses & compliance teams",
-        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google."
-      },
-      "target_audience": "For businesses & compliance teams",
-      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Google.",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
-      "independent_source_count": 1,
-      "key_points": [
-        "Strategic development announced in AI Safety."
-      ],
-      "detailed_analysis": "Dedicated cryptanalysis safeguards for Gemini.",
-      "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Dedicated cryptanalysis safeguards for Gemini",
-      "image_type": "official_asset",
-      "image_credit": "Google announcement visual",
-      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "trend_type": "single_development",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "trend_signal_diversity": 1,
-      "claim_corroboration": 1,
-      "independent_publisher_count": 1,
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "first_published_at": "2026-12-23T00:00:00+00:00",
-      "latest_updated_at": "2026-12-23T00:00:00+00:00",
-      "score_reasons": [
-        "+ Frontier foundation model milestone (+40 impact)",
-        "+ Official primary lab source (100 authority)",
-        "+ [frontier_launch_tier1] Official frontier foundation model milestone protected floor 82.0"
-      ],
-      "claims": [
-        {
-          "claim_id": "claim_1",
-          "text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-          "evidence": [
-            {
-              "article_id": "cluster_1",
-              "canonical_url": "https://openai.com/index/animating-worlds",
+              "article_id": "art_openai_news_2a888c4b8849",
+              "canonical_url": "https://openai.com/index/openai-safety-cases-update",
               "publisher_id": "openai",
               "publisher_group_id": "openai",
               "source_name": "OpenAI News",
               "trust_tier": 1,
               "is_official": true,
-              "supporting_excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-              "text_verified": true
+              "source_type": "official",
+              "supporting_excerpt": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_2",
+          "text": "Anthropic tested a 14-day waiting period prohibiting new frontier models from capabilities research.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_b6f2d933614f",
+              "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_3",
+          "text": "Anthropic plans to block Claude from being used for LLM pretraining research starting with its next Opus release.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_ca97b56ca639",
+              "canonical_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+              "text_verified": false
             }
           ],
           "claim_corroboration": 1,
@@ -592,69 +312,383 @@
       ],
       "evidence_objects": [
         {
-          "article_id": "cluster_1",
-          "canonical_url": "https://openai.com/index/animating-worlds",
+          "article_id": "art_openai_news_2a888c4b8849",
+          "canonical_url": "https://openai.com/index/openai-safety-cases-update",
           "publisher_id": "openai",
           "publisher_group_id": "openai",
           "source_name": "OpenAI News",
           "trust_tier": 1,
           "is_official": true,
-          "supporting_excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-          "text_verified": true
+          "source_type": "official",
+          "supporting_excerpt": "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_anthropic_news_b6f2d933614f",
+          "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_anthropic_news_ca97b56ca639",
+          "canonical_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+          "text_verified": false
         }
       ],
-      "what_happened": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "what_changed": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Openai.",
-      "reported_facts": [
-        "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-        "Official development released and documented by OpenAI News."
-      ],
-      "potential_impact": "Analytical Projection: Developments from Openai may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Findings reflect first-party vendor claims and metrics; independent third-party reproduction and benchmark validation remain pending.",
+      "what_happened": "OpenAI instituted mandatory safety cases for all model reasoning research jobs following an operational incident, while Anthropic introduced a 14-day speed limit waiting period and planned blocks on pretraining research for upcoming Opus models.",
+      "what_changed": "OpenAI instituted mandatory safety cases for all model reasoning research jobs following an operational incident, while Anthropic introduced a 14-day speed limit waiting period and planned blocks on pretraining research for upcoming Opus models.",
+      "why_it_matters": "These formal protocols demonstrate a shift toward slowing recursive frontier capabilities research to ensure internal monitoring and alignment keep pace with advanced models.",
+      "who_affected": "AI Practitioners",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
       "category": "Frontier Models",
       "category_confidence": 0.7,
       "category_rationale": "General frontier AI development or ecosystem milestone",
-      "who_affected": "Developers, Enterprise Decision Makers",
-      "source": "OpenAI News",
+      "source": "OpenAI News & Anthropic Official News",
       "tier": "Official Lab",
-      "status": "official_claim",
+      "status": "emerging_theme",
       "evidence_article_ids": [
-        "cluster_1"
+        "art_openai_news_2a888c4b8849",
+        "art_anthropic_news_b6f2d933614f",
+        "art_anthropic_news_ca97b56ca639"
       ],
       "evidence_urls": [
-        "https://openai.com/index/animating-worlds"
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research"
       ],
       "topic": "Frontier Models",
       "company": "openai",
-      "reading_time": "3 min read",
+      "reading_time": "1 min read",
       "audience_pills": [
+        "Ai Practitioners"
+      ],
+      "audience_impact": {
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai."
+      },
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Openai.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 3,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
+      "independent_source_count": 1,
+      "key_points": [
+        "OpenAI instituted mandatory safety cases for all inference research jobs following an operational incident, while Anthropic introduced a 14-day speed limit waiting period and planned blocks on pretraining research for upcoming Opus models.",
+        "These formal protocols demonstrate a shift toward slowing recursive frontier capabilities research to ensure internal monitoring and alignment keep pace with advanced models."
+      ],
+      "detailed_analysis": "OpenAI instituted mandatory safety cases for all inference research jobs following an operational incident, while Anthropic introduced a 14-day speed limit waiting period and planned blocks on pretraining research for upcoming Opus models.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Frontier AI Labs Impose Mandatory Safety Cases and Research Throttles",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "OpenAI Launches Voyager Early-Access Program for Scientific and Creative Breakthroughs",
+      "link": "https://openai.com/index/voyager",
+      "trend_type": "emerging_theme",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "theme_relationship": "OpenAI has structured a specialized partner program to apply next-generation frontier models toward long-standing scientific challenges and specialized creative workflows.",
+      "claims": [
+        {
+          "claim_id": "claim_4",
+          "text": "OpenAI launched the Voyager program to grant select organizations access to advanced AI capabilities for solving complex problems.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_00044eaee0ca",
+              "canonical_url": "https://openai.com/index/voyager",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+              "text_verified": true
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_5",
+          "text": "Physicists used the Voyager model GPT-Ada to publish preprints advancing decades-old scientific problems.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_d5a387028136",
+              "canonical_url": "https://openai.com/index/gpt-ada-physics",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_6",
+          "text": "Voyager access allows game developers to reduce iteration times and test ambitious mechanics.",
+          "evidence": [
+            {
+              "article_id": "art_openai_news_e65dac97d0c8",
+              "canonical_url": "https://openai.com/index/next-generation-game-development",
+              "publisher_id": "openai",
+              "publisher_group_id": "openai",
+              "source_name": "OpenAI News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "Through OpenAI Voyager, we\u2019re giving select companies and research organizatio",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_openai_news_00044eaee0ca",
+          "canonical_url": "https://openai.com/index/voyager",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "text_verified": true
+        },
+        {
+          "article_id": "art_openai_news_d5a387028136",
+          "canonical_url": "https://openai.com/index/gpt-ada-physics",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager program, to make progress on problems that physicists have pursued for decades.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_openai_news_e65dac97d0c8",
+          "canonical_url": "https://openai.com/index/next-generation-game-development",
+          "publisher_id": "openai",
+          "publisher_group_id": "openai",
+          "source_name": "OpenAI News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "Through OpenAI Voyager, we\u2019re giving select companies and research organizatio",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "OpenAI introduced the Voyager program to provide external researchers and companies early access to advanced models, yielding initial applications in theoretical physics via GPT-Ada and creative iteration in game development.",
+      "what_changed": "OpenAI introduced the Voyager program to provide external researchers and companies early access to advanced models, yielding initial applications in theoretical physics via GPT-Ada and creative iteration in game development.",
+      "why_it_matters": "Deploying specialized frontier models to verified institutional partners enables rapid validation of high-impact use cases across complex STEM and software fields before wide consumer rollout.",
+      "who_affected": "Enterprises",
+      "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
+      "potential_impact": "Impacts roadmap decisions across Frontier Models.",
+      "category": "Frontier Models",
+      "category_confidence": 0.9,
+      "category_rationale": "Matched frontier foundation model release or reasoning benchmark breakthrough",
+      "source": "OpenAI News",
+      "tier": "Official Lab",
+      "status": "emerging_theme",
+      "evidence_article_ids": [
+        "art_openai_news_00044eaee0ca",
+        "art_openai_news_d5a387028136",
+        "art_openai_news_e65dac97d0c8"
+      ],
+      "evidence_urls": [
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/gpt-ada-physics",
+        "https://openai.com/index/next-generation-game-development"
+      ],
+      "topic": "Frontier Models",
+      "company": "openai",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Enterprises"
+      ],
       "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Openai workflows."
+        "target": "For everyday users",
+        "impact": "Enhances daily workflow speed and conversational assistance powered by Openai."
       },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Openai workflows.",
-      "evidence_status": "official_announcement",
-      "evidence_label": "Official Announcement",
+      "target_audience": "For everyday users",
+      "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Openai.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 3,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (3 Signals Across Labs)",
       "independent_source_count": 1,
       "key_points": [
-        "A deeper preview of how artists can use AI to create and refine fully editable animations."
+        "OpenAI introduced the Voyager program to provide external researchers and companies early access to advanced models, yielding initial applications in theoretical physics via GPT-Ada and creative iteration in game development.",
+        "Deploying specialized frontier models to verified institutional partners enables rapid validation of high-impact use cases across complex STEM and software fields before wide consumer rollout."
       ],
-      "detailed_analysis": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
-      "image_alt": "Visual representation for Animating worlds",
-      "image_type": "source_media",
-      "image_credit": "Source publication",
+      "detailed_analysis": "OpenAI introduced the Voyager program to provide external researchers and companies early access to advanced models, yielding initial applications in theoretical physics via GPT-Ada and creative iteration in game development.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for OpenAI Launches Voyager Early-Access Program for Scientific and Creative Breakthroughs",
+      "image_type": "official_asset",
+      "image_credit": "Openai announcement visual",
       "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "title": "Frontier AI Developers Coordinate on Systemic Security Vulnerabilities and Influence Disruptions",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "trend_type": "emerging_theme",
+      "article_type": "security_vulnerability",
+      "signal_badge": "Security & Policy",
+      "theme_relationship": "Anthropic, OpenAI, and Meta have aligned across common threat models to disclose systemic internet cryptography weaknesses and jointly counter state-aligned covert recruitment networks.",
+      "claims": [
+        {
+          "claim_id": "claim_7",
+          "text": "Anthropic and OpenAI testing revealed underlying mathematical vulnerabilities in standard internet cryptography.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_f33736d5d378",
+              "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        },
+        {
+          "claim_id": "claim_8",
+          "text": "Anthropic, OpenAI, and Meta disrupted covert influence campaigns attempting to deceptively recruit foreign nationals for Russia.",
+          "evidence": [
+            {
+              "article_id": "art_anthropic_news_87f7d0449652",
+              "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+              "publisher_id": "anthropic",
+              "publisher_group_id": "anthropic",
+              "source_name": "Anthropic Official News",
+              "trust_tier": 1,
+              "is_official": true,
+              "source_type": "official",
+              "supporting_excerpt": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
+              "text_verified": false
+            }
+          ],
+          "claim_corroboration": 1,
+          "verification_status": "official_announcement"
+        }
+      ],
+      "evidence_objects": [
+        {
+          "article_id": "art_anthropic_news_f33736d5d378",
+          "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+          "text_verified": false
+        },
+        {
+          "article_id": "art_anthropic_news_87f7d0449652",
+          "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "publisher_id": "anthropic",
+          "publisher_group_id": "anthropic",
+          "source_name": "Anthropic Official News",
+          "trust_tier": 1,
+          "is_official": true,
+          "source_type": "official",
+          "supporting_excerpt": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.",
+          "text_verified": false
+        }
+      ],
+      "what_happened": "Researchers across major AI labs independently identified mathematical flaws in core internet cryptography while simultaneously cooperating to dismantle deceptive recruitment operations supporting Russia's war in Ukraine.",
+      "what_changed": "Researchers across major AI labs independently identified mathematical flaws in core internet cryptography while simultaneously cooperating to dismantle deceptive recruitment operations supporting Russia's war in Ukraine.",
+      "why_it_matters": "Cross-laboratory threat sharing establishes critical operational norms for mitigating dual-use risks and defending public cyber infrastructure against sophisticated threat actors.",
+      "who_affected": "Enterprises",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Impacts roadmap decisions across AI Safety.",
+      "category": "AI Safety",
+      "category_confidence": 0.95,
+      "category_rationale": "Matched cybersecurity exploit, model safety vulnerability, alignment eval, or guardrail protocol",
+      "source": "Anthropic Official News",
+      "tier": "Official Lab",
+      "status": "emerging_theme",
+      "evidence_article_ids": [
+        "art_anthropic_news_f33736d5d378",
+        "art_anthropic_news_87f7d0449652"
+      ],
+      "evidence_urls": [
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      ],
+      "topic": "AI Safety",
+      "company": "anthropic",
+      "reading_time": "1 min read",
+      "audience_pills": [
+        "Enterprises"
+      ],
+      "audience_impact": {
+        "target": "For businesses & compliance teams",
+        "impact": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Anthropic."
+      },
+      "target_audience": "For businesses & compliance teams",
+      "audience_impact_statement": "Informs AI risk assessments, safety evaluation standards, and deployment governance for Anthropic.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 2,
+      "evidence_status": "emerging_theme",
+      "evidence_label": "Emerging Theme (2 Signals Across Labs)",
+      "independent_source_count": 1,
+      "key_points": [
+        "Researchers across major AI labs independently identified mathematical flaws in core internet cryptography while simultaneously cooperating to dismantle deceptive recruitment operations supporting Russia's war in Ukraine.",
+        "Cross-laboratory threat sharing establishes critical operational norms for mitigating dual-use risks and defending public cyber infrastructure against sophisticated threat actors."
+      ],
+      "detailed_analysis": "Researchers across major AI labs independently identified mathematical flaws in core internet cryptography while simultaneously cooperating to dismantle deceptive recruitment operations supporting Russia's war in Ukraine.",
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Frontier AI Developers Coordinate on Systemic Security Vulnerabilities and Influence Disruptions",
+      "image_type": "official_asset",
+      "image_credit": "Anthropic announcement visual",
+      "image_fallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
     }
   ],
   "top_stories": [
@@ -730,7 +764,7 @@
       "is_official": true,
       "published": "Dec 31, 17:56 UTC",
       "published_at": "2026-12-31T17:56:15+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-featured-image-1121x630.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-featured-image-1121x630.png",
@@ -848,7 +882,7 @@
       "is_official": true,
       "published": "Dec 30, 23:30 UTC",
       "published_at": "2026-12-30T23:30:18+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22347-featured-image-1121x630.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22347-featured-image-1121x630.png",
@@ -933,13 +967,13 @@
       "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
       "original_source_url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
       "word_count": 1768,
-      "extraction_status": "extracted",
+      "extraction_status": "cached",
       "content_hash": "bf36fcab898ea323",
       "extracted_content": {
         "headline": "Dropbox transforms product launch process with AWS Quick",
         "word_count": 1768,
         "reading_time": "8 min read",
-        "extraction_status": "extracted",
+        "extraction_status": "cached",
         "sections_count": 1
       },
       "reported_facts": [
@@ -966,7 +1000,7 @@
       "is_official": true,
       "published": "Dec 30, 16:32 UTC",
       "published_at": "2026-12-30T16:32:47+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-20940-featured-image-1121x630.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-20940-featured-image-1121x630.png",
@@ -1013,9 +1047,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_56",
-      "article_id": "cluster_56",
-      "article_url": "articles/cluster_56.json",
+      "id": "cluster_53",
+      "article_id": "cluster_53",
+      "article_url": "articles/cluster_53.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "security_vulnerability",
@@ -1080,7 +1114,7 @@
       "is_official": false,
       "published": "Jan 01, 08:01 UTC",
       "published_at": "2027-01-01T08:01:11+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -1196,7 +1230,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://www.anthropic.com/news/announcements",
       "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
       "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -1312,7 +1346,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -1442,7 +1476,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://www.anthropic.com/news/updating-claudes-constitution",
       "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
       "image_url": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
@@ -1555,7 +1589,7 @@
       "is_official": true,
       "published": "Dec 31, 00:00 UTC",
       "published_at": "2026-12-31T00:00:00+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://huggingface.co/blog/agentic-resource-discovery",
       "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
@@ -1669,7 +1703,7 @@
       "is_official": true,
       "published": "Dec 27, 14:50 UTC",
       "published_at": "2026-12-27T14:50:31+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -1719,6 +1753,120 @@
       "id": "cluster_38",
       "article_id": "cluster_38",
       "article_url": "articles/cluster_38.json",
+      "publisher_id": "the_verge",
+      "publisher_group_id": "vox_media",
+      "article_type": "opinion_commentary",
+      "signal_badge": "Analysis & Opinion",
+      "impact_level": "Notable",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "one_liner": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+      "is_llm_generated": false,
+      "enhancement_source": "editorial_synthesis",
+      "enhancement_label": "Editorial Synthesis",
+      "ai_overview": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+      "ai_what_happened": "Plaud just announced a data breach, one where a hacker actually accessed the data.",
+      "ai_key_details": [
+        "Primary documentation verified from The Verge AI."
+      ],
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Plaud says a hacker may have accessed your private recordings and conversations from The Verge AI.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Verge AI for Plaud says a hacker may have accessed your private recordings and conversations; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_industry_impact": {
+        "Developers": "Enables engineers to integrate Plaud says a hacker may have accessed your private recordings and conversations capabilities from The Verge AI directly into technical workflows.",
+        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Verge AI."
+      },
+      "ai_whats_new": "Delivers Plaud says a hacker may have accessed your private recordings and conversations as documented in verified primary release notes from The Verge AI.",
+      "ai_key_takeaways": [
+        "Verified development tracked in Frontier Models.",
+        "Primary documentation available from The Verge AI."
+      ],
+      "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by The Verge AI; awaiting further vendor confirmation or technical documentation.",
+      "original_source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "word_count": 31,
+      "extraction_status": "fallback_summary",
+      "content_hash": "",
+      "extracted_content": {
+        "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "word_count": 31,
+        "reading_time": "1 min read",
+        "extraction_status": "fallback_summary",
+        "sections_count": 1
+      },
+      "reported_facts": [
+        "Has someone ever recorded you with a Plaud AI voice recorder?",
+        "It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+        "Plaud just announced a data breach, one where a hacker actually accessed the data."
+      ],
+      "what_changed": "Has someone ever recorded you with a Plaud AI voice recorder?",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Verge.",
+      "affected_stakeholders": [
+        "Developers",
+        "Enterprise Decision Makers"
+      ],
+      "potential_impact": "Analytical Projection: Developments from Verge may influence engineering roadmaps and ecosystem integration standards.",
+      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
+      "claim_corroboration": 1,
+      "trend_signal_diversity": 1,
+      "category": "Frontier Models",
+      "category_confidence": 0.7,
+      "category_rationale": "General frontier AI development or ecosystem milestone",
+      "topic": "Frontier Models",
+      "source": "The Verge AI",
+      "tier": "Independent Journalism",
+      "trust_tier": 2,
+      "is_official": false,
+      "published": "Jan 01, 21:08 UTC",
+      "published_at": "2027-01-01T21:08:31+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Plaud says a hacker may have accessed your private recordings and conversations",
+      "image_type": "category_fallback",
+      "image_credit": "Frontier Models curation",
+      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "company": "verge",
+      "reading_time": "1 min read",
+      "key_points": [
+        "Has someone ever recorded you with a Plaud AI voice recorder?",
+        "It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said."
+      ],
+      "detailed_analysis": "Has someone ever recorded you with a Plaud AI voice recorder?\n\nIt's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Verge workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Verge workflows.",
+      "importance_score": 50,
+      "relevance_score": 70,
+      "freshness_score": 100,
+      "coverage_score": 50,
+      "popularity_score": 50,
+      "source_quality_score": 85,
+      "confidence_score": 85,
+      "pulse_score": 49.0,
+      "overall_score": 49.0,
+      "confidence_label": "medium",
+      "evidence_status": "single_source",
+      "evidence_label": "Single-Source Report",
+      "independent_source_count": 1,
+      "independent_publisher_count": 1,
+      "score_reasons": [
+        "+ Independent technology journalism desk (85 authority)"
+      ],
+      "first_published_at": "2027-01-01T21:08:31+00:00",
+      "latest_updated_at": "2027-01-01T21:08:31+00:00",
+      "eligible_for_top_developments": false,
+      "eligible_for_briefing": false,
+      "related_sources": [],
+      "covered_by_sources_count": 1
+    },
+    {
+      "id": "cluster_39",
+      "article_id": "cluster_39",
+      "article_url": "articles/cluster_39.json",
       "publisher_id": "the_verge",
       "publisher_group_id": "vox_media",
       "article_type": "opinion_commentary",
@@ -1783,7 +1931,7 @@
       "is_official": false,
       "published": "Jan 01, 16:56 UTC",
       "published_at": "2027-01-01T16:56:47+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -1806,7 +1954,7 @@
       "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 100,
+      "freshness_score": 85,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -1829,93 +1977,94 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_39",
-      "article_id": "cluster_39",
-      "article_url": "articles/cluster_39.json",
-      "publisher_id": "the_verge",
-      "publisher_group_id": "vox_media",
+      "id": "cluster_49",
+      "article_id": "cluster_49",
+      "article_url": "articles/cluster_49.json",
+      "publisher_id": "the_decoder",
+      "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
       "signal_badge": "Analysis & Opinion",
       "impact_level": "Notable",
-      "title": "Meet the new tech laws of 2027",
-      "one_liner": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
-      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "one_liner": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30.",
+      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30.",
       "is_llm_generated": false,
       "enhancement_source": "editorial_synthesis",
       "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
-      "ai_what_happened": "The Verge AI published verified documentation on Meet the new tech laws of 2027.",
+      "ai_overview": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30.",
+      "ai_what_happened": "The Decoder published verified documentation on Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate.",
       "ai_key_details": [
-        "Primary documentation verified from The Verge AI."
+        "Primary documentation verified from The Decoder."
       ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Meet the new tech laws of 2027 from The Verge AI.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Verge AI for Meet the new tech laws of 2027; full reproducible checkpoints and benchmarks remain ongoing.",
+      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate from The Decoder.",
+      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by The Decoder for Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate; full reproducible checkpoints and benchmarks remain ongoing.",
       "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate Meet the new tech laws of 2027 capabilities from The Verge AI directly into technical workflows.",
+        "Developers": "Enables engineers to integrate Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate capabilities from The Decoder directly into technical workflows.",
         "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Verge AI."
+        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by The Decoder."
       },
-      "ai_whats_new": "Delivers Meet the new tech laws of 2027 as documented in verified primary release notes from The Verge AI.",
+      "ai_whats_new": "Delivers Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate as documented in verified primary release notes from The Decoder.",
       "ai_key_takeaways": [
         "Verified development tracked in Frontier Models.",
-        "Primary documentation available from The Verge AI."
+        "Primary documentation available from The Decoder."
       ],
-      "ai_limitations": "Regulatory & governance scope: Enforcement parameters, compliance timelines, and cross-border legal obligations remain subject to jurisdictional variation.",
-      "original_source_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "word_count": 31,
+      "ai_limitations": "Agentic execution bounds: Multi-step tool reliability depends on prompt context constraints, sandbox isolation, and runtime error recovery.",
+      "original_source_url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+      "word_count": 47,
       "extraction_status": "fallback_summary",
       "content_hash": "",
       "extracted_content": {
-        "headline": "Meet the new tech laws of 2027",
-        "word_count": 31,
+        "headline": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+        "word_count": 47,
         "reading_time": "1 min read",
         "extraction_status": "fallback_summary",
         "sections_count": 1
       },
       "reported_facts": [
-        "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
-        "Official development released and documented by The Verge AI."
+        "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states.",
+        "Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30."
       ],
-      "what_changed": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Verge.",
+      "what_changed": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states.",
+      "why_it_matters": "Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30.",
       "affected_stakeholders": [
         "Developers",
         "Enterprise Decision Makers"
       ],
-      "potential_impact": "Analytical Projection: Developments from Verge may influence engineering roadmaps and ecosystem integration standards.",
+      "potential_impact": "Analytical Projection: Developments from engineering may influence engineering roadmaps and ecosystem integration standards.",
       "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
       "claim_corroboration": 1,
       "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "topic": "Frontier Models",
-      "source": "The Verge AI",
+      "category": "AI Agents",
+      "category_confidence": 0.94,
+      "category_rationale": "Matched autonomous AI agents, coding agents, tool-use protocols, or multi-agent orchestration",
+      "topic": "AI Agents",
+      "source": "The Decoder",
       "tier": "Independent Journalism",
       "trust_tier": 2,
       "is_official": false,
-      "published": "Jan 01, 13:00 UTC",
-      "published_at": "2027-01-01T13:00:00+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
-      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for Meet the new tech laws of 2027",
+      "published": "Jan 01, 17:12 UTC",
+      "published_at": "2027-01-01T17:12:50+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
+      "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "image_alt": "Visual representation for Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
       "image_type": "category_fallback",
-      "image_credit": "Frontier Models curation",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "verge",
+      "image_credit": "AI Agents curation",
+      "image_fallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1200&q=80",
+      "company": "default",
       "reading_time": "1 min read",
       "key_points": [
-        "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more."
+        "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states.",
+        "Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30."
       ],
-      "detailed_analysis": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+      "detailed_analysis": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states.\n\nMicrosoft's research shows how a single attacker can put AI agents to work for days for as little as $30.",
       "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Verge workflows."
+        "target": "For enterprise operators",
+        "impact": "Demonstrates practical operational automation and procurement pathways using frontier AI."
       },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Verge workflows.",
+      "target_audience": "For enterprise operators",
+      "audience_impact_statement": "Demonstrates practical operational automation and procurement pathways using frontier AI.",
       "importance_score": 50,
       "relevance_score": 70,
       "freshness_score": 85,
@@ -1933,120 +2082,8 @@
       "score_reasons": [
         "+ Independent technology journalism desk (85 authority)"
       ],
-      "first_published_at": "2027-01-01T13:00:00+00:00",
-      "latest_updated_at": "2027-01-01T13:00:00+00:00",
-      "eligible_for_top_developments": false,
-      "eligible_for_briefing": false,
-      "related_sources": [],
-      "covered_by_sources_count": 1
-    },
-    {
-      "id": "cluster_46",
-      "article_id": "cluster_46",
-      "article_url": "articles/cluster_46.json",
-      "publisher_id": "techcrunch",
-      "publisher_group_id": "techcrunch",
-      "article_type": "opinion_commentary",
-      "signal_badge": "Analysis & Opinion",
-      "impact_level": "Notable",
-      "title": "AI is coming up with math that even experts find strange",
-      "one_liner": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "is_llm_generated": false,
-      "enhancement_source": "editorial_synthesis",
-      "enhancement_label": "Editorial Synthesis",
-      "ai_overview": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "ai_what_happened": "TechCrunch AI published verified documentation on AI is coming up with math that even experts find strange.",
-      "ai_key_details": [
-        "Primary documentation verified from TechCrunch AI."
-      ],
-      "ai_why_it_matters": "Expands practical capabilities in Frontier Models by delivering verified technical implementation details for AI is coming up with math that even experts find strange from TechCrunch AI.",
-      "ai_technical_breakdown": "Technical architecture reflects primary specifications disclosed by TechCrunch AI for AI is coming up with math that even experts find strange; full reproducible checkpoints and benchmarks remain ongoing.",
-      "ai_industry_impact": {
-        "Developers": "Enables engineers to integrate AI is coming up with math that even experts find strange capabilities from TechCrunch AI directly into technical workflows.",
-        "Enterprises": "Informs procurement, operational automation, and capability deployment choices across Frontier Models.",
-        "Researchers": "Provides reproducible methodology and reference capability disclosures documented by TechCrunch AI."
-      },
-      "ai_whats_new": "Delivers AI is coming up with math that even experts find strange as documented in verified primary release notes from TechCrunch AI.",
-      "ai_key_takeaways": [
-        "Verified development tracked in Frontier Models.",
-        "Primary documentation available from TechCrunch AI."
-      ],
-      "ai_limitations": "Single-source trade reporting: Disclosures reflect initial reporting by TechCrunch AI; awaiting further vendor confirmation or technical documentation.",
-      "original_source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
-      "word_count": 18,
-      "extraction_status": "fallback_summary",
-      "content_hash": "",
-      "extracted_content": {
-        "headline": "AI is coming up with math that even experts find strange",
-        "word_count": 18,
-        "reading_time": "1 min read",
-        "extraction_status": "fallback_summary",
-        "sections_count": 1
-      },
-      "reported_facts": [
-        "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-        "Official development released and documented by TechCrunch AI."
-      ],
-      "what_changed": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Techcrunch.",
-      "affected_stakeholders": [
-        "Developers",
-        "Enterprise Decision Makers"
-      ],
-      "potential_impact": "Analytical Projection: Developments from Techcrunch may influence engineering roadmaps and ecosystem integration standards.",
-      "analysis_limitations": "Epistemic Limitation: Single-source tech trade reporting; awaiting further vendor confirmation, formal technical documentation, or secondary corroboration.",
-      "claim_corroboration": 1,
-      "trend_signal_diversity": 1,
-      "category": "Frontier Models",
-      "category_confidence": 0.7,
-      "category_rationale": "General frontier AI development or ecosystem milestone",
-      "topic": "Frontier Models",
-      "source": "TechCrunch AI",
-      "tier": "Independent Journalism",
-      "trust_tier": 2,
-      "is_official": false,
-      "published": "Dec 31, 19:27 UTC",
-      "published_at": "2026-12-31T19:27:58+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
-      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
-      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "image_alt": "Visual representation for AI is coming up with math that even experts find strange",
-      "image_type": "category_fallback",
-      "image_credit": "Frontier Models curation",
-      "image_fallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-      "company": "techcrunch",
-      "reading_time": "1 min read",
-      "key_points": [
-        "AI may be coming up with ideas of its own now, including a strange new kind of math."
-      ],
-      "detailed_analysis": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Techcrunch workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Techcrunch workflows.",
-      "importance_score": 50,
-      "relevance_score": 70,
-      "freshness_score": 70,
-      "coverage_score": 50,
-      "popularity_score": 50,
-      "source_quality_score": 85,
-      "confidence_score": 85,
-      "pulse_score": 49.0,
-      "overall_score": 49.0,
-      "confidence_label": "medium",
-      "evidence_status": "single_source",
-      "evidence_label": "Single-Source Report",
-      "independent_source_count": 1,
-      "independent_publisher_count": 1,
-      "score_reasons": [
-        "+ Independent technology journalism desk (85 authority)"
-      ],
-      "first_published_at": "2026-12-31T19:27:58+00:00",
-      "latest_updated_at": "2026-12-31T19:27:58+00:00",
+      "first_published_at": "2027-01-01T17:12:50+00:00",
+      "latest_updated_at": "2027-01-01T17:12:50+00:00",
       "eligible_for_top_developments": false,
       "eligible_for_briefing": false,
       "related_sources": [],
@@ -2124,7 +2161,7 @@
       "is_official": true,
       "published": "Dec 23, 00:00 UTC",
       "published_at": "2026-12-23T00:00:00+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://openai.com/index/animating-worlds",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
@@ -2242,7 +2279,7 @@
       "is_official": true,
       "published": "Dec 22, 19:00 UTC",
       "published_at": "2026-12-22T19:00:00+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
@@ -2372,7 +2409,7 @@
       "is_official": true,
       "published": "Dec 22, 12:00 UTC",
       "published_at": "2026-12-22T12:00:00+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
@@ -2487,7 +2524,7 @@
       "is_official": true,
       "published": "Dec 22, 14:02 UTC",
       "published_at": "2026-12-22T14:02:46+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
       "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80",
@@ -2607,7 +2644,7 @@
       "is_official": true,
       "published": "Dec 29, 16:50 UTC",
       "published_at": "2026-12-29T16:50:05+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21862-featured-image-1121x630.png",
       "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21862-featured-image-1121x630.png",
@@ -2735,7 +2772,7 @@
       "is_official": true,
       "published": "Dec 28, 17:08 UTC",
       "published_at": "2026-12-28T17:08:11+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -2878,7 +2915,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://www.anthropic.com/news/risk-report-updates",
       "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
       "image_url": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
@@ -2992,7 +3029,7 @@
       "is_official": true,
       "published": "Dec 30, 16:30 UTC",
       "published_at": "2026-12-30T16:30:52+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
@@ -3109,7 +3146,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://www.anthropic.com/news/security",
       "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
@@ -3223,7 +3260,7 @@
       "is_official": true,
       "published": "Recent",
       "published_at": null,
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3270,9 +3307,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_57",
-      "article_id": "cluster_57",
-      "article_url": "articles/cluster_57.json",
+      "id": "cluster_54",
+      "article_id": "cluster_54",
+      "article_url": "articles/cluster_54.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
@@ -3337,7 +3374,7 @@
       "is_official": false,
       "published": "Dec 31, 13:59 UTC",
       "published_at": "2026-12-31T13:59:56+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility",
       "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -3382,9 +3419,9 @@
       "covered_by_sources_count": 1
     },
     {
-      "id": "cluster_60",
-      "article_id": "cluster_60",
-      "article_url": "articles/cluster_60.json",
+      "id": "cluster_57",
+      "article_id": "cluster_57",
+      "article_url": "articles/cluster_57.json",
       "publisher_id": "the_decoder",
       "publisher_group_id": "the_decoder",
       "article_type": "opinion_commentary",
@@ -3449,7 +3486,7 @@
       "is_official": false,
       "published": "Dec 31, 11:07 UTC",
       "published_at": "2026-12-31T11:07:55+00:00",
-      "last_fetched_at": "2027-01-01T19:04:50.996858+00:00",
+      "last_fetched_at": "2027-01-02T00:51:04.120194+00:00",
       "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -3472,7 +3509,7 @@
       "audience_impact_statement": "Directly impacts developer workflows, IDE efficiency, and code generation with Anthropic.",
       "importance_score": 50,
       "relevance_score": 70,
-      "freshness_score": 70,
+      "freshness_score": 50,
       "coverage_score": 50,
       "popularity_score": 50,
       "source_quality_score": 85,
@@ -3497,6 +3534,39 @@
   ],
   "trending": [],
   "pulse_items": [
+    {
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "topic": "Frontier Models",
+      "category": "Frontier Models",
+      "article_type": "frontier_launch",
+      "signal_badge": "Frontier Launch",
+      "company": "amazon",
+      "published": "Dec 31, 17:56 UTC",
+      "published_at": "2026-12-31T17:56:15+00:00",
+      "first_published_at": "2026-12-31T17:56:15+00:00",
+      "latest_updated_at": "2026-12-31T17:56:15+00:00",
+      "what_happened": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
+      "what_changed": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
+      "one_liner": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
+      "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
+      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Amazon.",
+      "potential_impact": "Analytical Projection: Developments from Amazon may influence engineering roadmaps and ecosystem integration standards.",
+      "detailed_analysis": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
+      "key_points": [
+        "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space."
+      ],
+      "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
+      "source": "AWS Machine Learning",
+      "tier": "Official Lab",
+      "audience_impact": {
+        "target": "For practitioners & teams",
+        "impact": "Offers new practical efficiencies and tooling options for Amazon workflows."
+      },
+      "target_audience": "For practitioners & teams",
+      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Amazon workflows.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-featured-image-1121x630.png",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-featured-image-1121x630.png"
+    },
     {
       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
       "topic": "Frontier Models",
@@ -3597,39 +3667,6 @@
       "audience_impact_statement": "Enhances daily workflow speed and conversational assistance powered by Anthropic.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
       "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "title": "Announcements",
-      "topic": "Frontier Models",
-      "category": "Frontier Models",
-      "article_type": "frontier_launch",
-      "signal_badge": "Frontier Launch",
-      "company": "anthropic",
-      "published": "Recent",
-      "published_at": null,
-      "first_published_at": "Recent",
-      "latest_updated_at": "Recent",
-      "what_happened": "Official news announcement from Anthropic: Announcements.",
-      "what_changed": "Official news announcement from Anthropic: Announcements.",
-      "one_liner": "Official news announcement from Anthropic: Announcements.",
-      "summary": "Official news announcement from Anthropic: Announcements.",
-      "why_it_matters": "Advances Frontier Models capabilities through verified primary disclosures from Anthropic.",
-      "potential_impact": "Analytical Projection: Developments from Anthropic may influence engineering roadmaps and ecosystem integration standards.",
-      "detailed_analysis": "Official news announcement from Anthropic: Announcements.",
-      "key_points": [
-        "Official news announcement from Anthropic: Announcements."
-      ],
-      "link": "https://www.anthropic.com/news/announcements",
-      "source": "Anthropic Official News",
-      "tier": "Official Lab",
-      "audience_impact": {
-        "target": "For practitioners & teams",
-        "impact": "Offers new practical efficiencies and tooling options for Anthropic workflows."
-      },
-      "target_audience": "For practitioners & teams",
-      "audience_impact_statement": "Offers new practical efficiencies and tooling options for Anthropic workflows.",
-      "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-      "image_url": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"
     }
   ],
   "developer_trends": [
@@ -3639,8 +3676,8 @@
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 278744,
-      "forks": 64106,
+      "stars": 278808,
+      "forks": 64146,
       "language": "Python",
       "topics": [
         "ai",
@@ -3651,13 +3688,13 @@
         "claude"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 183,
-      "stars_gained_7d": 2536,
+      "stars_gained_24h": 220,
+      "stars_gained_7d": 2555,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+183); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+220); Active commit activity in the last 24h.",
       "created_at": "2025-07-22T22:22:28Z",
-      "updated_at": "2027-01-01T19:02:36Z",
-      "collected_at": "2027-01-01T19:04:48.256253+00:00"
+      "updated_at": "2027-01-02T00:50:03Z",
+      "collected_at": "2027-01-02T00:51:01.198077+00:00"
     },
     {
       "repository": "career-ops-hq/career-ops",
@@ -3665,8 +3702,8 @@
       "owner": "career-ops-hq",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "stars": 92204,
-      "forks": 16603,
+      "stars": 92269,
+      "forks": 16609,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -3677,13 +3714,13 @@
         "claude-code"
       ],
       "license": "MIT",
-      "stars_gained_24h": 205,
-      "stars_gained_7d": 1582,
+      "stars_gained_24h": 237,
+      "stars_gained_7d": 1614,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+205); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+237); Active commit activity in the last 24h.",
       "created_at": "2026-04-04T18:21:18Z",
-      "updated_at": "2027-01-01T19:02:20Z",
-      "collected_at": "2027-01-01T19:04:48.256253+00:00"
+      "updated_at": "2027-01-02T00:43:19Z",
+      "collected_at": "2027-01-02T00:51:01.198077+00:00"
     },
     {
       "repository": "affaan-m/ECC",
@@ -3691,8 +3728,8 @@
       "owner": "affaan-m",
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 333044,
-      "forks": 48442,
+      "stars": 333162,
+      "forks": 48463,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -3703,13 +3740,37 @@
         "llm"
       ],
       "license": "MIT",
-      "stars_gained_24h": 361,
-      "stars_gained_7d": 4227,
+      "stars_gained_24h": 421,
+      "stars_gained_7d": 4198,
       "developer_trend_score": 100.0,
-      "score_explanation": "Breakout 24h star growth (+361); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+421); Active commit activity in the last 24h.",
       "created_at": "2026-01-18T00:51:51Z",
       "updated_at": "2027-01-01T14:37:42Z",
-      "collected_at": "2027-01-01T19:04:48.256253+00:00"
+      "collected_at": "2027-01-02T00:51:01.198077+00:00"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "name": "awesome-llm-apps",
+      "owner": "Shubhamsaboo",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "stars": 150266,
+      "forks": 22237,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ],
+      "license": "Apache-2.0",
+      "stars_gained_24h": 88,
+      "stars_gained_7d": 894,
+      "developer_trend_score": 98.6,
+      "score_explanation": "Rapid 24h adoption (+88 stars); Active commit activity in the last 24h.",
+      "created_at": "2024-04-29T05:30:25Z",
+      "updated_at": "2027-01-02T00:07:01Z",
+      "collected_at": "2027-01-02T00:51:01.198077+00:00"
     },
     {
       "repository": "n8n-io/n8n",
@@ -3717,8 +3778,8 @@
       "owner": "n8n-io",
       "url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 216229,
-      "forks": 62083,
+      "stars": 216242,
+      "forks": 62089,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -3729,63 +3790,13 @@
         "development"
       ],
       "license": "NOASSERTION",
-      "stars_gained_24h": 80,
-      "stars_gained_7d": 688,
-      "developer_trend_score": 97.6,
-      "score_explanation": "Rapid 24h adoption (+80 stars); Active commit activity in the last 24h.",
+      "stars_gained_24h": 79,
+      "stars_gained_7d": 686,
+      "developer_trend_score": 97.5,
+      "score_explanation": "Rapid 24h adoption (+79 stars); Active commit activity in the last 24h.",
       "created_at": "2019-06-22T09:24:21Z",
       "updated_at": "2027-01-01T17:05:06Z",
-      "collected_at": "2027-01-01T19:04:48.256253+00:00"
-    },
-    {
-      "repository": "Shubhamsaboo/awesome-llm-apps",
-      "name": "awesome-llm-apps",
-      "owner": "Shubhamsaboo",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 150245,
-      "forks": 22232,
-      "language": "Python",
-      "topics": [
-        "agents",
-        "llms",
-        "python",
-        "rag"
-      ],
-      "license": "Apache-2.0",
-      "stars_gained_24h": 76,
-      "stars_gained_7d": 882,
-      "developer_trend_score": 97.1,
-      "score_explanation": "Rapid 24h adoption (+76 stars); Active commit activity in the last 24h.",
-      "created_at": "2024-04-29T05:30:25Z",
-      "updated_at": "2027-01-01T06:41:29Z",
-      "collected_at": "2027-01-01T19:04:48.256253+00:00"
-    },
-    {
-      "repository": "ZhuLinsen/daily_stock_analysis",
-      "name": "daily_stock_analysis",
-      "owner": "ZhuLinsen",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 79289,
-      "forks": 60604,
-      "language": "Python",
-      "topics": [
-        "a-stock",
-        "ai-agent",
-        "aigc",
-        "desktop-app",
-        "electron",
-        "equity-research"
-      ],
-      "license": "MIT",
-      "stars_gained_24h": 68,
-      "stars_gained_7d": 539,
-      "developer_trend_score": 96.2,
-      "score_explanation": "Rapid 24h adoption (+68 stars); Active commit activity in the last 24h.",
-      "created_at": "2026-01-10T06:43:20Z",
-      "updated_at": "2027-01-01T13:09:12Z",
-      "collected_at": "2027-01-01T19:04:48.256253+00:00"
+      "collected_at": "2027-01-02T00:51:01.198077+00:00"
     },
     {
       "repository": "mvanhorn/last30days-skill",
@@ -3793,8 +3804,8 @@
       "owner": "mvanhorn",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "stars": 89312,
-      "forks": 7975,
+      "stars": 89358,
+      "forks": 7986,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -3805,13 +3816,13 @@
         "claude-code-skills"
       ],
       "license": "MIT",
-      "stars_gained_24h": 137,
-      "stars_gained_7d": 1729,
+      "stars_gained_24h": 161,
+      "stars_gained_7d": 1744,
       "developer_trend_score": 96.0,
-      "score_explanation": "Breakout 24h star growth (+137); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+161); Active commit activity in the last 24h.",
       "created_at": "2026-01-23T20:37:37Z",
       "updated_at": "2027-01-01T06:29:00Z",
-      "collected_at": "2027-01-01T19:04:48.256253+00:00"
+      "collected_at": "2027-01-02T00:51:01.198077+00:00"
     },
     {
       "repository": "Graphify-Labs/graphify",
@@ -3819,8 +3830,8 @@
       "owner": "Graphify-Labs",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 167964,
-      "forks": 16202,
+      "stars": 168107,
+      "forks": 16215,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -3831,13 +3842,39 @@
         "code-search"
       ],
       "license": "Apache-2.0",
-      "stars_gained_24h": 422,
-      "stars_gained_7d": 3024,
+      "stars_gained_24h": 508,
+      "stars_gained_7d": 3122,
       "developer_trend_score": 96.0,
-      "score_explanation": "Breakout 24h star growth (+422); Active commit activity in the last 24h.",
+      "score_explanation": "Breakout 24h star growth (+508); Active commit activity in the last 24h.",
       "created_at": "2026-04-03T15:49:07Z",
       "updated_at": "2027-01-01T14:54:31Z",
-      "collected_at": "2027-01-01T19:04:48.256253+00:00"
+      "collected_at": "2027-01-02T00:51:01.198077+00:00"
+    },
+    {
+      "repository": "open-webui/open-webui",
+      "name": "open-webui",
+      "owner": "open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "stars": 162689,
+      "forks": 23556,
+      "language": "Svelte",
+      "topics": [
+        "ai",
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp"
+      ],
+      "license": "NOASSERTION",
+      "stars_gained_24h": 66,
+      "stars_gained_7d": 595,
+      "developer_trend_score": 95.9,
+      "score_explanation": "Rapid 24h adoption (+66 stars); Active commit activity in the last 24h.",
+      "created_at": "2023-10-06T22:08:27Z",
+      "updated_at": "2027-01-02T00:49:24Z",
+      "collected_at": "2027-01-02T00:51:01.198077+00:00"
     }
   ],
   "source_health_summary": {
@@ -3849,16 +3886,16 @@
     "valid_empty_sources_count": 0,
     "total_articles_received": 1791,
     "rejected_by_relevance_count": 3,
-    "rejected_by_freshness_count": 1705,
-    "fresh_articles_accepted_count": 66,
-    "unique_article_count": 66
+    "rejected_by_freshness_count": 1708,
+    "fresh_articles_accepted_count": 63,
+    "unique_article_count": 63
   },
   "source_health_details": [
     {
       "source_id": "openai_news",
       "name": "OpenAI News",
-      "last_attempt_at": "2027-01-01T19:04:43.772293+00:00",
-      "last_success_at": "2027-01-01T19:04:43.772293+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.882704+00:00",
+      "last_success_at": "2027-01-02T00:47:35.882704+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 1492,
@@ -3869,8 +3906,8 @@
     {
       "source_id": "anthropic_news",
       "name": "Anthropic Official News",
-      "last_attempt_at": "2027-01-01T19:04:43.772901+00:00",
-      "last_success_at": "2027-01-01T19:04:43.772901+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.883346+00:00",
+      "last_success_at": "2027-01-02T00:47:35.883346+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 28,
@@ -3881,8 +3918,8 @@
     {
       "source_id": "deepmind_blog",
       "name": "Google DeepMind",
-      "last_attempt_at": "2027-01-01T19:04:43.773211+00:00",
-      "last_success_at": "2027-01-01T19:04:43.773211+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.883691+00:00",
+      "last_success_at": "2027-01-02T00:47:35.883691+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 100,
@@ -3893,8 +3930,8 @@
     {
       "source_id": "nvidia_blog",
       "name": "NVIDIA Newsroom",
-      "last_attempt_at": "2027-01-01T19:04:43.773547+00:00",
-      "last_success_at": "2027-01-01T19:04:43.773547+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.884052+00:00",
+      "last_success_at": "2027-01-02T00:47:35.884052+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 1,
@@ -3905,10 +3942,10 @@
     {
       "source_id": "aws_ml_blog",
       "name": "AWS Machine Learning",
-      "last_attempt_at": "2027-01-01T19:04:43.773916+00:00",
-      "last_success_at": "2027-01-01T19:04:43.773916+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.884460+00:00",
+      "last_success_at": "2027-01-02T00:47:35.884460+00:00",
       "fetch_status": "success",
-      "http_status": 304,
+      "http_status": 200,
       "articles_received": 20,
       "articles_accepted": 15,
       "error_type": null,
@@ -3917,10 +3954,10 @@
     {
       "source_id": "huggingface_blog",
       "name": "Hugging Face Blog",
-      "last_attempt_at": "2027-01-01T19:04:43.774555+00:00",
-      "last_success_at": "2027-01-01T19:04:43.774555+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.884769+00:00",
+      "last_success_at": "2027-01-02T00:47:35.884769+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 100,
       "articles_accepted": 1,
       "error_type": null,
@@ -3929,8 +3966,8 @@
     {
       "source_id": "mit_tech_review",
       "name": "MIT Technology Review",
-      "last_attempt_at": "2027-01-01T19:04:43.777006+00:00",
-      "last_success_at": "2027-01-01T19:04:43.777006+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.885545+00:00",
+      "last_success_at": "2027-01-02T00:47:35.885545+00:00",
       "fetch_status": "success",
       "http_status": 304,
       "articles_received": 10,
@@ -3941,8 +3978,8 @@
     {
       "source_id": "the_verge_ai",
       "name": "The Verge AI",
-      "last_attempt_at": "2027-01-01T19:04:43.781531+00:00",
-      "last_success_at": "2027-01-01T19:04:43.781531+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.896822+00:00",
+      "last_success_at": "2027-01-02T00:47:35.896822+00:00",
       "fetch_status": "success",
       "http_status": 200,
       "articles_received": 10,
@@ -3953,22 +3990,22 @@
     {
       "source_id": "techcrunch_ai",
       "name": "TechCrunch AI",
-      "last_attempt_at": "2027-01-01T19:04:43.782474+00:00",
-      "last_success_at": "2027-01-01T19:04:43.782474+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.897156+00:00",
+      "last_success_at": "2027-01-02T00:47:35.897156+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 20,
-      "articles_accepted": 6,
+      "articles_accepted": 3,
       "error_type": null,
       "error_message": null
     },
     {
       "source_id": "the_decoder",
       "name": "The Decoder",
-      "last_attempt_at": "2027-01-01T19:04:43.782692+00:00",
-      "last_success_at": "2027-01-01T19:04:43.782692+00:00",
+      "last_attempt_at": "2027-01-02T00:47:35.897826+00:00",
+      "last_success_at": "2027-01-02T00:47:35.897826+00:00",
       "fetch_status": "success",
-      "http_status": 200,
+      "http_status": 304,
       "articles_received": 10,
       "articles_accepted": 9,
       "error_type": null,
@@ -3978,7 +4015,7 @@
   "extraction_telemetry": {
     "extraction_attempts": 16,
     "successful_full_body_extractions": 10,
-    "cached_content": 9,
+    "cached_content": 10,
     "rss_only_fallbacks": 6,
     "blocked_pages": 0,
     "missing_content": 0,
